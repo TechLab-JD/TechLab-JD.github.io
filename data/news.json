@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-28T21:01:05Z",
- "generated_human": "Nov 28, 2026 · 21:01 UTC",
+ "generated": "2026-11-28T22:00:39Z",
+ "generated_human": "Nov 28, 2026 · 22:00 UTC",
  "sources": [
   {
    "name": "NPR",
@@ -164,6 +164,13 @@
    "count": 12
   },
   {
+   "name": "Washington Times",
+   "lean": 1,
+   "label": "Lean Right",
+   "fact": "Mostly",
+   "count": 12
+  },
+  {
    "name": "Fox News",
    "lean": 2,
    "label": "Right",
@@ -199,7 +206,7 @@
    "count": 12
   }
  ],
- "n_articles": 322,
+ "n_articles": 334,
  "n_videos": 140,
  "trending": [
   {
@@ -208,18 +215,14 @@
   },
   {
    "term": "thanksgiving",
-   "n": 12
+   "n": 10
   },
   {
-   "term": "macy",
+   "term": "back",
    "n": 8
   },
   {
-   "term": "parade",
-   "n": 8
-  },
-  {
-   "term": "friday",
+   "term": "school",
    "n": 7
   },
   {
@@ -227,15 +230,27 @@
    "n": 7
   },
   {
-   "term": "school",
+   "term": "friday",
+   "n": 7
+  },
+  {
+   "term": "parade",
+   "n": 7
+  },
+  {
+   "term": "american",
+   "n": 7
+  },
+  {
+   "term": "macy",
    "n": 6
   },
   {
-   "term": "killed",
+   "term": "earthquake",
    "n": 6
   },
   {
-   "term": "court",
+   "term": "angeles",
    "n": 6
   },
   {
@@ -243,11 +258,7 @@
    "n": 6
   },
   {
-   "term": "have",
-   "n": 6
-  },
-  {
-   "term": "american",
+   "term": "democrats",
    "n": 6
   },
   {
@@ -255,19 +266,103 @@
    "n": 6
   },
   {
-   "term": "just",
-   "n": 6
-  },
-  {
-   "term": "military",
-   "n": 6
-  },
-  {
    "term": "kills",
+   "n": 5
+  },
+  {
+   "term": "magnitude",
    "n": 5
   }
  ],
  "videos": [
+  {
+   "videoId": "1OoTV60zixg",
+   "title": "See earthquake aftermath at LAX",
+   "thumb": "https://i.ytimg.com/vi/1OoTV60zixg/hqdefault.jpg",
+   "channel": "CNN",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "D_jhMKdksh0",
+   "title": "Earthquake rattles Los Angeles area",
+   "thumb": "https://i.ytimg.com/vi/D_jhMKdksh0/hqdefault.jpg",
+   "channel": "ABC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "wQRpCM4YNJw",
+   "title": "‘This is IN FACT an EARTHQUAKE’: Angelenos rattled by aftershocks",
+   "thumb": "https://i.ytimg.com/vi/wQRpCM4YNJw/hqdefault.jpg",
+   "channel": "Fox News",
+   "lean": 2,
+   "label": "Right"
+  },
+  {
+   "videoId": "I2WaSZzkSCs",
+   "title": "Two American Airlines planes bump wings at Reagan National Airport",
+   "thumb": "https://i.ytimg.com/vi/I2WaSZzkSCs/hqdefault.jpg",
+   "channel": "ABC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "OFfg-jq1NZY",
+   "title": "Anatomy of the special forces raid to capture a Sinaloa kingpin",
+   "thumb": "https://i.ytimg.com/vi/OFfg-jq1NZY/hqdefault.jpg",
+   "channel": "CNN",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "Ficrgrydw8I",
+   "title": "'SO BITTER': Hillary Clinton BASHES Trump #shorts",
+   "thumb": "https://i.ytimg.com/vi/Ficrgrydw8I/hqdefault.jpg",
+   "channel": "Fox News",
+   "lean": 2,
+   "label": "Right"
+  },
+  {
+   "videoId": "eVJOqBvgbUE",
+   "title": "Muslim Girl founder sues X and xAI over Grok AI deepfakes",
+   "thumb": "https://i.ytimg.com/vi/eVJOqBvgbUE/hqdefault.jpg",
+   "channel": "Al Jazeera",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "nD33mD5xn4U",
+   "title": "What does the DWP cyber attack mean for the UK's online infrastructure?",
+   "thumb": "https://i.ytimg.com/vi/nD33mD5xn4U/hqdefault.jpg",
+   "channel": "Sky News",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "dBOFHXY3o20",
+   "title": "Thanksgiving travel rush: Sunday expected to be the busiest day",
+   "thumb": "https://i.ytimg.com/vi/dBOFHXY3o20/hqdefault.jpg",
+   "channel": "ABC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "_pdunsHf2gY",
+   "title": "Hackers breach Air Force’s cloud computing platform",
+   "thumb": "https://i.ytimg.com/vi/_pdunsHf2gY/hqdefault.jpg",
+   "channel": "PBS NewsHour",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "8XHKeC3Iy2s",
+   "title": "Hundreds answer call to honor Georgia veteran",
+   "thumb": "https://i.ytimg.com/vi/8XHKeC3Iy2s/hqdefault.jpg",
+   "channel": "CNN",
+   "lean": -1,
+   "label": "Lean Left"
+  },
   {
    "videoId": "JMdC03q5z98",
    "title": "Why Georgia's political crisis is entering a decisive phase | DW News",
@@ -307,94 +402,6 @@
    "channel": "Al Jazeera",
    "lean": 0,
    "label": "Center"
-  },
-  {
-   "videoId": "qHeYR-jIPmw",
-   "title": "Earthquake SHATTERS GLASS at Los Angeles airport",
-   "thumb": "https://i.ytimg.com/vi/qHeYR-jIPmw/hqdefault.jpg",
-   "channel": "Fox News",
-   "lean": 2,
-   "label": "Right"
-  },
-  {
-   "videoId": "GvAFsS-2wlg",
-   "title": "Student-led protests turn violent in Albania",
-   "thumb": "https://i.ytimg.com/vi/GvAFsS-2wlg/hqdefault.jpg",
-   "channel": "CNN",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "81k42zVH0O4",
-   "title": "Taiwan's ruling party makes nationwide gains while opposition holds Taipei",
-   "thumb": "https://i.ytimg.com/vi/81k42zVH0O4/hqdefault.jpg",
-   "channel": "Reuters",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "-ZOE27_woWc",
-   "title": "Why Albania's anti-government protests are escalating | DW News",
-   "thumb": "https://i.ytimg.com/vi/-ZOE27_woWc/hqdefault.jpg",
-   "channel": "DW News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "M-bIktXgSXY",
-   "title": "'So worth it': Attendees watch postponed parade take flight",
-   "thumb": "https://i.ytimg.com/vi/M-bIktXgSXY/hqdefault.jpg",
-   "channel": "CNN",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "rz0YmnYFShc",
-   "title": "SEE IT: Dog enjoys kayak ride down flooded street #foxnews #news #shorts #animals #storm",
-   "thumb": "https://i.ytimg.com/vi/rz0YmnYFShc/hqdefault.jpg",
-   "channel": "Fox News",
-   "lean": 2,
-   "label": "Right"
-  },
-  {
-   "videoId": "qbEjHOPTu8w",
-   "title": "Experts Call Out Gender Gap In Brain Research",
-   "thumb": "https://i.ytimg.com/vi/qbEjHOPTu8w/hqdefault.jpg",
-   "channel": "CNN",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "ayQdlLlANFo",
-   "title": "At Santa school, these Santas perfect the art of the ‘ho ho ho’",
-   "thumb": "https://i.ytimg.com/vi/ayQdlLlANFo/hqdefault.jpg",
-   "channel": "Washington Post",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "KSEOiKImgyI",
-   "title": "Can Congress stop Trump? Vetoes, war and impeachment | Al Jazeera Explains",
-   "thumb": "https://i.ytimg.com/vi/KSEOiKImgyI/hqdefault.jpg",
-   "channel": "Al Jazeera",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "UQ0LiruhT14",
-   "title": "Huang back at Nvidia, Trump/El-Sayed bromance & more | NewsNight this week",
-   "thumb": "https://i.ytimg.com/vi/UQ0LiruhT14/hqdefault.jpg",
-   "channel": "CNN",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "QQ0WF20CjxQ",
-   "title": "Mexico files formal complaint to U.S. over DEA tip line",
-   "thumb": "https://i.ytimg.com/vi/QQ0WF20CjxQ/hqdefault.jpg",
-   "channel": "ABC News",
-   "lean": -1,
-   "label": "Lean Left"
   }
  ],
  "stories": [
@@ -424,18 +431,18 @@
      "url": "https://www.motherjones.com/politics/2026/11/trump-potomac-golf-course-storm-noreaster-blackouts-trash-island/"
     },
     {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Trump calls flooded DC golf course an ‘act of God’ while pressuring judge for makeover",
-     "url": "https://nypost.com/2026/11/28/us-news/trump-invokes-act-of-god-to-pressure-judge-over-east-potomac-golf-course-rehab/"
-    },
-    {
      "name": "Washington Examiner",
      "lean": 1,
      "label": "Lean Right",
      "title": "Trump credits ‘Act of God’ for flooding DC golf course he’s been trying to renovate",
      "url": "https://www.washingtonexaminer.com/news/white-house/4816901/trump-act-of-god-flood-dc-golf-course/"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Trump: Flooding of East Potomac Park an 'Act of God' to clear way for golf course rebuild",
+     "url": "https://www.washingtontimes.com/news/2026/nov/28/trump-flooding-east-potomac-park-act-god-clear-way-golf-course/"
     },
     {
      "name": "Newsmax",
@@ -454,13 +461,12 @@
    "category": "World",
    "leans": [
     -2,
-    -1,
     2
    ],
    "span": 4,
-   "n_sources": 3,
+   "n_sources": 2,
    "balance": {
-    "l": 2,
+    "l": 1,
     "c": 0,
     "r": 1
    },
@@ -481,13 +487,6 @@
      "url": "https://www.vox.com/today-explained-newsletter/512193/kilmar-abrego-garcia-self-deportation-spain-trump"
     },
     {
-     "name": "PBS NewsHour",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Brooks and Capehart on Trump's new tariffs, Nvidia's future and Democratic leadership",
-     "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-trumps-new-tariffs-nvidias-future-and-democratic-leadership"
-    },
-    {
      "name": "The Federalist",
      "lean": 2,
      "label": "Right",
@@ -496,16 +495,7 @@
     }
    ],
    "factchecks": [],
-   "videos": [
-    {
-     "videoId": "IRbLJ-asqIU",
-     "title": "Brooks and Capehart on Trump's new tariffs, Nvidia's future and Democratic leadership",
-     "thumb": "https://i.ytimg.com/vi/IRbLJ-asqIU/hqdefault.jpg",
-     "channel": "PBS NewsHour",
-     "lean": -1,
-     "label": "Lean Left"
-    }
-   ]
+   "videos": []
   },
   {
    "title": "Earthquake shakes Los Angeles and shatters windows at LAX",
@@ -513,7 +503,6 @@
    "category": "General",
    "leans": [
     -1,
-    0,
     1,
     2
    ],
@@ -521,8 +510,8 @@
    "n_sources": 6,
    "balance": {
     "l": 2,
-    "c": 1,
-    "r": 3
+    "c": 0,
+    "r": 4
    },
    "blindspot": null,
    "sources": [
@@ -541,13 +530,6 @@
      "url": "https://www.cbsnews.com/news/4-7-earthquake-manhattan-beach/"
     },
     {
-     "name": "Newsweek",
-     "lean": 0,
-     "label": "Center",
-     "title": "UCLA Faces Game-Time QB Decision Ahead of USC Rivalry Showdown",
-     "url": "https://www.newsweek.com/sports/ncaa/ucla-faces-game-time-qb-decision-ahead-of-usc-rivalry-showdown-12775906"
-    },
-    {
      "name": "Washington Examiner",
      "lean": 1,
      "label": "Lean Right",
@@ -555,11 +537,18 @@
      "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4816954/earthquake-los-angeles-manhattan-beach/"
     },
     {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "High-magnitude earthquake hits Los Angeles",
+     "url": "https://www.washingtontimes.com/news/2026/nov/28/high-magnitude-earthquake-hits-los-angeles/"
+    },
+    {
      "name": "Fox News",
      "lean": 2,
      "label": "Right",
-     "title": "Magnitude 5.0 earthquake rocks Southern California Saturday morning ahead of USC-UCLA showdown",
-     "url": "https://www.foxnews.com/outkick-sports/magnitude-5-0-earthquake-rocks-southern-california-saturday-morning-ahead-usc-ucla-showdown"
+     "title": "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
+     "url": "https://www.foxnews.com/us/los-angeles-residents-travelers-react-5-0-magnitude-earthquake-near-lax-amid-post-thanksgiving-rush"
     },
     {
      "name": "Newsmax",
@@ -570,110 +559,11 @@
     }
    ],
    "factchecks": [],
-   "videos": [
-    {
-     "videoId": "q3-JiTv86ZY",
-     "title": "BREAKING: 5.0 magnitude earthquake ROCKS California",
-     "thumb": "https://i.ytimg.com/vi/q3-JiTv86ZY/hqdefault.jpg",
-     "channel": "Fox News",
-     "lean": 2,
-     "label": "Right"
-    }
-   ]
+   "videos": []
   },
   {
-   "title": "Live updates: Postponed Macy's parade ends; Democrats prepare for Congress takeover",
-   "summary": "The Macy’s Thanksgiving Day Parade wrapped up Saturday afternoon with clear skies after it was postponed for the first time in the event's 100-year history due to poor weather conditions. Officials opted to delay the iconic New York City celebration as severe storms and flooding ",
-   "category": "Politics",
-   "leans": [
-    -1,
-    0,
-    1,
-    2
-   ],
-   "span": 3,
-   "n_sources": 6,
-   "balance": {
-    "l": 2,
-    "c": 2,
-    "r": 2
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Macy's Thanksgiving Day Parade brings out crowds after being postponed",
-     "url": "https://www.cbsnews.com/news/macys-thanksgiving-day-parade-2026-nyc/"
-    },
-    {
-     "name": "PBS NewsHour",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns",
-     "url": "https://www.pbs.org/newshour/nation/postponed-macys-100th-thanksgiving-day-parade-gets-a-do-over-with-100-balloons-and-1000-clowns"
-    },
-    {
-     "name": "The Hill",
-     "lean": 0,
-     "label": "Center",
-     "title": "Live updates: Postponed Macy's parade ends; Democrats prepare for Congress takeover",
-     "url": "https://thehill.com/homenews/state-watch/6245941-live-updates-macys-parade-democrats-congress/"
-    },
-    {
-     "name": "Axios",
-     "lean": 0,
-     "label": "Center",
-     "title": "Macy's Thanksgiving parade postponed for the first time in the event's history",
-     "url": "https://www.axios.com/2026/11/25/macys-thanksgiving-parade-2026-balloons-weather"
-    },
-    {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Blue Hippo balloon returns to Macy’s Thanksgiving Day Parade 95 years after being lost",
-     "url": "https://nypost.com/2026/11/28/us-news/blue-hippo-returns-to-macys-parade-95-years-after-original-went-missing-in-wild-contest/"
-    },
-    {
-     "name": "Newsmax",
-     "lean": 2,
-     "label": "Right",
-     "title": "Macy's 100th Thanksgiving Parade Gets a Do-Over",
-     "url": "https://www.newsmax.com/newsfront/macys-thanksgiving-day-parade/2026/11/28/id/1277760"
-    }
-   ],
-   "factchecks": [],
-   "videos": [
-    {
-     "videoId": "7xbkkwN-o3E",
-     "title": "Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns",
-     "thumb": "https://i.ytimg.com/vi/7xbkkwN-o3E/hqdefault.jpg",
-     "channel": "AP",
-     "lean": 0,
-     "label": "Center"
-    },
-    {
-     "videoId": "zu-EycmdEp0",
-     "title": "Macy’s Thanksgiving Day Parade balloons reinflated ahead of rescheduled event. #NewYork #BBCNews",
-     "thumb": "https://i.ytimg.com/vi/zu-EycmdEp0/hqdefault.jpg",
-     "channel": "BBC News",
-     "lean": 0,
-     "label": "Center"
-    },
-    {
-     "videoId": "jJgE3bi3O-c",
-     "title": "Macy’s 100th Thanksgiving Day Parade kicks off in NYC",
-     "thumb": "https://i.ytimg.com/vi/jJgE3bi3O-c/hqdefault.jpg",
-     "channel": "NBC News",
-     "lean": -1,
-     "label": "Lean Left"
-    }
-   ]
-  },
-  {
-   "title": "Melania Trump urges Democratic governors to put 'children above politics' on foster care initiative",
-   "summary": "Melania Trump says all Republican governors have backed Fostering the Future Accounts, urging Democratic holdouts to put children above politics.",
+   "title": "ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media",
+   "summary": "A federal class action, backed by the American Civil Liberties Union, seeks a court order enjoining the Justice Department and Department of Homeland Security from conducting a \"bad-faith investigation\" that violates the anonymous individuals' First Amendment free speech rights.",
    "category": "Politics",
    "leans": [
     -1,
@@ -689,21 +579,37 @@
    "blindspot": null,
    "sources": [
     {
-     "name": "Politico",
+     "name": "PBS NewsHour",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Democratic Governors’ 2028 picks",
-     "url": "https://www.politico.com/video/2026/11/20/democratic-governors-2028-picks-2235294"
+     "title": "ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media",
+     "url": "https://www.pbs.org/newshour/nation/aclu-seeks-court-order-blocking-trump-administrations-efforts-to-unmask-ice-critics-on-social-media"
     },
     {
      "name": "Fox News",
      "lean": 2,
      "label": "Right",
-     "title": "Melania Trump urges Democratic governors to put 'children above politics' on foster care initiative",
-     "url": "https://www.foxnews.com/politics/melania-trump-urges-democratic-governors-put-children-above-politics-foster-care-initiative"
+     "title": "Trump admin sued over bid to unmask ICE critics, including one who wrote 'I want to kill ICE'",
+     "url": "https://www.foxnews.com/politics/trump-admin-sued-bid-unmask-ice-critics-including-one-who-wrote-i-want-kill-ice"
     }
    ],
-   "factchecks": [],
+   "factchecks": [
+    {
+     "org": "FactCheck.org",
+     "title": "Trump Officials Overstate Role in Drug-Death Decline",
+     "link": "https://www.factcheck.org/2026/11/trump-officials-overstate-role-in-drug-death-decline/"
+    },
+    {
+     "org": "FactCheck.org",
+     "title": "Trump’s Misguided Claim That ‘They’ Waited to Lower Gas Prices Until After the Midterms",
+     "link": "https://www.factcheck.org/2026/11/trumps-misguided-claim-that-they-waited-to-lower-gas-prices-until-after-the-midterms/"
+    },
+    {
+     "org": "Full Fact",
+     "title": "No, King Charles hasn’t welcomed a ‘new global order’ and a ‘single global government’ based in Tel Aviv",
+     "link": "https://fullfact.org/culture-and-society/king-charles-hasnt-welcomed-single-global-government/"
+    }
+   ],
    "videos": []
   },
   {
@@ -757,9 +663,103 @@
    "videos": [
     {
      "videoId": "iA_mtn1fKZo",
-     "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+     "title": "An explosion at a school in Afghanistan kills 10 people and wounds 110",
      "thumb": "https://i.ytimg.com/vi/iA_mtn1fKZo/hqdefault.jpg",
      "channel": "AP",
+     "lean": 0,
+     "label": "Center"
+    }
+   ]
+  },
+  {
+   "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+   "summary": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecaster warn of more rain Rivers overflowed across northern Peru and coastal Ecuador on Saturday, prompting water rescues, evacuations and road closures as relentless storms dumped rain on the ",
+   "category": "World",
+   "leans": [
+    -1,
+    1
+   ],
+   "span": 2,
+   "n_sources": 3,
+   "balance": {
+    "l": 2,
+    "c": 0,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+     "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Rivers overflow in Peru and Ecuador as a powerful El Niño drenches the region",
+     "url": "https://www.pbs.org/newshour/world/rivers-overflow-in-peru-and-ecuador-as-a-powerful-el-nino-drenches-the-region"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Rivers overflow in Peru and Ecuador as a powerful El Nino drenches the region",
+     "url": "https://www.washingtontimes.com/news/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Netanyahu Offers Eisenkot First Turn as Israel PM",
+   "summary": "Israeli Prime Minister Benjamin Netanyahu offered Saturday to let political rival Gadi Eisenkot take the first turn as prime minister in a power-sharing government, prompting Eisenkot to invite Netanyahu to immediate negotiations.",
+   "category": "World",
+   "leans": [
+    0,
+    1,
+    2
+   ],
+   "span": 2,
+   "n_sources": 3,
+   "balance": {
+    "l": 0,
+    "c": 1,
+    "r": 2
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "lean": 0,
+     "label": "Center",
+     "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+     "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss"
+    },
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Netanyahu offers to temporarily step aside in power sharing deal with rival Eisenkot",
+     "url": "https://nypost.com/2026/11/28/world-news/benjamin-netanyahu-offers-to-temporarily-step-aside-in-power-sharing-deal-with-rival-gadi-eisenkot/"
+    },
+    {
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "Netanyahu Offers Eisenkot First Turn as Israel PM",
+     "url": "https://www.newsmax.com/newsfront/netanyahu-eisenkot-israel/2026/11/28/id/1277771"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "DC_hcg6yQ8A",
+     "title": "Gadi Eisenkot invites Benjamin Netanyahu for immediate Israeli coalition talks",
+     "thumb": "https://i.ytimg.com/vi/DC_hcg6yQ8A/hqdefault.jpg",
+     "channel": "Al Jazeera",
      "lean": 0,
      "label": "Center"
     }
@@ -787,15 +787,15 @@
      "name": "Newsweek",
      "lean": 0,
      "label": "Center",
-     "title": "Jeremiah Smith Breaks Another Ohio State Record vs Michigan",
-     "url": "https://www.newsweek.com/sports/ncaa/jeremiah-smith-breaks-another-ohio-state-record-vs-michigan-12775939"
+     "title": "Jeremiah Smith Crowned Ohio State’s Best-Ever WR by Jaxon Smith-Njigba",
+     "url": "https://www.newsweek.com/sports/ncaa/jeremiah-smith-crowned-ohio-states-best-ever-wr-by-jaxon-smith-njigba-12776039"
     },
     {
      "name": "New York Post",
      "lean": 1,
      "label": "Lean Right",
-     "title": "Ohio State-Michigan descends into chaos with punches thrown in brawl that got every single player flagged",
-     "url": "https://nypost.com/2026/11/28/sports/ohio-state-michigan-descends-into-chaos-with-punches-thrown-in-brawl/"
+     "title": "Ohio State shuts out Michigan in historic rivalry win as Jeremiah Smith keeps adding to Heisman case",
+     "url": "https://nypost.com/2026/11/28/sports/ohio-state-shuts-out-michigan-in-historic-rivalry-win/"
     },
     {
      "name": "Fox News",
@@ -809,9 +809,9 @@
    "videos": []
   },
   {
-   "title": "Live updates: The best Black Friday deals up to 70% off, handpicked by a shopping expert",
-   "summary": "We found the top trending Black Friday 2026 deals across Amazon, Target, Walmart and more. Don’t miss these worthwhile steals before they sell out.",
-   "category": "General",
+   "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+   "summary": "Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’ Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of the UN human rights ch",
+   "category": "World",
    "leans": [
     -1,
     1
@@ -826,18 +826,88 @@
    "blindspot": null,
    "sources": [
     {
-     "name": "NBC News",
+     "name": "The Guardian",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Live updates: The best Black Friday deals up to 70% off, handpicked by a shopping expert",
-     "url": "https://www.nbcnews.com/select/shopping/best-black-friday-deals-11-27-2026-rcna611358"
+     "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+     "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories"
     },
     {
-     "name": "New York Post",
+     "name": "Washington Times",
      "lean": 1,
      "label": "Lean Right",
-     "title": "Medicube’s extended Black Friday deals start at $11 for celeb-loved skin care",
-     "url": "https://pagesix.com/2026/11/28/style/medicube-skincares-extended-black-friday-deals-start-at-11-on-amazon/"
+     "title": "Costa Rica blocks U.N.'s Palestinian specialist from entering country, citing terrorism",
+     "url": "https://www.washingtontimes.com/news/2026/nov/28/costa-rica-blocks-uns-palestinian-specialist-entering-country-citing/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "College Board investigates AI cyberattack gaining access to student information",
+   "summary": "College Board is investigating a cyberattack it believes was carried out with artificial intelligence tools after hackers gained access to systems students and professionals use to create accounts and apply for financial aid. The nonprofit organization, which administers the SAT ",
+   "category": "Tech",
+   "leans": [
+    -1,
+    1
+   ],
+   "span": 2,
+   "n_sources": 2,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "College Board says it hit by cyberattack during college applications season",
+     "url": "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/"
+    },
+    {
+     "name": "Washington Examiner",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "College Board investigates AI cyberattack gaining access to student information",
+     "url": "https://www.washingtonexaminer.com/policy/education/4816974/college-board-investigate-ai-cyberattack/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "South African citizen scientists uncover hidden urban world with hotels for solitary bees",
+   "summary": "The hive-dwelling managed western honeybee is among the world's best-studied insects, but most of the more than 20,000 bee species known worldwide are solitary, making them harder to locate and monitor.",
+   "category": "World",
+   "leans": [
+    -1,
+    1
+   ],
+   "span": 2,
+   "n_sources": 2,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "South African citizen scientists uncover hidden urban world with hotels for solitary bees",
+     "url": "https://www.pbs.org/newshour/science/south-african-citizen-scientists-uncover-hidden-urban-world-with-hotels-for-solitary-bees"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "South African citizen scientists uncover hidden urban world with hotels for solitary bees",
+     "url": "https://www.washingtontimes.com/news/2026/nov/28/south-african-citizen-scientists-uncover-hidden-urban-world-hotels/"
     }
    ],
    "factchecks": [],
@@ -878,56 +948,12 @@
    "factchecks": [],
    "videos": [
     {
-     "videoId": "adJaXwSY0Do",
-     "title": "American Airlines planes CLIP WINGS before takeoff",
-     "thumb": "https://i.ytimg.com/vi/adJaXwSY0Do/hqdefault.jpg",
-     "channel": "Fox News",
-     "lean": 2,
-     "label": "Right"
-    }
-   ]
-  },
-  {
-   "title": "Netanyahu Offers Eisenkot First Turn as Israel PM",
-   "summary": "Israeli Prime Minister Benjamin Netanyahu offered Saturday to let political rival Gadi Eisenkot take the first turn as prime minister in a power-sharing government, prompting Eisenkot to invite Netanyahu to immediate negotiations.",
-   "category": "World",
-   "leans": [
-    0,
-    2
-   ],
-   "span": 2,
-   "n_sources": 2,
-   "balance": {
-    "l": 0,
-    "c": 1,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "lean": 0,
-     "label": "Center",
-     "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
-     "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss"
-    },
-    {
-     "name": "Newsmax",
-     "lean": 2,
-     "label": "Right",
-     "title": "Netanyahu Offers Eisenkot First Turn as Israel PM",
-     "url": "https://www.newsmax.com/newsfront/netanyahu-eisenkot-israel/2026/11/28/id/1277771"
-    }
-   ],
-   "factchecks": [],
-   "videos": [
-    {
-     "videoId": "DC_hcg6yQ8A",
-     "title": "Gadi Eisenkot invites Benjamin Netanyahu for immediate Israeli coalition talks",
-     "thumb": "https://i.ytimg.com/vi/DC_hcg6yQ8A/hqdefault.jpg",
-     "channel": "Al Jazeera",
-     "lean": 0,
-     "label": "Center"
+     "videoId": "I2WaSZzkSCs",
+     "title": "Two American Airlines planes bump wings at Reagan National Airport",
+     "thumb": "https://i.ytimg.com/vi/I2WaSZzkSCs/hqdefault.jpg",
+     "channel": "ABC News",
+     "lean": -1,
+     "label": "Lean Left"
     }
    ]
   },
@@ -965,6 +991,80 @@
    ],
    "factchecks": [],
    "videos": []
+  },
+  {
+   "title": "Live updates: Postponed Macy's parade ends; Democrats prepare for Congress takeover",
+   "summary": "The Macy’s Thanksgiving Day Parade wrapped up Saturday afternoon with clear skies after it was postponed for the first time in the event's 100-year history due to poor weather conditions. Officials opted to delay the iconic New York City celebration as severe storms and flooding ",
+   "category": "Politics",
+   "leans": [
+    -1,
+    0
+   ],
+   "span": 1,
+   "n_sources": 4,
+   "balance": {
+    "l": 2,
+    "c": 2,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Macy's Thanksgiving Day Parade brings out crowds after being postponed",
+     "url": "https://www.cbsnews.com/news/macys-thanksgiving-day-parade-2026-nyc/"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns",
+     "url": "https://www.pbs.org/newshour/nation/postponed-macys-100th-thanksgiving-day-parade-gets-a-do-over-with-100-balloons-and-1000-clowns"
+    },
+    {
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "Live updates: Postponed Macy's parade ends; Democrats prepare for Congress takeover",
+     "url": "https://thehill.com/homenews/state-watch/6245941-live-updates-macys-parade-democrats-congress/"
+    },
+    {
+     "name": "Axios",
+     "lean": 0,
+     "label": "Center",
+     "title": "Macy's Thanksgiving parade postponed for the first time in the event's history",
+     "url": "https://www.axios.com/2026/11/25/macys-thanksgiving-parade-2026-balloons-weather"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "7xbkkwN-o3E",
+     "title": "Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns",
+     "thumb": "https://i.ytimg.com/vi/7xbkkwN-o3E/hqdefault.jpg",
+     "channel": "AP",
+     "lean": 0,
+     "label": "Center"
+    },
+    {
+     "videoId": "zu-EycmdEp0",
+     "title": "Macy’s Thanksgiving Day Parade balloons reinflated ahead of rescheduled event. #NewYork #BBCNews",
+     "thumb": "https://i.ytimg.com/vi/zu-EycmdEp0/hqdefault.jpg",
+     "channel": "BBC News",
+     "lean": 0,
+     "label": "Center"
+    },
+    {
+     "videoId": "jJgE3bi3O-c",
+     "title": "Macy’s 100th Thanksgiving Day Parade kicks off in NYC",
+     "thumb": "https://i.ytimg.com/vi/jJgE3bi3O-c/hqdefault.jpg",
+     "channel": "NBC News",
+     "lean": -1,
+     "label": "Lean Left"
+    }
+   ]
   },
   {
    "title": "Zelenskyy questions Trump’s ‘strange’ reference to Putin as a ‘friend’",
@@ -1045,14 +1145,6 @@
    "factchecks": [],
    "videos": [
     {
-     "videoId": "zau6kA-W9sw",
-     "title": "Funeral held in Gaza for two security staff from Doctors Without Borders killed in Israeli strike",
-     "thumb": "https://i.ytimg.com/vi/zau6kA-W9sw/hqdefault.jpg",
-     "channel": "AP",
-     "lean": 0,
-     "label": "Center"
-    },
-    {
      "videoId": "zwvLKQKsPIE",
      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says. #BBCNews",
      "thumb": "https://i.ytimg.com/vi/zwvLKQKsPIE/hqdefault.jpg",
@@ -1067,13 +1159,21 @@
      "channel": "ABC News",
      "lean": -1,
      "label": "Lean Left"
+    },
+    {
+     "videoId": "X_YMBI7n6Zs",
+     "title": "MSF condemns Israeli ‘direct hit’ on its Gaza clinic",
+     "thumb": "https://i.ytimg.com/vi/X_YMBI7n6Zs/hqdefault.jpg",
+     "channel": "Al Jazeera",
+     "lean": 0,
+     "label": "Center"
     }
    ]
   },
   {
-   "title": "OCC shutters United Fidelity Bank, marking biggest US bank failure in 2 years",
-   "summary": "Federal regulators closed Indiana-based United Fidelity Bank, handing over its nearly $6 billion assets to First Citizens Bank in the biggest U.S. bank failure in over two years. The Office of the Comptroller of the Currency (OCC) appointed Friday the Federal Deposit Insurance Co",
-   "category": "Economy",
+   "title": "Rams teammates rally around Puka Nacua during difficult Thanksgiving",
+   "summary": "Konata Mumpfield shares a heartwarming Thanksgiving photo of Rams receivers supporting Puka Nacua amid knee surgery, an NFL suspension and an uncertain future.",
+   "category": "World",
    "leans": [
     0,
     1
@@ -1088,18 +1188,18 @@
    "blindspot": null,
    "sources": [
     {
-     "name": "The Hill",
+     "name": "Newsweek",
      "lean": 0,
      "label": "Center",
-     "title": "OCC shutters United Fidelity Bank, marking biggest US bank failure in 2 years",
-     "url": "https://thehill.com/business/6246057-comptroller-united-fidelity-bank-failure/"
+     "title": "New Puka Nacua Update Offers Rams Fans Glimmer of Hope",
+     "url": "https://www.newsweek.com/sports/nfl/new-puka-nacua-update-offers-rams-fans-glimmer-of-hope-12776032"
     },
     {
-     "name": "Washington Examiner",
+     "name": "New York Post",
      "lean": 1,
      "label": "Lean Right",
-     "title": "FDIC seizes United Fidelity Bank in biggest bank failure in years",
-     "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4816935/fdic-seize-united-fidelity-bank-failure/"
+     "title": "Rams teammates rally around Puka Nacua during difficult Thanksgiving",
+     "url": "https://nypost.com/2026/11/28/sports/rams-receivers-puka-nacua-thanksgiving/"
     }
    ],
    "factchecks": [],
@@ -1197,6 +1297,40 @@
    ]
   },
   {
+   "title": "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels",
+   "summary": "A powerful storm knocked out power for nearly 1 million customers and flooded streets. And, experts predict inflation will not dampen American spending for the holidays",
+   "category": "Economy",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 2,
+   "balance": {
+    "l": 2,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": "right",
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels",
+     "url": "https://www.npr.org/2026/11/27/g-s1-156004/up-first-newsletter-thanksgiving-storm-black-friday-shopping-asylum-supreme-court"
+    },
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Millions clean up after massive Thanksgiving storms on East Coast",
+     "url": "https://abcnews.com/US/millions-clean-after-massive-thanksgiving-storms-flood-streets/story?id=138484179"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
    "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
    "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
    "category": "General",
@@ -1225,47 +1359,6 @@
      "label": "Center",
      "title": "Dozens reported killed in series of Myanmar air attacks",
      "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "lean": 0,
-     "label": "Center",
-     "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Trump demands investigation into GDP data revisions",
-   "summary": "President Trump called for an investigation into the government's economic statistics on Thursday, alleging without evidence that growth figures released before the midterm elections were deliberately understated. Why it matters: Revisions to GDP are routine and reflect more comp",
-   "category": "Politics",
-   "leans": [
-    0
-   ],
-   "span": 0,
-   "n_sources": 2,
-   "balance": {
-    "l": 0,
-    "c": 2,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CNBC",
-     "lean": 0,
-     "label": "Center",
-     "title": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
-     "url": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html"
-    },
-    {
-     "name": "Axios",
-     "lean": 0,
-     "label": "Center",
-     "title": "Trump demands investigation into GDP data revisions",
-     "url": "https://www.axios.com/2026/11/26/trump-gdp-investigation-economy-statistics"
     }
    ],
    "factchecks": [],
@@ -1303,44 +1396,6 @@
     }
    ],
    "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media",
-   "summary": "A federal class action, backed by the American Civil Liberties Union, seeks a court order enjoining the Justice Department and Department of Homeland Security from conducting a \"bad-faith investigation\" that violates the anonymous individuals' First Amendment free speech rights.",
-   "category": "Politics",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "PBS NewsHour",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media",
-     "url": "https://www.pbs.org/newshour/nation/aclu-seeks-court-order-blocking-trump-administrations-efforts-to-unmask-ice-critics-on-social-media"
-    }
-   ],
-   "factchecks": [
-    {
-     "org": "FactCheck.org",
-     "title": "Trump’s Misguided Claim That ‘They’ Waited to Lower Gas Prices Until After the Midterms",
-     "link": "https://www.factcheck.org/2026/11/trumps-misguided-claim-that-they-waited-to-lower-gas-prices-until-after-the-midterms/"
-    },
-    {
-     "org": "Full Fact",
-     "title": "No, King Charles hasn’t welcomed a ‘new global order’ and a ‘single global government’ based in Tel Aviv",
-     "link": "https://fullfact.org/culture-and-society/king-charles-hasnt-welcomed-single-global-government/"
-    }
-   ],
    "videos": []
   },
   {
@@ -1512,33 +1567,6 @@
      "label": "Lean Left",
      "title": "Sudan's lost generation: War is stealing the childhood of millions",
      "url": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels",
-   "summary": "A powerful storm knocked out power for nearly 1 million customers and flooded streets. And, experts predict inflation will not dampen American spending for the holidays",
-   "category": "Economy",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NPR",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels",
-     "url": "https://www.npr.org/2026/11/27/g-s1-156004/up-first-newsletter-thanksgiving-storm-black-friday-shopping-asylum-supreme-court"
     }
    ],
    "factchecks": [],
@@ -1761,33 +1789,6 @@
    "videos": []
   },
   {
-   "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
-   "summary": "Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’ Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of the UN human rights ch",
-   "category": "World",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
-     "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
    "summary": "As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options The small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village in eastern Guatemala, are bone dry. It’s mid-June, and the rai",
    "category": "World",
@@ -1878,33 +1879,6 @@
    "videos": []
   },
   {
-   "title": "Canada’s top court upholds Quebec law barring public sector workers from wearing religious symbols",
-   "summary": "Closely watched decision exposes tensions between minority rights and the power of government to override those rights Canada’s top court has largely upheld a controversial secularism law in the province of Quebec barring public sector workers from wearing conspicuous religious s",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Canada’s top court upholds Quebec law barring public sector workers from wearing religious symbols",
-     "url": "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
    "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local elections , doubling the number of constituencies it controls, in an outcome expected to anger Beijing. Th",
    "category": "Politics",
@@ -1959,8 +1933,8 @@
    "videos": []
   },
   {
-   "title": "New Look at Upcoming Doc on Kate Middleton’s Cancer Journey",
-   "summary": "In a new clip from the highly anticipated documentary, “Heal,” Kate Middleton describes being faced with her own mortality after being diagnosed with cancer and how she found comfort in speaking to others. NBC’s Daniele Hamadjian reports for TODAY.",
+   "title": "Live updates: The best Black Friday deals up to 70% off, handpicked by a shopping expert",
+   "summary": "We found the top trending Black Friday 2026 deals across Amazon, Target, Walmart and more. Don’t miss these worthwhile steals before they sell out.",
    "category": "General",
    "leans": [
     -1
@@ -1978,8 +1952,8 @@
      "name": "NBC News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "New Look at Upcoming Doc on Kate Middleton’s Cancer Journey",
-     "url": "https://www.today.com/video/new-clip-released-from-kate-middleton-s-upcoming-doc-heal-274261061810"
+     "title": "Live updates: The best Black Friday deals up to 70% off, handpicked by a shopping expert",
+     "url": "https://www.nbcnews.com/select/shopping/best-black-friday-deals-11-27-2026-rcna611358"
     }
    ],
    "factchecks": [],
@@ -2094,6 +2068,33 @@
    "videos": []
   },
   {
+   "title": "Arizona father arrested in toddler’s Thanksgiving Day drowning",
+   "summary": "The father was allegedly asleep in an outdoor playhouse when the child wandered over to the pool.",
+   "category": "Politics",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Arizona father arrested in toddler’s Thanksgiving Day drowning",
+     "url": "https://www.nbcnews.com/news/us-news/arizona-father-arrested-toddler-sons-thanksgiving-day-drowning-rcna611696"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
    "title": "Former NBA star Chris Bosh’s Texas home burns in massive fire",
    "summary": "A Texas mansion belonging to former NBA star Chris Bosh was engulfed in flames early Saturday morning, local fire and police officials confirmed.",
    "category": "Economy",
@@ -2121,6 +2122,33 @@
    "videos": []
   },
   {
+   "title": "\"48 Hours\" show schedule",
+   "summary": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "\"48 Hours\" show schedule",
+     "url": "https://www.cbsnews.com/48-hours/episode-schedule/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
    "title": "Gaza strike kills 2 MSF guards whom Israel says were Hamas fighters",
    "summary": "The IDF accused the two men killed of being terrorists posing as humanitarian workers.",
    "category": "World",
@@ -2142,33 +2170,6 @@
      "label": "Lean Left",
      "title": "Gaza strike kills 2 MSF guards whom Israel says were Hamas fighters",
      "url": "https://www.cbsnews.com/news/israel-gaza-msf-doctors-without-borders-strike/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "This week on \"Sunday Morning\" (Nov. 29)",
-   "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "This week on \"Sunday Morning\" (Nov. 29)",
-     "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-nov-29-2026/"
     }
    ],
    "factchecks": [],
@@ -2266,6 +2267,40 @@
      "label": "Lean Left"
     }
    ]
+  },
+  {
+   "title": "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels",
+   "summary": "A powerful storm knocked out power for nearly 1 million customers and flooded streets. And, experts predict inflation will not dampen American spending for the holidays",
+   "category": "Economy",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 2,
+   "balance": {
+    "l": 2,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": "right",
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels",
+     "url": "https://www.npr.org/2026/11/27/g-s1-156004/up-first-newsletter-thanksgiving-storm-black-friday-shopping-asylum-supreme-court"
+    },
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Millions clean up after massive Thanksgiving storms on East Coast",
+     "url": "https://abcnews.com/US/millions-clean-after-massive-thanksgiving-storms-flood-streets/story?id=138484179"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
   },
   {
    "title": "Johnny Depp Brings Scrooge Back From the Dead — And He’s Never Looked Better",
