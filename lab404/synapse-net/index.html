@@ -593,7 +593,18 @@ function stackTable(cols, rows, who, o = {}) { // shared responsibility grid
 }
 
 /* ---------- diagram library ---------- */
-const DG = []; const _DGx = [
+const DG = [
+  { id: "osi", title: "OSI model — 7 layers", objs: ["1.1"], cap: "Bottom to top: Please Do Not Throw Sausage Pizza Away. Each layer's job and its PDU.",
+    svg: () => { const L = [["7 Application","HTTP, DNS, DHCP","data"],["6 Presentation","encryption, formats (TLS)","data"],["5 Session","sessions, dialogs","data"],["4 Transport","TCP / UDP, ports","segment"],["3 Network","IP, routing","packet"],["2 Data Link","MAC, switches","frame"],["1 Physical","cables, signals","bits"]]; let b = ""; L.forEach((l, i) => b += RC(10, 8 + i * 42, 620, 36, { st: HUE[i % 7], sw: 1.8 }) + TX(24, 31 + i * 42, l[0], { a: "start", c: "d-t", w: 700, s: 13 }) + TX(240, 31 + i * 42, l[1], { a: "start", s: 11.5, c: "muted" }) + TX(560, 31 + i * 42, l[2], { a: "start", s: 11, f: HUE[i % 7], w: 700 })); return svgW(640, 310, b, "OSI seven layers"); } },
+  { id: "encap", title: "Encapsulation", objs: ["1.1"], cap: "Each layer wraps the one above: Data to Segment to Packet to Frame to Bits.",
+    svg: () => flow([["Data","application payload"],["Segment","+ TCP/UDP header (ports)"],["Packet","+ IP header (addresses)"],["Frame","+ MAC header and trailer"],["Bits","signals on the wire"]], { h: 182, note: "De-encapsulation reverses this on receive.", label: "Encapsulation" }) },
+  { id: "ts", title: "Troubleshooting methodology", objs: ["5.1"], cap: "CompTIA's 7 steps. Test the theory BEFORE acting; document at the end.",
+    svg: () => flow([["Identify","gather info"],["Theory","probable cause"],["Test","confirm it"],["Plan","of action"],["Implement","or escalate"],["Verify","and prevent"],["Document","findings"]], { h: 186, label: "Troubleshooting steps" }) },
+  { id: "tiers", title: "Three-tier architecture", objs: ["1.6"], cap: "Core moves traffic fast; Distribution applies policy and routing; Access connects devices.",
+    svg: () => flow([["Core","high-speed backbone, no filtering"],["Distribution","routing between VLANs, ACLs, policy"],["Access","end devices plug in here"]], { h: 186, note: "Also called core / aggregation / edge.", label: "Three-tier model" }) },
+  { id: "cloud", title: "Cloud shared responsibility", objs: ["1.3"], cap: "More managed = less on you. In IaaS you run the OS up; the provider runs the hardware.",
+    svg: () => stackTable(["On-prem","IaaS","PaaS","SaaS"], ["Data and access","Application","Runtime / OS","Virtualization","Servers and network"], [[1,1,1,1,1],[1,1,1,0,0],[1,1,0,0,0],[1,0,0,0,0]], { note: "Your data and who can access it is always your job." }) },
+]; const _DGx = [
   { id: "ir", title: "Incident response lifecycle", objs: ["4.8"], cap: "Your #1 gap. Learn the order and what each phase is FOR.",
     svg: () => flow([["Prepare", "Policies, playbooks, team, tools"], ["Detect", "Alerts and monitoring surface indicators"], ["Analyze", "Confirm it's real, scope it, rate severity"], ["Contain", "Limit spread: isolate, disable. Not root cause"], ["Eradicate", "Remove malware, backdoors, the root cause"], ["Recover", "Restore and validate before going live"], ["Lessons", "Review what failed, improve the process"]], { h: 200, loop: "feeds the next preparation", note: "Trap: containment limits impact; eradication removes the cause.", label: "Incident response lifecycle" }) },
   { id: "cia", title: "CIA triad + non-repudiation", objs: ["1.2"], cap: "Three goals, three families of controls.",
@@ -627,7 +638,15 @@ const DGID = Object.fromEntries(DG.map(d => [d.id, d]));
 const DG_BY_OBJ = {}; DG.forEach(d => d.objs.forEach(o => (DG_BY_OBJ[o] = DG_BY_OBJ[o] || []).push(d)));
 
 /* ---------- games data ---------- */
-const SEQS = []; const _SEQSx = [
+const SEQS = [
+  { id: "osi", title: "OSI model, bottom to top", obj: "1.1", items: [["Physical","bits on the wire"],["Data Link","MAC, frames, switches"],["Network","IP, routing"],["Transport","TCP/UDP, ports"],["Session","sessions, dialogs"],["Presentation","formats, encryption"],["Application","user-facing protocols"]] },
+  { id: "encap", title: "Encapsulation, top to bottom", obj: "1.1", items: [["Data","application message"],["Segment","Transport adds TCP/UDP header"],["Packet","Network adds IP header"],["Frame","Data Link adds MAC header/trailer"],["Bits","Physical sends signals"]] },
+  { id: "tcp", title: "TCP three-way handshake", obj: "1.1", items: [["SYN","client asks to connect"],["SYN-ACK","server acknowledges and responds"],["ACK","client confirms; connection open"]] },
+  { id: "troubleshoot", title: "Troubleshooting methodology", obj: "5.1", items: [["Identify the problem","gather info, question users"],["Establish a theory","of probable cause"],["Test the theory","confirm or re-think"],["Plan of action","and identify effects"],["Implement the solution","or escalate"],["Verify functionality","and apply prevention"],["Document","findings, actions, outcomes"]] },
+  { id: "dora", title: "DHCP lease (DORA)", obj: "1.4", items: [["Discover","client broadcasts for a server"],["Offer","server offers an IP"],["Request","client requests that offer"],["Acknowledge","server confirms the lease"]] },
+  { id: "dns", title: "DNS resolution order", obj: "1.4", items: [["Local cache","resolved recently?"],["Hosts file","static local mapping"],["Recursive resolver","ISP or public DNS"],["Root server","points to the TLD"],["TLD server",".com / .org server"],["Authoritative server","returns the record"]] },
+  { id: "subnet", title: "Subnet a network", obj: "1.7", items: [["Read the prefix / mask","e.g. /26 = .192"],["Block size = 256 minus mask octet","256 - 192 = 64"],["List the boundaries","0, 64, 128, 192"],["Network address","boundary at/below the host"],["Broadcast address","one below the next boundary"],["Usable range","between network and broadcast"]] },
+]; const _SEQSx = [
   { id: "ir", title: "Incident response order", obj: "4.8", items: [["Preparation", "policies, playbooks, tools"], ["Detection", "spot the indicators"], ["Analysis", "confirm, scope, severity"], ["Containment", "limit spread"], ["Eradication", "remove the cause"], ["Recovery", "restore and validate"], ["Lessons learned", "improve the process"]] },
   { id: "change", title: "Change management", obj: "1.3", items: [["Assess", "impact and risk"], ["Test", "in a controlled environment"], ["Approve", "get sign-off"], ["Apply", "implement, off-peak"]] },
   { id: "pki", title: "Getting a certificate", obj: "1.4", items: [["Generate key pair + CSR", "you do this"], ["Submit CSR to the CA", "request"], ["CA validates and signs", "the CA does this"], ["Certificate issued", "you receive it"], ["Install and serve it", "clients can now trust it"], ["Check CRL / OCSP", "is it revoked?"]] },
@@ -638,11 +657,23 @@ const SEQS = []; const _SEQSx = [
   { id: "dr", title: "Recovery site: fastest to slowest", obj: "3.4", items: [["Hot site", "near-instant"], ["Warm site", "hours to days"], ["Cold site", "slowest, cheapest"]] },
   { id: "osi", title: "OSI: bottom to top", obj: "3.2", items: [["Physical", ""], ["Data link", ""], ["Network", ""], ["Transport", ""], ["Session", ""], ["Presentation", ""], ["Application", ""]] },
 ];
-const SORTS = []; const _SORTSx = [
+const SORTS = [
+  { id: "osilayer", title: "Devices by OSI layer", obj: "1.1", buckets: ["Layer 1 Physical","Layer 2 Data Link","Layer 3 Network"], items: [["Hub",0],["Repeater",0],["Media converter",0],["Switch",1],["Bridge",1],["Wireless access point",1],["Router",2],["Layer 3 switch",2],["Firewall (routed)",2]] },
+  { id: "media", title: "Transmission media", obj: "1.5", buckets: ["Copper","Fiber","Wireless"], items: [["Cat6 UTP",0],["Coaxial (RG-6)",0],["Twinaxial",0],["Single-mode (SMF)",1],["Multimode (MMF)",1],["LC / SC connector",1],["802.11 Wi-Fi",2],["Bluetooth",2],["Cellular / LTE",2]] },
+  { id: "transport", title: "TCP vs UDP", obj: "1.4", buckets: ["TCP (reliable)","UDP (fast)"], items: [["HTTP / HTTPS",0],["SSH",0],["FTP",0],["SMTP",0],["DNS query",1],["DHCP",1],["SNMP",1],["TFTP",1],["VoIP / RTP",1]] },
+  { id: "ipv4", title: "IPv4 address types", obj: "1.7", buckets: ["Public","Private","APIPA","Loopback"], items: [["8.8.8.8",0],["172.67.4.9",0],["192.168.1.10",1],["10.0.0.5",1],["172.16.5.4",1],["169.254.3.7",2],["169.254.99.1",2],["127.0.0.1",3]] },
+]; const _SORTSx = [
   { id: "controls", title: "Control categories", obj: "1.1", buckets: ["Technical", "Managerial", "Operational", "Physical"], items: [["Firewall rule", 0], ["Full-disk encryption", 0], ["Multi-factor authentication", 0], ["Risk assessment", 1], ["Security policy", 1], ["Incident response plan", 1], ["Security awareness training session", 2], ["Configuration management", 2], ["Routine backup run by staff", 2], ["Badge reader", 3], ["Bollards", 3], ["Security cameras", 3]] },
   { id: "factors", title: "Authentication factors", obj: "4.6", buckets: ["Know", "Have", "Are", "Somewhere"], items: [["Password", 0], ["PIN", 0], ["Security question", 0], ["Smart card", 1], ["Hardware token", 1], ["Authenticator app code", 1], ["Fingerprint", 2], ["Iris scan", 2], ["Face recognition", 2], ["GPS location", 3], ["IP address range", 3], ["Geofence", 3]] },
 ];
-const MATCHES = []; const _MATCHESx = [
+const MATCHES = [
+  { id: "ports", title: "Common ports", obj: "1.4", pairs: [["22","SSH, secure remote shell"],["53","DNS, name resolution"],["80","HTTP, web"],["443","HTTPS, secure web"],["25","SMTP, sending mail"],["3389","RDP, remote desktop"],["161","SNMP, network management"],["123","NTP, time sync"]] },
+  { id: "routing", title: "Routing protocols", obj: "2.1", pairs: [["OSPF","Link-state interior, uses cost"],["RIP","Distance-vector, hop count, max 15"],["BGP","Path-vector, the internet's exterior protocol"],["EIGRP","Cisco advanced distance-vector"]] },
+  { id: "topologies", title: "Network topologies", obj: "1.6", pairs: [["Star","every node to a central switch"],["Mesh","every node to every other node"],["Bus","one shared backbone cable"],["Ring","each node to two neighbors in a loop"],["Hybrid","a mix, e.g. star of stars"]] },
+  { id: "tools", title: "Troubleshooting tools", obj: "5.3", pairs: [["ping","tests reachability (ICMP)"],["traceroute","shows the hop-by-hop path"],["nslookup / dig","queries DNS records"],["ipconfig / ifconfig","shows local IP settings"],["netstat","active connections and ports"],["tcpdump","captures and inspects packets"]] },
+  { id: "wifi", title: "Wi-Fi security", obj: "2.3", pairs: [["WEP","old, broken, avoid"],["WPA2","AES-CCMP, long the standard"],["WPA3","current, SAE, forward secrecy"],["802.1X","enterprise auth via RADIUS"]] },
+  { id: "cloud", title: "Cloud service models", obj: "1.3", pairs: [["IaaS","you manage OS and up; they run hardware"],["PaaS","you deploy apps; they manage runtime/OS"],["SaaS","you just use the software"]] },
+]; const _MATCHESx = [
   { id: "social", title: "Social engineering", obj: "2.2", pairs: [["Phishing", "Broad deceptive email to many people"], ["Spear phishing", "Targeted at one person with personal detail"], ["Vishing", "Phishing by voice call"], ["Smishing", "Phishing by text message"], ["Pretexting", "Invented backstory to extract info"], ["Impersonation", "Posing as a specific trusted person"], ["Typosquatting", "Lookalike domain with a typo"], ["Watering hole", "Compromise a site the target visits"]] },
   { id: "contracts", title: "Agreements", obj: "5.3", pairs: [["MOU", "Preliminary, non-binding statement of shared intent"], ["SOW", "Project scope, deliverables and timeline"], ["NDA", "Protects confidential information"], ["SLA", "Measurable service levels and metrics"], ["BPA", "Long-term partnership terms: goals, money, IP"], ["MSA", "Master terms for repeated future work"]] },
   { id: "access", title: "Access control models", obj: "4.6", pairs: [["DAC", "Owner decides who gets access"], ["MAC", "System enforces labels and clearances"], ["RBAC", "Access follows the job role"], ["ABAC", "Attributes and context decide"], ["Rule-based", "Fixed rules apply to everyone"]] },
@@ -1525,7 +1556,7 @@ VIEWS.progress = function () {
 /* ---------------- boot ---------------- */
 (function boot() {
   document.body.append(buildShell()); render(); addEventListener("hashchange", render);
-  if (!S.first) { S.first = Date.now(); save(); setTimeout(() => toast("Welcome. Your past attempts are already loaded: the map shows where you stand."), 700); }
+  if (!S.first) { S.first = Date.now(); save(); setTimeout(() => toast("Welcome to Synapse Net+. Each node on the map is an objective — it lights up as you study."), 700); }
   (async () => {
     try {
       const db = await window.claude.use("db"); if (!db) { dbNote = "Saved on this device"; refreshRail(); return; }
