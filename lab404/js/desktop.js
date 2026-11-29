@@ -32,6 +32,7 @@
     "chapters-4": { title: "Network+ \u2014 Chapters", icon: "\ud83c\udf10" },
     "chapters-3": { title: "Security+ \u2014 Chapters", icon: "🛡️" },
     "synapse":    { title: "Synapse — Security+ Study Hub", icon: "🧠" },
+    "synapse-net": { title: "Synapse — Network+ Study Hub", icon: "🧠" },
     "practice":   { title: "Practice Test",           icon: "🎯" },
     "flashcards": { title: "Flashcards",               icon: "🃏" },
     "review":     { title: "Review Checklist",         icon: "📋" },
@@ -117,6 +118,7 @@
       certKey: "netplus",
       core: 4,
       apps: [
+        { app: "synapse-net", icon: "🧠", label: "Synapse" },
         { app: "chapters-4", icon: "🌐", label: "Chapters" },
         { app: "practice",   icon: "🎯", label: "Practice Test" },
         { app: "flashcards", icon: "🃏", label: "Flashcards" },
@@ -850,6 +852,17 @@
               '<a href="synapse/index.html" target="_blank" rel="noopener" style="font-size:0.75rem;color:var(--text-muted);">Open full screen &#8599;</a>' +
             '</div>' +
             '<iframe src="synapse/index.html" title="Synapse Security+ study zone" style="flex:1;width:100%;border:0;background:#fff;"></iframe>' +
+          '</div>';
+      } else if (app === "synapse-net") {
+        /* Standalone Network+ Synapse (built by study-materials/network-plus/study-zone/build_public_net.py) */
+        content.style.padding = "0";
+        content.style.overflow = "hidden";
+        content.innerHTML =
+          '<div style="display:flex;flex-direction:column;height:100%;">' +
+            '<div style="display:flex;justify-content:flex-end;padding:4px 8px;border-bottom:1px solid var(--border);">' +
+              '<a href="synapse-net/index.html" target="_blank" rel="noopener" style="font-size:0.75rem;color:var(--text-muted);">Open full screen &#8599;</a>' +
+            '</div>' +
+            '<iframe src="synapse-net/index.html" title="Synapse Network+ study zone" style="flex:1;width:100%;border:0;background:#fff;"></iframe>' +
           '</div>';
       } else if (app === "practice") {
         if (window.PracticeLoader) {
