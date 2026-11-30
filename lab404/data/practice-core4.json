@@ -3773,6 +3773,203 @@
   "chapter_title": "Cloud & Modern Network Environments"
  },
  {
+  "q": "A wireless link becomes badly degraded every time it rains heavily. Which OSI layer should the technician troubleshoot first?",
+  "options": [
+   "Layer 2 (Data Link)",
+   "Layer 4 (Transport)",
+   "Layer 1 (Physical)",
+   "Layer 3 (Network)"
+  ],
+  "answer": 2,
+  "answers": [
+   2
+  ],
+  "multi": false,
+  "explanation": "The Physical layer (Layer 1) carries the actual signal over the medium, including radio. Weather degrading a wireless signal is physical interference, so Layer 1 is where you start. Transport, Network, and Data Link do not touch the raw signal.",
+  "objective": "1.1",
+  "objectives": [
+   "1.1"
+  ],
+  "combined": false,
+  "original": true,
+  "chapter": 1,
+  "chapter_title": "The OSI Model & What's on the Network"
+ },
+ {
+  "q": "Which devices operate at the Data Link layer of the OSI model? (Choose three.)",
+  "options": [
+   "Hub",
+   "Network interface card (NIC)",
+   "Bridge",
+   "Router",
+   "Switch",
+   "Repeater"
+  ],
+  "answer": 1,
+  "answers": [
+   1,
+   2,
+   4
+  ],
+  "multi": true,
+  "explanation": "Switches, bridges, and NICs read MAC (hardware) addresses, which is Layer 2 work. Hubs and repeaters just regenerate bits (Layer 1), and routers forward by IP address (Layer 3).",
+  "objective": "1.1",
+  "objectives": [
+   "1.1"
+  ],
+  "combined": false,
+  "original": true,
+  "chapter": 1,
+  "chapter_title": "The OSI Model & What's on the Network"
+ },
+ {
+  "q": "Which header fields are added by the Data Link layer during encapsulation? (Choose three.)",
+  "options": [
+   "Source MAC address",
+   "Sequence number",
+   "Window size",
+   "Destination MAC address",
+   "TTL (Time to Live)",
+   "Frame check sequence (checksum)"
+  ],
+  "answer": 0,
+  "answers": [
+   0,
+   3,
+   5
+  ],
+  "multi": true,
+  "explanation": "The Data Link layer frames the payload with source and destination MAC addresses plus a checksum/FCS for error checking. TTL belongs to the Network layer (L3); sequence number and window size belong to the Transport layer (L4).",
+  "objective": "1.1",
+  "objectives": [
+   "1.1"
+  ],
+  "combined": false,
+  "original": true,
+  "chapter": 1,
+  "chapter_title": "The OSI Model & What's on the Network"
+ },
+ {
+  "q": "The TTL (Time to Live) field is added to the PDU at which OSI layer?",
+  "options": [
+   "Layer 3 (Network)",
+   "Layer 4 (Transport)",
+   "Layer 2 (Data Link)",
+   "Layer 1 (Physical)"
+  ],
+  "answer": 0,
+  "answers": [
+   0
+  ],
+  "multi": false,
+  "explanation": "TTL lives in the IP header, which is built at the Network layer (L3). MAC addresses and the checksum are added at L2; sequence number and window size at L4.",
+  "objective": "1.1",
+  "objectives": [
+   "1.1"
+  ],
+  "combined": false,
+  "original": true,
+  "chapter": 1,
+  "chapter_title": "The OSI Model & What's on the Network"
+ },
+ {
+  "q": "The sequence number and window size fields belong to which OSI layer?",
+  "options": [
+   "Layer 3 (Network)",
+   "Layer 4 (Transport)",
+   "Layer 6 (Presentation)",
+   "Layer 2 (Data Link)"
+  ],
+  "answer": 1,
+  "answers": [
+   1
+  ],
+  "multi": false,
+  "explanation": "Sequence numbers (ordering) and window size (flow control) are Transport layer (L4) mechanisms used by TCP. MAC + checksum are L2; IP + TTL are L3.",
+  "objective": "1.1",
+  "objectives": [
+   "1.1"
+  ],
+  "combined": false,
+  "original": true,
+  "chapter": 1,
+  "chapter_title": "The OSI Model & What's on the Network"
+ },
+ {
+  "q": "Which functions are performed by the OSI Transport layer? (Choose three.)",
+  "options": [
+   "End-to-end flow control",
+   "Data segmentation and reassembly",
+   "Reliable delivery with error recovery",
+   "Framing and MAC addressing",
+   "Data formatting and encryption",
+   "Path identification and selection"
+  ],
+  "answer": 0,
+  "answers": [
+   0,
+   1,
+   2
+  ],
+  "multi": true,
+  "explanation": "The Transport layer (L4) segments upper-layer data, provides end-to-end flow control, and offers reliable delivery with error recovery. Path selection is Network (L3), framing and MAC are Data Link (L2), and formatting/encryption is Presentation (L6).",
+  "objective": "1.1",
+  "objectives": [
+   "1.1"
+  ],
+  "combined": false,
+  "original": true,
+  "chapter": 1,
+  "chapter_title": "The OSI Model & What's on the Network"
+ },
+ {
+  "q": "A switch is configured with multiple VLANs to create separate broadcast domains. At which OSI layer is the switch operating to do this?",
+  "options": [
+   "Layer 2 (Data Link)",
+   "Layer 1 (Physical)",
+   "Layer 4 (Transport)",
+   "Layer 3 (Network)"
+  ],
+  "answer": 0,
+  "answers": [
+   0
+  ],
+  "multi": false,
+  "explanation": "VLANs are a Layer 2 (Data Link) technology — the switch segments broadcast domains using VLAN IDs on frames. Routing between those VLANs would be Layer 3, but creating the VLANs themselves is Layer 2.",
+  "objective": "1.2",
+  "objectives": [
+   "1.2"
+  ],
+  "combined": false,
+  "original": true,
+  "chapter": 1,
+  "chapter_title": "The OSI Model & What's on the Network"
+ },
+ {
+  "q": "Which devices operate at the Physical layer of the OSI model? (Choose two.)",
+  "options": [
+   "Router",
+   "Hub",
+   "Repeater",
+   "Switch"
+  ],
+  "answer": 1,
+  "answers": [
+   1,
+   2
+  ],
+  "multi": true,
+  "explanation": "Hubs and repeaters simply regenerate and repeat the electrical signal with no regard to addresses, which is Layer 1 work. Switches operate at Layer 2 (MAC) and routers at Layer 3 (IP).",
+  "objective": "1.2",
+  "objectives": [
+   "1.2"
+  ],
+  "combined": false,
+  "original": true,
+  "chapter": 1,
+  "chapter_title": "The OSI Model & What's on the Network"
+ },
+ {
   "q": "A route to 10.1.1.0/24 exists via both OSPF and a static route. Which is installed?",
   "options": [
    "Neither",
