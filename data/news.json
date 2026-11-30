@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30T05:00:35Z",
- "generated_human": "Nov 30, 2026 · 05:00 UTC",
+ "generated": "2026-11-30T06:00:37Z",
+ "generated_human": "Nov 30, 2026 · 06:00 UTC",
  "sources": [
   {
    "name": "NPR",
@@ -206,12 +206,16 @@
    "count": 12
   }
  ],
- "n_articles": 332,
+ "n_articles": 333,
  "n_videos": 140,
  "trending": [
   {
    "term": "trump",
    "n": 15
+  },
+  {
+   "term": "love",
+   "n": 11
   },
   {
    "term": "spain",
@@ -223,10 +227,6 @@
   },
   {
    "term": "government",
-   "n": 9
-  },
-  {
-   "term": "love",
    "n": 9
   },
   {
@@ -242,6 +242,14 @@
    "n": 8
   },
   {
+   "term": "founder",
+   "n": 8
+  },
+  {
+   "term": "mike",
+   "n": 8
+  },
+  {
    "term": "nvidia",
    "n": 8
   },
@@ -250,11 +258,11 @@
    "n": 7
   },
   {
-   "term": "mike",
+   "term": "boys",
    "n": 7
   },
   {
-   "term": "founder",
+   "term": "beach",
    "n": 7
   },
   {
@@ -262,19 +270,43 @@
    "n": 7
   },
   {
-   "term": "national",
-   "n": 6
-  },
-  {
-   "term": "beach",
-   "n": 6
-  },
-  {
-   "term": "boys",
+   "term": "home",
    "n": 6
   }
  ],
  "videos": [
+  {
+   "videoId": "7wtGfoAomr8",
+   "title": "Spain election exposes deep divisions over Sanchez’s legacy | AJ Shorts",
+   "thumb": "https://i.ytimg.com/vi/7wtGfoAomr8/hqdefault.jpg",
+   "channel": "Al Jazeera",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "eQwlPeUZXsM",
+   "title": "Five baobab trees rescued from being exported to Europe find a new home in South Africa",
+   "thumb": "https://i.ytimg.com/vi/eQwlPeUZXsM/hqdefault.jpg",
+   "channel": "AP",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "8ujNSAry3Ko",
+   "title": "Iran’s national security chief on hesitance to work with JD Vance",
+   "thumb": "https://i.ytimg.com/vi/8ujNSAry3Ko/hqdefault.jpg",
+   "channel": "CNN",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "vAGtJ7RH47g",
+   "title": "USAID under FIRE over allegations taxpayer money was 'WEAPONIZED'",
+   "thumb": "https://i.ytimg.com/vi/vAGtJ7RH47g/hqdefault.jpg",
+   "channel": "Fox News",
+   "lean": 2,
+   "label": "Right"
+  },
   {
    "videoId": "U4Dh3p1SHFs",
    "title": "Donny Osmond SAVES neighbor’s home from blazing barbecue fire #shorts",
@@ -370,38 +402,6 @@
    "channel": "Al Jazeera",
    "lean": 0,
    "label": "Center"
-  },
-  {
-   "videoId": "Cr2GpFGdl0M",
-   "title": "Vox's strong showing gives far right influence over Spain's next government: Analysis",
-   "thumb": "https://i.ytimg.com/vi/Cr2GpFGdl0M/hqdefault.jpg",
-   "channel": "Al Jazeera",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "Y3rcXnoWiz4",
-   "title": "Van Hollen on CHALLENGING Schumer: Americans are looking for change #shorts",
-   "thumb": "https://i.ytimg.com/vi/Y3rcXnoWiz4/hqdefault.jpg",
-   "channel": "Fox News",
-   "lean": 2,
-   "label": "Right"
-  },
-  {
-   "videoId": "fbBOwAFicl0",
-   "title": "Prominent Democrat BACKS Trump Accounts: ‘A very good idea’",
-   "thumb": "https://i.ytimg.com/vi/fbBOwAFicl0/hqdefault.jpg",
-   "channel": "Fox News",
-   "lean": 2,
-   "label": "Right"
-  },
-  {
-   "videoId": "Bg_VXazVQrE",
-   "title": "'We want to protect our geniuses': Trump as Huang set to testify on Capitol Hill",
-   "thumb": "https://i.ytimg.com/vi/Bg_VXazVQrE/hqdefault.jpg",
-   "channel": "CNN",
-   "lean": -1,
-   "label": "Lean Left"
   }
  ],
  "stories": [
@@ -539,9 +539,9 @@
     2
    ],
    "span": 3,
-   "n_sources": 6,
+   "n_sources": 7,
    "balance": {
-    "l": 3,
+    "l": 4,
     "c": 1,
     "r": 2
    },
@@ -553,6 +553,13 @@
      "label": "Lean Left",
      "title": "Beach Boys co-founder Mike Love dies",
      "url": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit"
+    },
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Mike Love, Beach Boys co-founder, dies at 85",
+     "url": "https://www.nbcnews.com/news/us-news/mike-love-beach-boys-co-founder-dies-85-rcna611740"
     },
     {
      "name": "CBS News",
@@ -813,105 +820,6 @@
    "videos": []
   },
   {
-   "title": "Earthquake shakes southwestern Alaska, prompting a tsunami warning",
-   "summary": "A preliminary magnitude 7.4 earthquake rattled Alaska's Rat Islands Sunday evening, according to the U.S. Geological Survey. A tsunami warning was issued for the Aleutian Islands.",
-   "category": "World",
-   "leans": [
-    -1,
-    0,
-    1
-   ],
-   "span": 2,
-   "n_sources": 4,
-   "balance": {
-    "l": 1,
-    "c": 1,
-    "r": 2
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "ABC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Magnitude 7.4 earthquake near Alaska's Aleutian Islands prompts tsunami warning",
-     "url": "https://abcnews.com/US/magnitude-75-earthquake-alaskas-aleutian-islands-prompts-tsunami/story?id=138523925"
-    },
-    {
-     "name": "Newsweek",
-     "lean": 0,
-     "label": "Center",
-     "title": "Tsunami Warning Downgraded to Advisory After 7.4-Magnitude Quake in Alaska",
-     "url": "https://www.newsweek.com/tsunami-warning-issued-after-7-5-magnitude-earthquake-strikes-alaska-12777581"
-    },
-    {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Magnitude 7.5 earthquake near Alaska’s Aleutian Islands triggers tsunami warning",
-     "url": "https://nypost.com/2026/11/29/us-news/magnitude-7-5-earthquake-near-alaskas-aleutian-islands-triggers-tsunami-warning/"
-    },
-    {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Earthquake shakes southwestern Alaska, prompting a tsunami warning",
-     "url": "https://www.washingtontimes.com/news/2026/nov/29/magnitude-74-earthquake-shakes-southwestern-alaska-prompting-tsunami/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Under pressure from U.S., Israel approves Gaza peace force deployment",
-   "summary": "The Israeli security cabinet decided Sunday to allow an initial deployment of the International Stabilization Force (ISF) into Gaza, the Israeli prime minister's office said. Why it matters: The decision came after significant pressure from the White House and President Trump's B",
-   "category": "World",
-   "leans": [
-    0,
-    2
-   ],
-   "span": 2,
-   "n_sources": 4,
-   "balance": {
-    "l": 0,
-    "c": 3,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "The Hill",
-     "lean": 0,
-     "label": "Center",
-     "title": "Israeli cabinet backs international force's initial Gaza deployment",
-     "url": "https://thehill.com/homenews/6247491-israeli-cabinet-backs-international-forces-initial-gaza-deployment/"
-    },
-    {
-     "name": "Axios",
-     "lean": 0,
-     "label": "Center",
-     "title": "Under pressure from U.S., Israel approves Gaza peace force deployment",
-     "url": "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force"
-    },
-    {
-     "name": "Al Jazeera",
-     "lean": 0,
-     "label": "Center",
-     "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
-     "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss"
-    },
-    {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "Israel greenlights troop deployment to disarm Hamas in major step for Trump Gaza plan",
-     "url": "https://www.foxnews.com/world/israel-greenlights-troop-deployment-disarm-hamas-major-step-trump-gaza-plan"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "Debbie Dingell reveals Gavin Newsom was only 2028 hopeful who didn’t call her during midterms: ‘I won’t forget it’",
    "summary": "Rep. Debbie Dingell (D-MI) revealed that Gov. Gavin Newsom (D-CA) was the only prospective 2028 presidential candidate who didn’t give her a call during the midterm elections, a move she interpreted as a transparent slight. Dingell, the wife of the longest-serving congressman, is",
    "category": "Politics",
@@ -948,6 +856,98 @@
      "label": "Lean Right",
      "title": "Debbie Dingell reveals Gavin Newsom was only 2028 hopeful who didn’t call her during midterms: ‘I won’t forget it’",
      "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4817185/debbie-dingell-gavin-newsom-only-2028-hopeful-didnt-call-during-midterms/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "U.S. shoppers spent billions on Black Friday while seeking wide-ranging deals",
+   "summary": "Excluding purchases of gasoline and automobiles, retail sales both in stores and online were up 5.8% compared with last year's Black Friday, according to Mastercard SpendingPulse, which tracks all payment forms including cash.",
+   "category": "Economy",
+   "leans": [
+    -1,
+    1
+   ],
+   "span": 2,
+   "n_sources": 3,
+   "balance": {
+    "l": 2,
+    "c": 0,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "The best Black Friday deals still live up to 70% off, handpicked by a shopping expert",
+     "url": "https://www.nbcnews.com/select/shopping/best-black-friday-deals-11-27-2026-rcna611358"
+    },
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "All the best Walmart Black Friday deals to shop this weekend",
+     "url": "https://www.nbcnews.com/select/shopping/walmart-black-friday-deals-2026-rcna611473"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "U.S. shoppers spent billions on Black Friday while seeking wide-ranging deals",
+     "url": "https://www.pbs.org/newshour/economy/u-s-shoppers-spent-billions-on-black-friday-while-seeking-wide-ranging-deals"
+    },
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Walmart has some of the best Cyber Monday deals on the internet — Save up to 63%",
+     "url": "https://nypost.com/shopping/walmart-cyber-monday-deals-2026/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Earthquake shakes southwestern Alaska, prompting a tsunami warning",
+   "summary": "A preliminary magnitude 7.4 earthquake rattled Alaska's Rat Islands Sunday evening, according to the U.S. Geological Survey. A tsunami warning was issued for the Aleutian Islands.",
+   "category": "World",
+   "leans": [
+    -1,
+    0,
+    1
+   ],
+   "span": 2,
+   "n_sources": 3,
+   "balance": {
+    "l": 1,
+    "c": 1,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Magnitude 7.4 earthquake near Alaska's Aleutian Islands prompts tsunami warning",
+     "url": "https://abcnews.com/US/magnitude-75-earthquake-alaskas-aleutian-islands-prompts-tsunami/story?id=138523925"
+    },
+    {
+     "name": "Newsweek",
+     "lean": 0,
+     "label": "Center",
+     "title": "Tsunami Warning Downgraded to Advisory After 7.4-Magnitude Quake in Alaska",
+     "url": "https://www.newsweek.com/tsunami-warning-issued-after-7-5-magnitude-earthquake-strikes-alaska-12777581"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Earthquake shakes southwestern Alaska, prompting a tsunami warning",
+     "url": "https://www.washingtontimes.com/news/2026/nov/29/magnitude-74-earthquake-shakes-southwestern-alaska-prompting-tsunami/"
     }
    ],
    "factchecks": [],
@@ -996,43 +996,42 @@
    "videos": []
   },
   {
-   "title": "San Diego Padres spend big ahead of possible lockout: keep Michael King, add Seiya Suzuki and Shane Bieber",
-   "summary": "San Diego kept Michael King on a four-year, $108 million deal and signed Seiya Suzuki for five years and $110 million before a looming baseball lockout.",
-   "category": "General",
+   "title": "Under pressure from U.S., Israel approves Gaza peace force deployment",
+   "summary": "The Israeli security cabinet decided Sunday to allow an initial deployment of the International Stabilization Force (ISF) into Gaza, the Israeli prime minister's office said. Why it matters: The decision came after significant pressure from the White House and President Trump's B",
+   "category": "World",
    "leans": [
     0,
-    1,
     2
    ],
    "span": 2,
    "n_sources": 3,
    "balance": {
     "l": 0,
-    "c": 1,
-    "r": 2
+    "c": 2,
+    "r": 1
    },
    "blindspot": null,
    "sources": [
     {
-     "name": "Newsweek",
+     "name": "The Hill",
      "lean": 0,
      "label": "Center",
-     "title": "Padres Acquire Five Free Agents in Late Night Signing Fury",
-     "url": "https://www.newsweek.com/sports/mlb/padres-acquire-five-free-agents-in-late-night-signing-fury-12777545"
+     "title": "Israeli cabinet backs international force's initial Gaza deployment",
+     "url": "https://thehill.com/homenews/6247491-israeli-cabinet-backs-international-forces-initial-gaza-deployment/"
     },
     {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Padres signing Seiya Suzuki,  Michael King as part of massive free-agent haul in spending frenzy",
-     "url": "https://nypost.com/2026/11/29/sports/padres-signing-seiya-suzuki-michael-king-in-massive-free-agent-haul/"
+     "name": "Axios",
+     "lean": 0,
+     "label": "Center",
+     "title": "Under pressure from U.S., Israel approves Gaza peace force deployment",
+     "url": "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force"
     },
     {
      "name": "Fox News",
      "lean": 2,
      "label": "Right",
-     "title": "San Diego Padres spend big ahead of possible lockout: keep Michael King, add Seiya Suzuki and Shane Bieber",
-     "url": "https://www.foxnews.com/outkick-sports/san-diego-padres-spend-big-ahead-possible-lockout-keep-michael-king-adding-seiya-suzuki-shane-bieber"
+     "title": "Israel greenlights troop deployment to disarm Hamas in major step for Trump Gaza plan",
+     "url": "https://www.foxnews.com/world/israel-greenlights-troop-deployment-disarm-hamas-major-step-trump-gaza-plan"
     }
    ],
    "factchecks": [],
@@ -1109,6 +1108,41 @@
      "label": "Lean Right",
      "title": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends",
      "url": "https://www.washingtontimes.com/news/2026/nov/29/nevis-turns-bitcoin-tycoon-help-save-economy-citizenship-program-ends/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Deshaun Watson exits on cart with 'significant' knee injury as Las Vegas Raiders stun Cleveland Browns",
+   "summary": "Deshaun Watson was carted off with an apparent leg injury as the Cleveland Browns' playoff push hung in the balance against the Las Vegas Raiders.",
+   "category": "General",
+   "leans": [
+    0,
+    2
+   ],
+   "span": 2,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 1,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "Newsweek",
+     "lean": 0,
+     "label": "Center",
+     "title": "Browns Receive Concerning Update After Deshaun Watson's Injury",
+     "url": "https://www.newsweek.com/sports/nfl/browns-receive-concerning-update-after-deshaun-watsons-injury-12777656"
+    },
+    {
+     "name": "Fox News",
+     "lean": 2,
+     "label": "Right",
+     "title": "Deshaun Watson exits on cart with 'significant' knee injury as Las Vegas Raiders stun Cleveland Browns",
+     "url": "https://www.foxnews.com/outkick-sports/deshaun-watson-exits-cart-significant-knee-injury-las-vegas-raiders-stun-cleveland-browns"
     }
    ],
    "factchecks": [],
@@ -1467,40 +1501,6 @@
    ]
   },
   {
-   "title": "U.S. shoppers spent billions on Black Friday while seeking wide-ranging deals",
-   "summary": "Excluding purchases of gasoline and automobiles, retail sales both in stores and online were up 5.8% compared with last year's Black Friday, according to Mastercard SpendingPulse, which tracks all payment forms including cash.",
-   "category": "Economy",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 2,
-   "balance": {
-    "l": 2,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": "right",
-   "sources": [
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "The best Black Friday deals still live up to 70% off, handpicked by a shopping expert",
-     "url": "https://www.nbcnews.com/select/shopping/best-black-friday-deals-11-27-2026-rcna611358"
-    },
-    {
-     "name": "PBS NewsHour",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "U.S. shoppers spent billions on Black Friday while seeking wide-ranging deals",
-     "url": "https://www.pbs.org/newshour/economy/u-s-shoppers-spent-billions-on-black-friday-while-seeking-wide-ranging-deals"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years",
    "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
    "category": "Economy",
@@ -1665,6 +1665,33 @@
    "videos": []
   },
   {
+   "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+   "summary": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people The US and the United Arab Emirates (UAE) appear to be coordinating an intensive campaign of drone “ ghost s",
+   "category": "Politics",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+     "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
    "title": "Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind",
    "summary": "What started as one artist’s response to being cut out of a music video has exploded, becoming a driving force in Nigeria’s cultural landscape As a student in the central Nigerian city of Ilorin, Lawal Habeeb Kola loved staying in his hostel room to produce beats rather than retu",
    "category": "General",
@@ -1767,33 +1794,6 @@
      "label": "Lean Left",
      "title": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
      "url": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Sri Lankan asylum seeker killed himself after being sent by UK to Eswatini",
-   "summary": "Kishanth Peramalya was denied entry due to sexual assault convictions and sent to Africa where he had no connections The UK sent a Sri Lankan asylum seeker who had been convicted of sexual assault to Eswatini, a southern African country to which he had no connection and where he ",
-   "category": "World",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Sri Lankan asylum seeker killed himself after being sent by UK to Eswatini",
-     "url": "https://www.theguardian.com/uk-news/2026/nov/25/sri-lanka-asylum-seeker-convicted-sexual-assault-uk-kills-himself-eswatini"
     }
    ],
    "factchecks": [],
@@ -1989,60 +1989,6 @@
    "videos": []
   },
   {
-   "title": "Here’s the biggest news you missed this weekend",
-   "summary": "Rep. Ro Khanna, D-Calif., said that he plans to question Nvidia leader Jensen Huang on AI chips that were allegedly smuggled into China when the CEO appears before Senate and House committees this week.",
-   "category": "World",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Here’s the biggest news you missed this weekend",
-     "url": "https://www.nbcnews.com/news/us-news/weekend-rundown-november-29-rcna611671"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "How are you affording the holidays?",
-   "summary": "After a year of high gas prices, inflation ticking back up and a lot of Americans feeling pessimistic about the economy, we want to know how people are affording the annual wave of holiday gifts, travel and entertainment costs.",
-   "category": "Economy",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "How are you affording the holidays?",
-     "url": "https://www.nbcnews.com/news/us-news/holidays-affording-presents-spending-rcna610963"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "2026 Rockefeller Center Christmas Tree Arrives in New York City",
    "summary": "A magnificent Norway spruce has made its journey from West Edmeston, New York, to Rockefeller Center. The tree will undergo a glow-up ahead of the lighting ceremony on Dec. 2.",
    "category": "General",
@@ -2064,6 +2010,33 @@
      "label": "Lean Left",
      "title": "2026 Rockefeller Center Christmas Tree Arrives in New York City",
      "url": "https://www.today.com/video/2026-rockefeller-center-christmas-tree-arrives-in-new-york-city-273069125683"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Here’s the biggest news you missed this weekend",
+   "summary": "Rep. Ro Khanna, D-Calif., said that he plans to question Nvidia leader Jensen Huang on AI chips that were allegedly smuggled into China when the CEO appears before Senate and House committees this week.",
+   "category": "World",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Here’s the biggest news you missed this weekend",
+     "url": "https://www.nbcnews.com/news/us-news/weekend-rundown-november-29-rcna611671"
     }
    ],
    "factchecks": [],
@@ -2266,6 +2239,33 @@
    ],
    "factchecks": [],
    "videos": []
+  },
+  {
+   "title": "Police launch use-of-force investigation after video shows woman dragged from home",
+   "summary": "Home security video shows a North Carolina woman being dragged out of her home by a police officer and arrested following a traffic incident.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Police launch use-of-force investigation after video shows woman dragged from home",
+     "url": "https://abcnews.com/US/police-launch-force-investigation-after-video-shows-woman/story?id=138518423"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
   }
  ],
  "blindspots": [
@@ -2416,40 +2416,6 @@
      "label": "Right"
     }
    ]
-  },
-  {
-   "title": "U.S. shoppers spent billions on Black Friday while seeking wide-ranging deals",
-   "summary": "Excluding purchases of gasoline and automobiles, retail sales both in stores and online were up 5.8% compared with last year's Black Friday, according to Mastercard SpendingPulse, which tracks all payment forms including cash.",
-   "category": "Economy",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 2,
-   "balance": {
-    "l": 2,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": "right",
-   "sources": [
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "The best Black Friday deals still live up to 70% off, handpicked by a shopping expert",
-     "url": "https://www.nbcnews.com/select/shopping/best-black-friday-deals-11-27-2026-rcna611358"
-    },
-    {
-     "name": "PBS NewsHour",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "U.S. shoppers spent billions on Black Friday while seeking wide-ranging deals",
-     "url": "https://www.pbs.org/newshour/economy/u-s-shoppers-spent-billions-on-black-friday-while-seeking-wide-ranging-deals"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
   }
  ],
  "factchecks": [
