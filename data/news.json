@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-05T13:00:41Z",
- "generated_human": "Dec 05, 2026 · 13:00 UTC",
+ "generated": "2026-12-05T14:01:57Z",
+ "generated_human": "Dec 05, 2026 · 14:01 UTC",
  "sources": [
   {
    "name": "NPR",
@@ -157,13 +157,6 @@
    "count": 10
   },
   {
-   "name": "National Review",
-   "lean": 1,
-   "label": "Lean Right",
-   "fact": "Mostly",
-   "count": 12
-  },
-  {
    "name": "Washington Times",
    "lean": 1,
    "label": "Lean Right",
@@ -206,23 +199,27 @@
    "count": 12
   }
  ],
- "n_articles": 337,
+ "n_articles": 325,
  "n_videos": 140,
  "trending": [
   {
    "term": "trump",
-   "n": 20
+   "n": 21
   },
   {
    "term": "huang",
-   "n": 17
+   "n": 15
   },
   {
    "term": "house",
    "n": 13
   },
   {
-   "term": "jensen",
+   "term": "secretary",
+   "n": 12
+  },
+  {
+   "term": "press",
    "n": 11
   },
   {
@@ -230,19 +227,23 @@
    "n": 11
   },
   {
-   "term": "secretary",
+   "term": "jensen",
    "n": 10
   },
   {
-   "term": "pilot",
-   "n": 10
-  },
-  {
-   "term": "press",
+   "term": "waltz",
    "n": 9
   },
   {
-   "term": "nvidia",
+   "term": "court",
+   "n": 9
+  },
+  {
+   "term": "pilot",
+   "n": 9
+  },
+  {
+   "term": "white",
    "n": 9
   },
   {
@@ -250,15 +251,7 @@
    "n": 9
   },
   {
-   "term": "waltz",
-   "n": 8
-  },
-  {
-   "term": "court",
-   "n": 8
-  },
-  {
-   "term": "power",
+   "term": "mike",
    "n": 8
   },
   {
@@ -266,15 +259,39 @@
    "n": 7
   },
   {
-   "term": "mike",
+   "term": "state",
    "n": 7
   },
   {
-   "term": "execution",
+   "term": "goes",
    "n": 7
   }
  ],
  "videos": [
+  {
+   "videoId": "RyuXyLnWBBY",
+   "title": "Has JD Vance just launched his 2028 campaign? | BBC Americast",
+   "thumb": "https://i.ytimg.com/vi/RyuXyLnWBBY/hqdefault.jpg",
+   "channel": "BBC News",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "d-6KkM24IB8",
+   "title": "‘The View’ BLASTS Dem as party divide deepens",
+   "thumb": "https://i.ytimg.com/vi/d-6KkM24IB8/hqdefault.jpg",
+   "channel": "Fox News",
+   "lean": 2,
+   "label": "Right"
+  },
+  {
+   "videoId": "0-LQYte7Pz4",
+   "title": "The role Elvis played in preserving a piece of American history",
+   "thumb": "https://i.ytimg.com/vi/0-LQYte7Pz4/hqdefault.jpg",
+   "channel": "CBS News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
   {
    "videoId": "GxG9OzqHrLw",
    "title": "Russian Foreign Minister Sergei Lavrov says Ukraine can 'never, ever' join NATO",
@@ -378,30 +395,6 @@
    "channel": "Al Jazeera",
    "lean": 0,
    "label": "Center"
-  },
-  {
-   "videoId": "n6jswDQZZuY",
-   "title": "Cuba Condemns Airspace Violation After Leaflets Dropped Over Havana",
-   "thumb": "https://i.ytimg.com/vi/n6jswDQZZuY/hqdefault.jpg",
-   "channel": "Al Jazeera",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "aSys9zREs68",
-   "title": "A night out before the Pearl Harbor attack 85 years ago may have saved an Army private's life",
-   "thumb": "https://i.ytimg.com/vi/aSys9zREs68/hqdefault.jpg",
-   "channel": "AP",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "eyg40RMIm3Y",
-   "title": "First snowfall of the season blankets Kashmir, bringing relief from smog | #AJ shorts",
-   "thumb": "https://i.ytimg.com/vi/eyg40RMIm3Y/hqdefault.jpg",
-   "channel": "Al Jazeera",
-   "lean": 0,
-   "label": "Center"
   }
  ],
  "stories": [
@@ -417,9 +410,9 @@
     2
    ],
    "span": 4,
-   "n_sources": 16,
+   "n_sources": 15,
    "balance": {
-    "l": 10,
+    "l": 9,
     "c": 3,
     "r": 3
    },
@@ -517,13 +510,6 @@
      "url": "https://www.theatlantic.com/podcasts/2026/12/the-humiliation-of-jensen-huang/689670/?utm_source=feed"
     },
     {
-     "name": "Time",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Jensen Huang Had a Brutal Hearing. It May Only Be the Beginning.",
-     "url": "https://time.com/article/2026/12/04/jensen-huang-hearing-democrats-republicans/"
-    },
-    {
      "name": "BBC News",
      "lean": 0,
      "label": "Center",
@@ -545,11 +531,11 @@
      "url": "https://thehill.com/homenews/house/6260900-read-huangs-over-250-page-testimony-from-his-closed-door-house-hearing/"
     },
     {
-     "name": "The Hill",
+     "name": "CNBC",
      "lean": 0,
      "label": "Center",
-     "title": "Trump official says Huang lost security clearance, 'no plans' for reinstatement",
-     "url": "https://thehill.com/policy/technology/6260847-nvidia-ceo-security-clearance-revoked/"
+     "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+     "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html"
     },
     {
      "name": "CNBC",
@@ -557,13 +543,6 @@
      "label": "Center",
      "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
      "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
-    },
-    {
-     "name": "CNBC",
-     "lean": 0,
-     "label": "Center",
-     "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
-     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html"
     },
     {
      "name": "Washington Times",
@@ -590,26 +569,16 @@
    "factchecks": [
     {
      "org": "FactCheck.org",
-     "title": "Trump Offers No Evidence to Support His Claims of ‘Fake’ GDP Figures",
-     "link": "https://www.factcheck.org/2026/12/trump-offers-no-evidence-to-support-his-claims-of-fake-gdp-figures/"
-    },
-    {
-     "org": "FactCheck.org",
      "title": "Trump Officials Overstate Role in Drug-Death Decline",
      "link": "https://www.factcheck.org/2026/11/trump-officials-overstate-role-in-drug-death-decline/"
-    },
-    {
-     "org": "FactCheck.org",
-     "title": "FactChecking Trump’s Auto Plants Claims",
-     "link": "https://www.factcheck.org/2026/11/factchecking-trumps-auto-plants-claims/"
     }
    ],
    "videos": [
     {
-     "videoId": "9EJBgvHVXfs",
-     "title": "House Foreign Affairs ranking member alarmed over Nvidia CEO’s security clearance",
-     "thumb": "https://i.ytimg.com/vi/9EJBgvHVXfs/hqdefault.jpg",
-     "channel": "ABC News",
+     "videoId": "wWr0DIPXbZg",
+     "title": "Lawmakers consider subpoena for Nvidia board after Huang's contentious Senate testimony",
+     "thumb": "https://i.ytimg.com/vi/wWr0DIPXbZg/hqdefault.jpg",
+     "channel": "CBS News",
      "lean": -1,
      "label": "Lean Left"
     },
@@ -622,10 +591,10 @@
      "label": "Center"
     },
     {
-     "videoId": "wWr0DIPXbZg",
-     "title": "Lawmakers consider subpoena for Nvidia board after Huang's contentious Senate testimony",
-     "thumb": "https://i.ytimg.com/vi/wWr0DIPXbZg/hqdefault.jpg",
-     "channel": "CBS News",
+     "videoId": "cBJcc1wtdTo",
+     "title": "Nvidia CEO Jensen Huang Under Fire On Capitol Hill. What You Need to Know - Weekend",
+     "thumb": "https://i.ytimg.com/vi/cBJcc1wtdTo/hqdefault.jpg",
+     "channel": "ABC News",
      "lean": -1,
      "label": "Lean Left"
     }
@@ -696,14 +665,6 @@
    "factchecks": [],
    "videos": [
     {
-     "videoId": "enPblYC120k",
-     "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material | BBC News",
-     "thumb": "https://i.ytimg.com/vi/enPblYC120k/hqdefault.jpg",
-     "channel": "BBC News",
-     "lean": 0,
-     "label": "Center"
-    },
-    {
      "videoId": "FH3pLXrcG_c",
      "title": "News Wrap: John Bolton sentenced to 6 months for mishandling classified information",
      "thumb": "https://i.ytimg.com/vi/FH3pLXrcG_c/hqdefault.jpg",
@@ -712,6 +673,119 @@
      "label": "Lean Left"
     }
    ]
+  },
+  {
+   "title": "Trump names Waltz as new White House press secretary",
+   "summary": "President Trump said Friday that Mike Waltz, ambassador to the United Nations, will be the next White House press secretary, starting in the new year. “I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White",
+   "category": "World",
+   "leans": [
+    -1,
+    0,
+    1,
+    2
+   ],
+   "span": 3,
+   "n_sources": 11,
+   "balance": {
+    "l": 5,
+    "c": 4,
+    "r": 2
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+     "url": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary"
+    },
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "U.N. ambassador Mike Waltz named as new White House press secretary",
+     "url": "https://www.nbcnews.com/politics/politics-news/un-ambassador-michael-waltz-press-secretary-rcna612944"
+    },
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump names Mike Waltz as White House press secretary",
+     "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/"
+    },
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump says he's naming Mike Waltz as new White House press secretary",
+     "url": "https://abcnews.com/Politics/trump-naming-mike-waltz-new-white-house-press/story?id=138684343"
+    },
+    {
+     "name": "Time",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump Names Michael Waltz as Next White House Press Secretary",
+     "url": "https://time.com/article/2026/12/05/trump-names-michael-waltz-as-next-white-house-press-secretary/"
+    },
+    {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+     "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "Trump names Waltz as new White House press secretary",
+     "url": "https://thehill.com/homenews/administration/6261025-trump-names-waltz-press-secretary/"
+    },
+    {
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "Trump hints at new administration role for UN Ambassador Mike Waltz",
+     "url": "https://thehill.com/homenews/administration/6260984-trump-hints-waltz-new-role/"
+    },
+    {
+     "name": "CNBC",
+     "lean": 0,
+     "label": "Center",
+     "title": "Trump names Michael Waltz as White House press secretary",
+     "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
+    },
+    {
+     "name": "Axios",
+     "lean": 0,
+     "label": "Center",
+     "title": "Trump picks his third White House press secretary this term",
+     "url": "https://www.axios.com/2026/12/05/trump-mike-waltz-white-house-press-secretary"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Trump picks U.N. Ambassador Mike Waltz as press secretary",
+     "url": "https://www.washingtontimes.com/news/2026/dec/5/trump-picks-un-ambassador-mike-waltz-press-secretary/"
+    },
+    {
+     "name": "The Daily Wire",
+     "lean": 2,
+     "label": "Right",
+     "title": "Trump Makes Surprise Pick For New White House Press Secretary",
+     "url": "https://www.dailywire.com/news/trump-makes-surprise-pick-for-new-white-house-press-secretary"
+    }
+   ],
+   "factchecks": [
+    {
+     "org": "FactCheck.org",
+     "title": "Trump Officials Overstate Role in Drug-Death Decline",
+     "link": "https://www.factcheck.org/2026/11/trump-officials-overstate-role-in-drug-death-decline/"
+    }
+   ],
+   "videos": []
   },
   {
    "title": "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat",
@@ -724,10 +798,10 @@
     2
    ],
    "span": 3,
-   "n_sources": 10,
+   "n_sources": 9,
    "balance": {
     "l": 3,
-    "c": 4,
+    "c": 3,
     "r": 3
    },
    "blindspot": null,
@@ -759,13 +833,6 @@
      "label": "Center",
      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "CNBC",
-     "lean": 0,
-     "label": "Center",
-     "title": "U.S. F-16 pilot in good condition after fighter downed near Iran, U.S. military says",
-     "url": "https://www.cnbc.com/2026/12/05/us-pilot-in-good-condition-after-jet-downed-near-iran-us-military.html"
     },
     {
      "name": "Axios",
@@ -822,9 +889,9 @@
      "label": "Lean Left"
     },
     {
-     "videoId": "nv2qid6lDHI",
-     "title": "Trump, After U.S. Jet Downed Near Strait, Says U.S. “Defeated” Iran",
-     "thumb": "https://i.ytimg.com/vi/nv2qid6lDHI/hqdefault.jpg",
+     "videoId": "2TEXI63Q-uk",
+     "title": "Trump reacts after F-16 downed near Strait of Hormuz",
+     "thumb": "https://i.ytimg.com/vi/2TEXI63Q-uk/hqdefault.jpg",
      "channel": "CNN",
      "lean": -1,
      "label": "Lean Left"
@@ -843,19 +910,12 @@
    "span": 3,
    "n_sources": 8,
    "balance": {
-    "l": 3,
-    "c": 3,
+    "l": 2,
+    "c": 4,
     "r": 2
    },
    "blindspot": null,
    "sources": [
-    {
-     "name": "NPR",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
-     "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus"
-    },
     {
      "name": "NBC News",
      "lean": -1,
@@ -876,6 +936,13 @@
      "label": "Center",
      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "CNBC",
+     "lean": 0,
+     "label": "Center",
+     "title": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
+     "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-army-firing-squad-fort-hood-shooting.html"
     },
     {
      "name": "Axios",
@@ -933,15 +1000,14 @@
    "leans": [
     -1,
     0,
-    1,
     2
    ],
    "span": 3,
-   "n_sources": 6,
+   "n_sources": 4,
    "balance": {
     "l": 2,
     "c": 1,
-    "r": 3
+    "r": 1
    },
    "blindspot": null,
    "sources": [
@@ -967,34 +1033,14 @@
      "url": "https://thehill.com/homenews/administration/6260913-trump-renames-california-forest-john-wayne/"
     },
     {
-     "name": "National Review",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Erasing John Wayne",
-     "url": "https://www.nationalreview.com/article/erasing-john-wayne"
-    },
-    {
      "name": "The Daily Wire",
      "lean": 2,
      "label": "Right",
      "title": "Trump Gives John Wayne A Mountain And Forest After Airport Fight",
      "url": "https://www.dailywire.com/news/trump-gives-john-wayne-a-mountain-and-forest-after-airport-fight"
-    },
-    {
-     "name": "The Federalist",
-     "lean": 2,
-     "label": "Right",
-     "title": "John Wayne Was Right: The United States Wasn’t Built On ‘Stolen Land’",
-     "url": "https://thefederalist.com/2026/12/04/john-wayne-was-right-the-united-states-wasnt-built-on-stolen-land/?utm_source=rss&utm_medium=rss&utm_campaign=john-wayne-was-right-the-united-states-wasnt-built-on-stolen-land"
     }
    ],
-   "factchecks": [
-    {
-     "org": "FactCheck.org",
-     "title": "FactChecking Trump’s Auto Plants Claims",
-     "link": "https://www.factcheck.org/2026/11/factchecking-trumps-auto-plants-claims/"
-    }
-   ],
+   "factchecks": [],
    "videos": [
     {
      "videoId": "5MTPOJq5ZoA",
@@ -1013,69 +1059,6 @@
      "label": "Lean Left"
     }
    ]
-  },
-  {
-   "title": "Warren Buffett’s Climate Legacy: The Good, the Bad, and the Ugly",
-   "summary": "This story was originally published by Grist and is reproduced here as part of the Climate Desk collaboration. One of Warren Buffett’s best-known quotes was “Price is what you pay, value is what you get.” Buffett, who died this week at the age of 96, was the most famous investor ",
-   "category": "World",
-   "leans": [
-    -2,
-    0,
-    1
-   ],
-   "span": 3,
-   "n_sources": 4,
-   "balance": {
-    "l": 1,
-    "c": 1,
-    "r": 2
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Mother Jones",
-     "lean": -2,
-     "label": "Left",
-     "title": "Warren Buffett’s Climate Legacy: The Good, the Bad, and the Ugly",
-     "url": "https://www.motherjones.com/politics/2026/12/warren-buffett-climate-legacy-death-berkshire-hathaway-portfolio-fossil-fuels-pollution-coal-oil-gas-insurance-renewables/"
-    },
-    {
-     "name": "The Christian Science Monitor",
-     "lean": 0,
-     "label": "Center",
-     "title": "In an age of disruption, Warren Buffett practiced patience",
-     "url": "https://www.csmonitor.com/Business/2026/1204/buffett-legacy-investing-value-economy?icid=rss"
-    },
-    {
-     "name": "The Christian Science Monitor",
-     "lean": 0,
-     "label": "Center",
-     "title": "Warren Buffett, the humble giver of Omaha",
-     "url": "https://www.csmonitor.com/Editorials/the-monitors-view/2026/1204/Warren-Buffett-the-humble-giver-of-Omaha?icid=rss"
-    },
-    {
-     "name": "Washington Examiner",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Buffett legacy hangs over coming Trump-Democratic tax clashes",
-     "url": "https://www.washingtonexaminer.com/premium/4819853/warren-buffett-legacy-hangs-over-trump-democratic-tax-clashes/"
-    },
-    {
-     "name": "National Review",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "The Mixed Legacy of Warren Buffett",
-     "url": "https://www.nationalreview.com/article/the-mixed-legacy-of-warren-buffett"
-    }
-   ],
-   "factchecks": [
-    {
-     "org": "Snopes",
-     "title": "Did Trump share post calling Warren Buffett's life 'wasted'?",
-     "link": "https://www.snopes.com/fact-check/trump-warren-buffett-overrated-post/"
-    }
-   ],
-   "videos": []
   },
   {
    "title": "Police: ICE Officer Shoots Man at San Antonio Strip Mall",
@@ -1103,13 +1086,6 @@
      "url": "https://www.cbsnews.com/news/man-shot-ice-san-antonio/"
     },
     {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Man shot by ICE in San Antonio",
-     "url": "https://www.cbsnews.com/video/man-hospitalized-after-ice-involved-shooting-in-texas/"
-    },
-    {
      "name": "Washington Times",
      "lean": 1,
      "label": "Lean Right",
@@ -1135,6 +1111,49 @@
      "label": "Center"
     }
    ]
+  },
+  {
+   "title": "Netflix’s new Jane Austen series is ‘Pride & Prejudice’ for dummies",
+   "summary": "What makes Austen's work so sublime is its subtle elegance, and Netflix's Pride and Prejudice can't stop clobbering its viewers over the head with its storytelling.",
+   "category": "General",
+   "leans": [
+    -2,
+    -1,
+    1
+   ],
+   "span": 3,
+   "n_sources": 3,
+   "balance": {
+    "l": 2,
+    "c": 0,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "Slate",
+     "lean": -2,
+     "label": "Left",
+     "title": "I Chose the Best Actor to Play Every Character in <em>Pride and Prejudice</em>. None of Them Are in the Netflix Show.",
+     "url": "https://slate.com/culture/2026/12/pride-and-prejudice-cast-tv-netflix-streaming.html?via=rss"
+    },
+    {
+     "name": "Time",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Pride and Prejudice Adaptations, Ranked From Worst to Best",
+     "url": "https://time.com/article/2026/12/04/pride-and-prejudice-adaptations-ranked/"
+    },
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Netflix’s new Jane Austen series is ‘Pride & Prejudice’ for dummies",
+     "url": "https://decider.com/2026/12/05/pride-and-prejudice-netflix-review/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
   },
   {
    "title": "EXCLUSIVE: NYC Councilwoman Rips Mamdani After Chef Dies From Subway Beating",
@@ -1172,157 +1191,9 @@
    "videos": []
   },
   {
-   "title": "Trump names Waltz as new White House press secretary",
-   "summary": "President Trump said Friday that Mike Waltz, ambassador to the United Nations, will be the next White House press secretary, starting in the new year. “I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White",
+   "title": "Trump's border wall puts access to a Texas Rangers massacre site in doubt",
+   "summary": "Families who fought to make America remember a racist massacre in West Texas now fear President Trump's border wall could keep them from the place where it happened. Why it matters: Trump's border wall push has opened a fight over whether families can still reach massacre sites, ",
    "category": "World",
-   "leans": [
-    -1,
-    0,
-    1
-   ],
-   "span": 2,
-   "n_sources": 9,
-   "balance": {
-    "l": 4,
-    "c": 4,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NPR",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
-     "url": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary"
-    },
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "U.N. ambassador Mike Waltz named as new White House press secretary",
-     "url": "https://www.nbcnews.com/politics/politics-news/un-ambassador-michael-waltz-press-secretary-rcna612944"
-    },
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Trump names Mike Waltz as White House press secretary",
-     "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/"
-    },
-    {
-     "name": "ABC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Trump says he's naming Mike Waltz as new White House press secretary",
-     "url": "https://abcnews.com/Politics/trump-naming-mike-waltz-new-white-house-press/story?id=138684343"
-    },
-    {
-     "name": "BBC News",
-     "lean": 0,
-     "label": "Center",
-     "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-     "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "The Hill",
-     "lean": 0,
-     "label": "Center",
-     "title": "Trump names Waltz as new White House press secretary",
-     "url": "https://thehill.com/homenews/administration/6261025-trump-names-waltz-press-secretary/"
-    },
-    {
-     "name": "The Hill",
-     "lean": 0,
-     "label": "Center",
-     "title": "Trump hints at new administration role for UN Ambassador Mike Waltz",
-     "url": "https://thehill.com/homenews/administration/6260984-trump-hints-waltz-new-role/"
-    },
-    {
-     "name": "CNBC",
-     "lean": 0,
-     "label": "Center",
-     "title": "Trump names Michael Waltz as White House press secretary",
-     "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
-    },
-    {
-     "name": "Axios",
-     "lean": 0,
-     "label": "Center",
-     "title": "Trump picks his third White House press secretary this term",
-     "url": "https://www.axios.com/2026/12/05/trump-mike-waltz-white-house-press-secretary"
-    },
-    {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Trump picks U.N. Ambassador Mike Waltz as press secretary",
-     "url": "https://www.washingtontimes.com/news/2026/dec/5/trump-picks-un-ambassador-mike-waltz-press-secretary/"
-    }
-   ],
-   "factchecks": [
-    {
-     "org": "FactCheck.org",
-     "title": "Trump Officials Overstate Role in Drug-Death Decline",
-     "link": "https://www.factcheck.org/2026/11/trump-officials-overstate-role-in-drug-death-decline/"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-   "summary": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage.",
-   "category": "General",
-   "leans": [
-    -1,
-    0,
-    1
-   ],
-   "span": 2,
-   "n_sources": 4,
-   "balance": {
-    "l": 2,
-    "c": 1,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NPR",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-     "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
-    },
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "At least 5 reportedly killed, dozens held hostage in Pakistan mining camp",
-     "url": "https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/"
-    },
-    {
-     "name": "BBC News",
-     "lean": 0,
-     "label": "Center",
-     "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-     "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Five killed, two dozen taken hostage in Pakistan mine camp attack",
-     "url": "https://nypost.com/2026/12/05/world-news/pakistan-terror-attack-kills-5-gunmen-take-dozens-hostage-at-balochistan-mine-camp/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Trump, Tech CEOs Mark TSMC's $100 Billion Ariz. Expansion",
-   "summary": "President Donald Trump and several of the world's leading technology executives gathered Friday in Phoenix for the groundbreaking of Taiwan Semiconductor Manufacturing Company's fifth Arizona semiconductor fabrication plant.",
-   "category": "Politics",
    "leans": [
     0,
     2
@@ -1337,39 +1208,22 @@
    "blindspot": null,
    "sources": [
     {
-     "name": "CNBC",
+     "name": "Axios",
      "lean": 0,
      "label": "Center",
-     "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-     "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+     "title": "Trump's border wall puts access to a Texas Rangers massacre site in doubt",
+     "url": "https://www.axios.com/2026/12/05/border-wall-texas-massacre-site-latinos-lynching"
     },
     {
-     "name": "Newsmax",
+     "name": "Fox News",
      "lean": 2,
      "label": "Right",
-     "title": "Trump, Tech CEOs Mark TSMC's $100 Billion Ariz. Expansion",
-     "url": "https://www.newsmax.com/newsfront/donald-trump-cc-wei-tsmc/2026/12/04/id/1278539"
+     "title": "Tribe battling Trump’s border wall in court abruptly cancels talks, draws blunt reply from Border Patrol chief",
+     "url": "https://www.foxnews.com/politics/tribe-battling-trumps-border-wall-court-abruptly-cancels-talks-draws-blunt-reply-from-border-patrol-chief"
     }
    ],
    "factchecks": [],
-   "videos": [
-    {
-     "videoId": "bVn-h9IqLE4",
-     "title": "Trump breaks ground on TSMC's Arizona expansion",
-     "thumb": "https://i.ytimg.com/vi/bVn-h9IqLE4/hqdefault.jpg",
-     "channel": "Reuters",
-     "lean": 0,
-     "label": "Center"
-    },
-    {
-     "videoId": "xafD9T8Nj6A",
-     "title": "Trump grabs a shovel to mark expansion of TSMC semiconductor plant",
-     "thumb": "https://i.ytimg.com/vi/xafD9T8Nj6A/hqdefault.jpg",
-     "channel": "Fox News",
-     "lean": 2,
-     "label": "Right"
-    }
-   ]
+   "videos": []
   },
   {
    "title": "Judge Strikes Down Trump Policy Allowing Detention of Legal Refugees",
@@ -1401,6 +1255,97 @@
      "label": "Right",
      "title": "Judge Strikes Down Trump Policy Allowing Detention of Legal Refugees",
      "url": "https://www.newsmax.com/newsfront/Trump-administration-immigration-refugees-lawsuit/2026/12/04/id/1278537"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Trump grants posthumous pardon to Billie Holiday",
+   "summary": "President Trump awarded a posthumous pardon to American jazz icon Billie Holiday as part of a series of over 60 clemency grants. The legendary singer, whose real name was Eleanora Fagan, was convicted on a narcotics possession charge, according to the Justice Department’s Office ",
+   "category": "World",
+   "leans": [
+    -1,
+    0
+   ],
+   "span": 1,
+   "n_sources": 4,
+   "balance": {
+    "l": 1,
+    "c": 3,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump awards posthumous pardon to singer Billie Holiday for 1940s federal drug conviction",
+     "url": "https://www.pbs.org/newshour/politics/trump-awards-posthumous-pardon-to-singer-billie-holiday-for-1940s-federal-drug-conviction"
+    },
+    {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "Trump posthumously pardons jazz legend Billie Holiday",
+     "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "Trump grants posthumous pardon to Billie Holiday",
+     "url": "https://thehill.com/homenews/administration/6260998-trump-pardons-billie-holiday/"
+    },
+    {
+     "name": "Al Jazeera",
+     "lean": 0,
+     "label": "Center",
+     "title": "Why has Trump granted a posthumous pardon to Billie Holiday?",
+     "url": "https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday?traffic_source=rss"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+   "summary": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage.",
+   "category": "General",
+   "leans": [
+    -1,
+    0
+   ],
+   "span": 1,
+   "n_sources": 3,
+   "balance": {
+    "l": 2,
+    "c": 1,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+     "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
+    },
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "At least 5 reportedly killed, dozens held hostage in Pakistan mining camp",
+     "url": "https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/"
+    },
+    {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+     "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
     }
    ],
    "factchecks": [],
@@ -1449,73 +1394,6 @@
    "videos": []
   },
   {
-   "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
-   "summary": "Steven Mylrea and his dog buzzed Havana in an ultralight seaplane on Friday, before returning to Florida airport A Canadian man and his dog buzzed Havana in an ultralight seaplane on Friday, scattering pamphlets calling for the overthrow of Cuba’s communist government, and droppi",
-   "category": "General",
-   "leans": [
-    -1,
-    0
-   ],
-   "span": 1,
-   "n_sources": 3,
-   "balance": {
-    "l": 2,
-    "c": 1,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
-     "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot"
-    },
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Pilot’s daring Cuba flyover",
-     "url": "https://www.nbcnews.com/nightly-news/video/pilot-s-daring-cuba-flyover-274697797573"
-    },
-    {
-     "name": "BBC News",
-     "lean": 0,
-     "label": "Center",
-     "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-     "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "factchecks": [],
-   "videos": [
-    {
-     "videoId": "n6jswDQZZuY",
-     "title": "Cuba Condemns Airspace Violation After Leaflets Dropped Over Havana",
-     "thumb": "https://i.ytimg.com/vi/n6jswDQZZuY/hqdefault.jpg",
-     "channel": "Al Jazeera",
-     "lean": 0,
-     "label": "Center"
-    },
-    {
-     "videoId": "k9r1zWi_CPc",
-     "title": "Pilot’s daring Cuba flyover",
-     "thumb": "https://i.ytimg.com/vi/k9r1zWi_CPc/hqdefault.jpg",
-     "channel": "NBC News",
-     "lean": -1,
-     "label": "Lean Left"
-    },
-    {
-     "videoId": "9_dTanPYUds",
-     "title": "Mystery plane drops 'freedom' leaflets over Havana | DW News",
-     "thumb": "https://i.ytimg.com/vi/9_dTanPYUds/hqdefault.jpg",
-     "channel": "DW News",
-     "lean": 0,
-     "label": "Center"
-    }
-   ]
-  },
-  {
    "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
    "summary": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported. “A heavy duty semi-",
    "category": "World",
@@ -1558,42 +1436,87 @@
    "videos": []
   },
   {
-   "title": "Trump grants posthumous pardon to Billie Holiday",
-   "summary": "President Trump awarded a posthumous pardon to American jazz icon Billie Holiday as part of a series of over 60 clemency grants. The legendary singer, whose real name was Eleanora Fagan, was convicted on a narcotics possession charge, according to the Justice Department’s Office ",
+   "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
+   "summary": "Steven Mylrea and his dog buzzed Havana in an ultralight seaplane on Friday, before returning to Florida airport A Canadian man and his dog buzzed Havana in an ultralight seaplane on Friday, scattering pamphlets calling for the overthrow of Cuba’s communist government, and droppi",
+   "category": "General",
+   "leans": [
+    -1,
+    0
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 1,
+    "c": 1,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
+     "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot"
+    },
+    {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+     "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "n6jswDQZZuY",
+     "title": "Cuba Condemns Airspace Violation After Leaflets Dropped Over Havana",
+     "thumb": "https://i.ytimg.com/vi/n6jswDQZZuY/hqdefault.jpg",
+     "channel": "Al Jazeera",
+     "lean": 0,
+     "label": "Center"
+    },
+    {
+     "videoId": "9_dTanPYUds",
+     "title": "Mystery plane drops 'freedom' leaflets over Havana | DW News",
+     "thumb": "https://i.ytimg.com/vi/9_dTanPYUds/hqdefault.jpg",
+     "channel": "DW News",
+     "lean": 0,
+     "label": "Center"
+    }
+   ]
+  },
+  {
+   "title": "Scoop: Vance meets Qatari, Emirati officials to coordinate Iran outreach",
+   "summary": "Vice President JD Vance met at the White House Thursday with senior Qatari and Emirati officials to coordinate communication channels with Iran, according to two U.S. officials with knowledge of the meeting. Why it matters: While no significant negotiations are taking place at th",
    "category": "World",
    "leans": [
     -1,
     0
    ],
    "span": 1,
-   "n_sources": 3,
+   "n_sources": 2,
    "balance": {
     "l": 1,
-    "c": 2,
+    "c": 1,
     "r": 0
    },
    "blindspot": null,
    "sources": [
     {
-     "name": "PBS NewsHour",
+     "name": "CBS News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Trump awards posthumous pardon to singer Billie Holiday for 1940s federal drug conviction",
-     "url": "https://www.pbs.org/newshour/politics/trump-awards-posthumous-pardon-to-singer-billie-holiday-for-1940s-federal-drug-conviction"
+     "title": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
     },
     {
-     "name": "BBC News",
+     "name": "Axios",
      "lean": 0,
      "label": "Center",
-     "title": "Trump posthumously pardons jazz legend Billie Holiday",
-     "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "The Hill",
-     "lean": 0,
-     "label": "Center",
-     "title": "Trump grants posthumous pardon to Billie Holiday",
-     "url": "https://thehill.com/homenews/administration/6260998-trump-pardons-billie-holiday/"
+     "title": "Scoop: Vance meets Qatari, Emirati officials to coordinate Iran outreach",
+     "url": "https://www.axios.com/2026/12/04/vance-qatar-uae-mediate-iran-war"
     }
    ],
    "factchecks": [],
@@ -1635,41 +1558,6 @@
    "videos": []
   },
   {
-   "title": "Pride and Prejudice Adaptations, Ranked From Worst to Best",
-   "summary": "Where does Netflix's new miniseries rank among the best-known film and TV versions of the Austen classic?",
-   "category": "General",
-   "leans": [
-    -2,
-    -1
-   ],
-   "span": 1,
-   "n_sources": 2,
-   "balance": {
-    "l": 2,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": "right",
-   "sources": [
-    {
-     "name": "Slate",
-     "lean": -2,
-     "label": "Left",
-     "title": "I Chose the Best Actor to Play Every Character in <em>Pride and Prejudice</em>. None of Them Are in the Netflix Show.",
-     "url": "https://slate.com/culture/2026/12/pride-and-prejudice-cast-tv-netflix-streaming.html?via=rss"
-    },
-    {
-     "name": "Time",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Pride and Prejudice Adaptations, Ranked From Worst to Best",
-     "url": "https://time.com/article/2026/12/04/pride-and-prejudice-adaptations-ranked/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "Democrats and Republicans Can Agree on One Thing",
    "summary": "Jensen Huang is taking them for fools.",
    "category": "Politics",
@@ -1705,43 +1593,43 @@
    "videos": []
   },
   {
-   "title": "Aaron Rodgers Violated the Code",
-   "summary": "The quarterback misread everyone, especially the fraternity of former players.",
-   "category": "Economy",
+   "title": "Supreme Court Considers ‘The Most Dangerous Six-Pack In History’",
+   "summary": "A case surrounding the “most dangerous six-pack in history” appears poised to upend the typical ideological fault lines of the nation’s top court. The Supreme Court on Tuesday heard oral arguments in a case over whether Alaska can seize a plane belonging to bush pilot Ken Jouppi ",
+   "category": "Politics",
    "leans": [
-    -2,
-    -1
+    1,
+    2
    ],
    "span": 1,
    "n_sources": 2,
    "balance": {
-    "l": 2,
+    "l": 0,
     "c": 0,
-    "r": 0
+    "r": 2
    },
-   "blindspot": "right",
+   "blindspot": "left",
    "sources": [
     {
-     "name": "Slate",
-     "lean": -2,
-     "label": "Left",
-     "title": "Off the Record | Aaron Rodgers Fired, Zohran Mamdani…Fat?",
-     "url": "https://slate.com/podcasts/what-next/2026/12/aaron-rodgers-mike-mccarthy-zohran-fat-nypost?via=rss"
+     "name": "Reason",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Today in Supreme Court History: December 5, 1933",
+     "url": "https://reason.com/volokh/2026/12/05/today-in-supreme-court-history-december-5-1933-8/"
     },
     {
-     "name": "The Atlantic",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Aaron Rodgers Violated the Code",
-     "url": "https://www.theatlantic.com/ideas/2026/12/aaron-rodgers-steelers-controversy/689669/?utm_source=feed"
+     "name": "The Daily Wire",
+     "lean": 2,
+     "label": "Right",
+     "title": "Supreme Court Considers ‘The Most Dangerous Six-Pack In History’",
+     "url": "https://www.dailywire.com/news/supreme-court-considers-the-most-dangerous-six-pack-in-history"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "Kate Middleton beats Harry, Meghan at their own Hollywood game without selling a single royal secret: experts",
-   "summary": "Royal experts say Kate Middleton's \"Heal\" outshone Prince Harry and Meghan Markle's Netflix projects by skipping drama for her honest recovery journey.",
+   "title": "Miami Hurricanes favored to win ACC Championship over Wake Forest Demon Deacons with Malachi Toney returning",
+   "summary": "Miami faces Wake Forest in the ACC Championship with both likely bound for the College Football Playoff, and Malachi Toney back to boost the Hurricanes.",
    "category": "General",
    "leans": [
     1,
@@ -1760,57 +1648,22 @@
      "name": "New York Post",
      "lean": 1,
      "label": "Lean Right",
-     "title": "What Prince Harry’s secret meeting with King Charles really means for his future as a royal",
-     "url": "https://pagesix.com/2026/12/05/royal-family/what-prince-harrys-secret-meeting-with-king-charles-really-means-for-his-future-as-a-royal/"
-    },
-    {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "Kate Middleton beats Harry, Meghan at their own Hollywood game without selling a single royal secret: experts",
-     "url": "https://www.foxnews.com/entertainment/kate-middleton-beats-harry-meghan-hollywood-game-without-selling-single-royal-secret-experts"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Championship Saturday betting guide: Odds for all five title games and four best bets",
-   "summary": "Championship Saturday betting guide with odds for the ACC, SEC, Big Ten, MAC and American title games, plus best bets on Wake Forest and Buffalo.",
-   "category": "General",
-   "leans": [
-    1,
-    2
-   ],
-   "span": 1,
-   "n_sources": 2,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 2
-   },
-   "blindspot": "left",
-   "sources": [
-    {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Toledo vs. Buffalo prediction: MAC Championship betting guide, odds, picks",
-     "url": "https://nypost.com/2026/12/05/betting/toledo-vs-buffalo-prediction-mac-championship-odds-picks-best-bets/"
+     "title": "Where to watch the Wake Forest vs. Miami ACC Championship game live for free",
+     "url": "https://nypost.com/2026/12/05/sports/where-to-watch-the-wake-forest-vs-miami-acc-championship-game-for-free/"
     },
     {
      "name": "New York Post",
      "lean": 1,
      "label": "Lean Right",
-     "title": "Onyx Odds promo code NYPOST: Spend $10, get $100 in bonus picks for Saturday’s college football games",
-     "url": "https://nypost.com/2026/12/05/betting/onyx-odds-promo-code-nypost-spend-10-get-100-in-bonus-picks-for-saturdays-college-football-games/"
+     "title": "Miami vs. Wake Forest prediction: Demon Deacons keep ACC Championship close",
+     "url": "https://nypost.com/2026/12/05/betting/miami-vs-wake-forest-prediction-college-football-picks-odds-best-bets-for-acc-championship/"
     },
     {
      "name": "Fox News",
      "lean": 2,
      "label": "Right",
-     "title": "Championship Saturday betting guide: Odds for all five title games and four best bets",
-     "url": "https://www.foxnews.com/outkick-betting/championship-saturday-betting-guide-odds-five-title-games-four-best-bets"
+     "title": "Miami Hurricanes favored to win ACC Championship over Wake Forest Demon Deacons with Malachi Toney returning",
+     "url": "https://www.foxnews.com/outkick-betting/miami-hurricanes-favored-win-acc-championship-wake-forest-demon-deacons-malachi-toney-returning"
     }
    ],
    "factchecks": [],
@@ -1886,6 +1739,33 @@
    "videos": []
   },
   {
+   "title": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
+   "summary": "NPR's Eyder Peralta speaks with Manatee County Commissioner George Kruse about the budgetary impacts of a Florida constitutional amendment that cut property tax revenues.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
+     "url": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
    "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
    "summary": "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing.",
    "category": "World",
@@ -1940,33 +1820,6 @@
    "videos": []
   },
   {
-   "title": "For some patients, psychedelic treatment brings new troubles",
-   "summary": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs.",
-   "category": "Health",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NPR",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "For some patients, psychedelic treatment brings new troubles",
-     "url": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
    "summary": "Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump administration's rapid deportation of migrants to countries where they have no ties.",
    "category": "World",
@@ -1988,6 +1841,33 @@
      "label": "Lean Left",
      "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
      "url": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "For some patients, psychedelic treatment brings new troubles",
+   "summary": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs.",
+   "category": "Health",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "For some patients, psychedelic treatment brings new troubles",
+     "url": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects"
     }
    ],
    "factchecks": [],
@@ -2489,8 +2369,35 @@
    "videos": []
   },
   {
-   "title": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
-   "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
+   "title": "Doctors can't explain how a man has perfect vision after rare disease",
+   "summary": "John Callahan expected his eye exam to be normal. Then he found out he had ocular melanoma, a rare form of cancer.",
+   "category": "Health",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Doctors can't explain how a man has perfect vision after rare disease",
+     "url": "https://www.cbsnews.com/news/ocular-melanoma-eye-exam-radiation-vision/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "The role Elvis played in preserving a piece of American history",
+   "summary": "Nearly 85 years ago, Japan's surprise attack on American troops stationed at Pearl Harbor stunned a nation and launched the U.S. into World War II. CBS News' Jared Ochacher looks back at the history of the USS Arizona Memorial and details the work of Operation 85, an organization",
    "category": "World",
    "leans": [
     -1
@@ -2508,43 +2415,16 @@
      "name": "CBS News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
-     "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "FCC gives SpaceX approval to send 1 million data-center satellites into orbit",
-   "summary": "The Federal Communications Commission has given Elon Musk's SpaceX the green light to launch 1 million data-center satellites into low Earth orbit. CBS News' Megan Cerullo has more.",
-   "category": "Economy",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "FCC gives SpaceX approval to send 1 million data-center satellites into orbit",
-     "url": "https://www.cbsnews.com/video/fcc-gives-spacex-approval-to-send-1-million-data-center-satellites-into-orbit/"
+     "title": "The role Elvis played in preserving a piece of American history",
+     "url": "https://www.cbsnews.com/video/the-role-elvis-played-in-preserving-a-piece-of-american-history/"
     }
    ],
    "factchecks": [],
    "videos": [
     {
-     "videoId": "D5OidKPlnA4",
-     "title": "FCC gives SpaceX approval to send 1 million data-center satellites into orbit",
-     "thumb": "https://i.ytimg.com/vi/D5OidKPlnA4/hqdefault.jpg",
+     "videoId": "0-LQYte7Pz4",
+     "title": "The role Elvis played in preserving a piece of American history",
+     "thumb": "https://i.ytimg.com/vi/0-LQYte7Pz4/hqdefault.jpg",
      "channel": "CBS News",
      "lean": -1,
      "label": "Lean Left"
@@ -2643,41 +2523,6 @@
    "videos": []
   },
   {
-   "title": "Pride and Prejudice Adaptations, Ranked From Worst to Best",
-   "summary": "Where does Netflix's new miniseries rank among the best-known film and TV versions of the Austen classic?",
-   "category": "General",
-   "leans": [
-    -2,
-    -1
-   ],
-   "span": 1,
-   "n_sources": 2,
-   "balance": {
-    "l": 2,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": "right",
-   "sources": [
-    {
-     "name": "Slate",
-     "lean": -2,
-     "label": "Left",
-     "title": "I Chose the Best Actor to Play Every Character in <em>Pride and Prejudice</em>. None of Them Are in the Netflix Show.",
-     "url": "https://slate.com/culture/2026/12/pride-and-prejudice-cast-tv-netflix-streaming.html?via=rss"
-    },
-    {
-     "name": "Time",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Pride and Prejudice Adaptations, Ranked From Worst to Best",
-     "url": "https://time.com/article/2026/12/04/pride-and-prejudice-adaptations-ranked/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "Democrats and Republicans Can Agree on One Thing",
    "summary": "Jensen Huang is taking them for fools.",
    "category": "Politics",
@@ -2713,43 +2558,43 @@
    "videos": []
   },
   {
-   "title": "Aaron Rodgers Violated the Code",
-   "summary": "The quarterback misread everyone, especially the fraternity of former players.",
-   "category": "Economy",
+   "title": "Supreme Court Considers ‘The Most Dangerous Six-Pack In History’",
+   "summary": "A case surrounding the “most dangerous six-pack in history” appears poised to upend the typical ideological fault lines of the nation’s top court. The Supreme Court on Tuesday heard oral arguments in a case over whether Alaska can seize a plane belonging to bush pilot Ken Jouppi ",
+   "category": "Politics",
    "leans": [
-    -2,
-    -1
+    1,
+    2
    ],
    "span": 1,
    "n_sources": 2,
    "balance": {
-    "l": 2,
+    "l": 0,
     "c": 0,
-    "r": 0
+    "r": 2
    },
-   "blindspot": "right",
+   "blindspot": "left",
    "sources": [
     {
-     "name": "Slate",
-     "lean": -2,
-     "label": "Left",
-     "title": "Off the Record | Aaron Rodgers Fired, Zohran Mamdani…Fat?",
-     "url": "https://slate.com/podcasts/what-next/2026/12/aaron-rodgers-mike-mccarthy-zohran-fat-nypost?via=rss"
+     "name": "Reason",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Today in Supreme Court History: December 5, 1933",
+     "url": "https://reason.com/volokh/2026/12/05/today-in-supreme-court-history-december-5-1933-8/"
     },
     {
-     "name": "The Atlantic",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Aaron Rodgers Violated the Code",
-     "url": "https://www.theatlantic.com/ideas/2026/12/aaron-rodgers-steelers-controversy/689669/?utm_source=feed"
+     "name": "The Daily Wire",
+     "lean": 2,
+     "label": "Right",
+     "title": "Supreme Court Considers ‘The Most Dangerous Six-Pack In History’",
+     "url": "https://www.dailywire.com/news/supreme-court-considers-the-most-dangerous-six-pack-in-history"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "Kate Middleton beats Harry, Meghan at their own Hollywood game without selling a single royal secret: experts",
-   "summary": "Royal experts say Kate Middleton's \"Heal\" outshone Prince Harry and Meghan Markle's Netflix projects by skipping drama for her honest recovery journey.",
+   "title": "Miami Hurricanes favored to win ACC Championship over Wake Forest Demon Deacons with Malachi Toney returning",
+   "summary": "Miami faces Wake Forest in the ACC Championship with both likely bound for the College Football Playoff, and Malachi Toney back to boost the Hurricanes.",
    "category": "General",
    "leans": [
     1,
@@ -2768,57 +2613,22 @@
      "name": "New York Post",
      "lean": 1,
      "label": "Lean Right",
-     "title": "What Prince Harry’s secret meeting with King Charles really means for his future as a royal",
-     "url": "https://pagesix.com/2026/12/05/royal-family/what-prince-harrys-secret-meeting-with-king-charles-really-means-for-his-future-as-a-royal/"
-    },
-    {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "Kate Middleton beats Harry, Meghan at their own Hollywood game without selling a single royal secret: experts",
-     "url": "https://www.foxnews.com/entertainment/kate-middleton-beats-harry-meghan-hollywood-game-without-selling-single-royal-secret-experts"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Championship Saturday betting guide: Odds for all five title games and four best bets",
-   "summary": "Championship Saturday betting guide with odds for the ACC, SEC, Big Ten, MAC and American title games, plus best bets on Wake Forest and Buffalo.",
-   "category": "General",
-   "leans": [
-    1,
-    2
-   ],
-   "span": 1,
-   "n_sources": 2,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 2
-   },
-   "blindspot": "left",
-   "sources": [
-    {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Toledo vs. Buffalo prediction: MAC Championship betting guide, odds, picks",
-     "url": "https://nypost.com/2026/12/05/betting/toledo-vs-buffalo-prediction-mac-championship-odds-picks-best-bets/"
+     "title": "Where to watch the Wake Forest vs. Miami ACC Championship game live for free",
+     "url": "https://nypost.com/2026/12/05/sports/where-to-watch-the-wake-forest-vs-miami-acc-championship-game-for-free/"
     },
     {
      "name": "New York Post",
      "lean": 1,
      "label": "Lean Right",
-     "title": "Onyx Odds promo code NYPOST: Spend $10, get $100 in bonus picks for Saturday’s college football games",
-     "url": "https://nypost.com/2026/12/05/betting/onyx-odds-promo-code-nypost-spend-10-get-100-in-bonus-picks-for-saturdays-college-football-games/"
+     "title": "Miami vs. Wake Forest prediction: Demon Deacons keep ACC Championship close",
+     "url": "https://nypost.com/2026/12/05/betting/miami-vs-wake-forest-prediction-college-football-picks-odds-best-bets-for-acc-championship/"
     },
     {
      "name": "Fox News",
      "lean": 2,
      "label": "Right",
-     "title": "Championship Saturday betting guide: Odds for all five title games and four best bets",
-     "url": "https://www.foxnews.com/outkick-betting/championship-saturday-betting-guide-odds-five-title-games-four-best-bets"
+     "title": "Miami Hurricanes favored to win ACC Championship over Wake Forest Demon Deacons with Malachi Toney returning",
+     "url": "https://www.foxnews.com/outkick-betting/miami-hurricanes-favored-win-acc-championship-wake-forest-demon-deacons-malachi-toney-returning"
     }
    ],
    "factchecks": [],
