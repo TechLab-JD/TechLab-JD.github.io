@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-05T18:00:56Z",
- "generated_human": "Dec 05, 2026 · 18:00 UTC",
+ "generated": "2026-12-05T19:00:41Z",
+ "generated_human": "Dec 05, 2026 · 19:00 UTC",
  "sources": [
   {
    "name": "NPR",
@@ -32,6 +32,13 @@
   },
   {
    "name": "ABC News",
+   "lean": -1,
+   "label": "Lean Left",
+   "fact": "High",
+   "count": 12
+  },
+  {
+   "name": "PBS NewsHour",
    "lean": -1,
    "label": "Lean Left",
    "fact": "High",
@@ -199,75 +206,187 @@
    "count": 12
   }
  ],
- "n_articles": 324,
+ "n_articles": 337,
  "n_videos": 140,
  "trending": [
   {
    "term": "trump",
-   "n": 20
+   "n": 22
   },
   {
    "term": "secretary",
-   "n": 13
-  },
-  {
-   "term": "huang",
-   "n": 13
+   "n": 15
   },
   {
    "term": "press",
-   "n": 12
+   "n": 14
   },
   {
    "term": "house",
-   "n": 12
-  },
-  {
-   "term": "john",
-   "n": 11
-  },
-  {
-   "term": "court",
-   "n": 11
-  },
-  {
-   "term": "supreme",
-   "n": 10
+   "n": 13
   },
   {
    "term": "waltz",
-   "n": 9
+   "n": 11
+  },
+  {
+   "term": "huang",
+   "n": 11
   },
   {
    "term": "white",
+   "n": 10
+  },
+  {
+   "term": "john",
+   "n": 10
+  },
+  {
+   "term": "court",
+   "n": 10
+  },
+  {
+   "term": "supreme",
    "n": 9
+  },
+  {
+   "term": "pilot",
+   "n": 8
+  },
+  {
+   "term": "fort",
+   "n": 8
+  },
+  {
+   "term": "hood",
+   "n": 8
   },
   {
    "term": "jensen",
    "n": 8
   },
   {
+   "term": "iran",
+   "n": 8
+  },
+  {
    "term": "wayne",
    "n": 8
-  },
-  {
-   "term": "state",
-   "n": 8
-  },
-  {
-   "term": "pilot",
-   "n": 7
-  },
-  {
-   "term": "have",
-   "n": 7
-  },
-  {
-   "term": "2026",
-   "n": 7
   }
  ],
  "videos": [
+  {
+   "videoId": "EUEcxbL1hp4",
+   "title": "LIVE: Fort Hood officials give briefing ahead of Nidal Hasan's execution",
+   "thumb": "https://i.ytimg.com/vi/EUEcxbL1hp4/hqdefault.jpg",
+   "channel": "Reuters",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "QQntqYj04yQ",
+   "title": "Cuba turtle-poaching spikes as fuel shortage grounds patrol boats",
+   "thumb": "https://i.ytimg.com/vi/QQntqYj04yQ/hqdefault.jpg",
+   "channel": "Reuters",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "lyY-eE0yQSw",
+   "title": "Turley: This man is truly a monster",
+   "thumb": "https://i.ytimg.com/vi/lyY-eE0yQSw/hqdefault.jpg",
+   "channel": "Fox News",
+   "lean": 2,
+   "label": "Right"
+  },
+  {
+   "videoId": "i7dbKaabpdo",
+   "title": "John Bolton REACTS to prison sentence: 'I WAS WRONG'",
+   "thumb": "https://i.ytimg.com/vi/i7dbKaabpdo/hqdefault.jpg",
+   "channel": "Fox News",
+   "lean": 2,
+   "label": "Right"
+  },
+  {
+   "videoId": "X-C2GkvxWN8",
+   "title": "Good Morning America Full Broadcast — Saturday, December 5, 2026",
+   "thumb": "https://i.ytimg.com/vi/X-C2GkvxWN8/hqdefault.jpg",
+   "channel": "ABC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "j91033UOiOo",
+   "title": "Victim's daughter says Fort Hood shooter's execution won't bring father back",
+   "thumb": "https://i.ytimg.com/vi/j91033UOiOo/hqdefault.jpg",
+   "channel": "Reuters",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "KAy3cYv3A3M",
+   "title": "Are the German Greens going all in on capitalism? | DW News",
+   "thumb": "https://i.ytimg.com/vi/KAy3cYv3A3M/hqdefault.jpg",
+   "channel": "DW News",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "xV71XfYrW98",
+   "title": "Jensen Huang's testimonies on Nvidia; Trump taps Mike Waltz for White House press secretary",
+   "thumb": "https://i.ytimg.com/vi/xV71XfYrW98/hqdefault.jpg",
+   "channel": "CBS News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "kvlJZeWD7Dk",
+   "title": "Is Iran's influence weakening in Iraq? | Inside Story",
+   "thumb": "https://i.ytimg.com/vi/kvlJZeWD7Dk/hqdefault.jpg",
+   "channel": "Al Jazeera",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "9XBPzvLOQP8",
+   "title": "Is this Andy Burnham’s first week of wobble? | BBC Newscast",
+   "thumb": "https://i.ytimg.com/vi/9XBPzvLOQP8/hqdefault.jpg",
+   "channel": "BBC News",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "LHJ8wIegXWc",
+   "title": "Dire NSA warning heightens cybersecurity fears",
+   "thumb": "https://i.ytimg.com/vi/LHJ8wIegXWc/hqdefault.jpg",
+   "channel": "CBS News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "ZBpHTL8TJfU",
+   "title": "Fort Hood shooting victims seek closure",
+   "thumb": "https://i.ytimg.com/vi/ZBpHTL8TJfU/hqdefault.jpg",
+   "channel": "CBS News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "hgab7d2O0w8",
+   "title": "Huang’s hangup, Israel opposition, unemployment & more | Enten roundup",
+   "thumb": "https://i.ytimg.com/vi/hgab7d2O0w8/hqdefault.jpg",
+   "channel": "CNN",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "M3jnpNXo0Yg",
+   "title": "'I don't know how to go on living:' 80-year-old in Kyiv after Russian strike",
+   "thumb": "https://i.ytimg.com/vi/M3jnpNXo0Yg/hqdefault.jpg",
+   "channel": "Reuters",
+   "lean": 0,
+   "label": "Center"
+  },
   {
    "videoId": "AMeSGz7kxdI",
    "title": "What the latest jobs report says about the economy",
@@ -281,118 +400,6 @@
    "title": "British spy chief issues warnings over Russia and AI at Doha Forum",
    "thumb": "https://i.ytimg.com/vi/TDyGcatfrbs/hqdefault.jpg",
    "channel": "AP",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "Z1TP_FqgzIA",
-   "title": "Protests continue in Lebanon as Hezbollah says it will not disarm",
-   "thumb": "https://i.ytimg.com/vi/Z1TP_FqgzIA/hqdefault.jpg",
-   "channel": "Al Jazeera",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "pmPNGSBEWRM",
-   "title": "NFL, Players Union launch review into Jalen Hurts’ blood clot diagnosis",
-   "thumb": "https://i.ytimg.com/vi/pmPNGSBEWRM/hqdefault.jpg",
-   "channel": "ABC News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "GT3HBS_dfT0",
-   "title": "How to stay active and boost your mood to beat 'winter blues'",
-   "thumb": "https://i.ytimg.com/vi/GT3HBS_dfT0/hqdefault.jpg",
-   "channel": "ABC News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "KELckGnkue8",
-   "title": "Here’s why Americans are super defensive about chain restaurants",
-   "thumb": "https://i.ytimg.com/vi/KELckGnkue8/hqdefault.jpg",
-   "channel": "CNN",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "mj8bAWEsiHc",
-   "title": "Could AI really threaten humanity's survival? | BBC News",
-   "thumb": "https://i.ytimg.com/vi/mj8bAWEsiHc/hqdefault.jpg",
-   "channel": "BBC News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "VOTWkT45nS0",
-   "title": "Sea drone RESCUES downed F-16 pilot near Strait of Hormuz #foxnews #news #shorts #iran #middleeast",
-   "thumb": "https://i.ytimg.com/vi/VOTWkT45nS0/hqdefault.jpg",
-   "channel": "Fox News",
-   "lean": 2,
-   "label": "Right"
-  },
-  {
-   "videoId": "ubdiPYqDMZQ",
-   "title": "'REMARKABLE': 'Fox & Friends' REACTS to Trump's new White House press secretary",
-   "thumb": "https://i.ytimg.com/vi/ubdiPYqDMZQ/hqdefault.jpg",
-   "channel": "Fox News",
-   "lean": 2,
-   "label": "Right"
-  },
-  {
-   "videoId": "5ucfI-3Rj4c",
-   "title": "LIVE: Protests ahead of Fort Hood execution",
-   "thumb": "https://i.ytimg.com/vi/5ucfI-3Rj4c/hqdefault.jpg",
-   "channel": "AP",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "kvAJxuqGPIw",
-   "title": "Cubans react after plane dropped pamphlets over Havana",
-   "thumb": "https://i.ytimg.com/vi/kvAJxuqGPIw/hqdefault.jpg",
-   "channel": "Reuters",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "4SQtXuzLoMI",
-   "title": "LIVE: Witness statements following execution of Fort Hood shooter Nidal Hasan",
-   "thumb": "https://i.ytimg.com/vi/4SQtXuzLoMI/hqdefault.jpg",
-   "channel": "AP",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "0Y57otZRhVM",
-   "title": "Pet ducks stuck on 'tiny roundabout' beneath patio table",
-   "thumb": "https://i.ytimg.com/vi/0Y57otZRhVM/hqdefault.jpg",
-   "channel": "ABC News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "qpDg5CkmRpQ",
-   "title": "Victim's daughter says Fort Hood shooter's execution won't bring father back",
-   "thumb": "https://i.ytimg.com/vi/qpDg5CkmRpQ/hqdefault.jpg",
-   "channel": "Reuters",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "H9oaOXFIFfo",
-   "title": "LIVE: Demonstrators gather outside Fort Hood ahead of firing squad execution",
-   "thumb": "https://i.ytimg.com/vi/H9oaOXFIFfo/hqdefault.jpg",
-   "channel": "Reuters",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "BJJTJMeqWxk",
-   "title": "Why the NSA and Big Tech are pushing for new encryption, and fast",
-   "thumb": "https://i.ytimg.com/vi/BJJTJMeqWxk/hqdefault.jpg",
-   "channel": "Reuters",
    "lean": 0,
    "label": "Center"
   }
@@ -410,10 +417,10 @@
     2
    ],
    "span": 4,
-   "n_sources": 12,
+   "n_sources": 14,
    "balance": {
-    "l": 4,
-    "c": 4,
+    "l": 5,
+    "c": 5,
     "r": 4
    },
    "blindspot": null,
@@ -438,6 +445,13 @@
      "label": "Lean Left",
      "title": "Trump names Mike Waltz as White House press secretary",
      "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+     "url": "https://www.pbs.org/newshour/politics/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary"
     },
     {
      "name": "Time",
@@ -471,8 +485,29 @@
      "name": "Axios",
      "lean": 0,
      "label": "Center",
+     "title": "Why Waltz's move from the U.N. to press secretary is actually a promotion",
+     "url": "https://www.axios.com/2026/12/05/waltz-press-secretary-trump-promotion"
+    },
+    {
+     "name": "Axios",
+     "lean": 0,
+     "label": "Center",
      "title": "Trump picks his third White House press secretary this term",
      "url": "https://www.axios.com/2026/12/05/trump-mike-waltz-white-house-press-secretary"
+    },
+    {
+     "name": "Newsweek",
+     "lean": 0,
+     "label": "Center",
+     "title": "How Trump's Press Secretary Turnover Compares With Other Presidents",
+     "url": "https://www.newsweek.com/how-trumps-press-secretary-turnover-compares-with-other-presidents-12797219"
+    },
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Trump’s new press secretary Mike Waltz brings military and diplomatic experience to White House briefing room",
+     "url": "https://nypost.com/2026/12/05/world-news/mike-waltz-brings-military-and-diplomatic-experience-to-role-as-trumps-white-house-press-secretary/"
     },
     {
      "name": "Washington Examiner",
@@ -480,13 +515,6 @@
      "label": "Lean Right",
      "title": "Who is Mike Waltz, Trump’s next White House press secretary?",
      "url": "https://www.washingtonexaminer.com/news/white-house/4824247/who-is-mike-waltz-trump-white-house-press-secretary/"
-    },
-    {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Trump picks U.N. Ambassador Mike Waltz as press secretary",
-     "url": "https://www.washingtontimes.com/news/2026/dec/5/trump-picks-un-ambassador-mike-waltz-press-secretary/"
     },
     {
      "name": "The Daily Wire",
@@ -530,6 +558,14 @@
      "label": "Lean Left"
     },
     {
+     "videoId": "xV71XfYrW98",
+     "title": "Jensen Huang's testimonies on Nvidia; Trump taps Mike Waltz for White House press secretary",
+     "thumb": "https://i.ytimg.com/vi/xV71XfYrW98/hqdefault.jpg",
+     "channel": "CBS News",
+     "lean": -1,
+     "label": "Lean Left"
+    },
+    {
      "videoId": "ubdiPYqDMZQ",
      "title": "'REMARKABLE': 'Fox & Friends' REACTS to Trump's new White House press secretary",
      "thumb": "https://i.ytimg.com/vi/ubdiPYqDMZQ/hqdefault.jpg",
@@ -552,9 +588,9 @@
    "span": 4,
    "n_sources": 8,
    "balance": {
-    "l": 4,
+    "l": 5,
     "c": 2,
-    "r": 2
+    "r": 1
    },
    "blindspot": null,
    "sources": [
@@ -592,6 +628,13 @@
      "label": "Lean Left",
      "title": "Jensen Huang testimony transcript released by House",
      "url": "https://www.nbcnews.com/video/jensen-huang-testimony-transcript-released-by-house-274694725757"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Nvidia misses SEC deadline for quarterly report as it investigates CEO Jensen Huang's affairs",
+     "url": "https://www.pbs.org/newshour/economy/nvidia-misses-sec-deadline-for-quarterly-report-as-it-investigates-ceo-jensen-huangs-affairs"
     },
     {
      "name": "The Atlantic",
@@ -636,26 +679,26 @@
      "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html"
     },
     {
+     "name": "CNBC",
+     "lean": 0,
+     "label": "Center",
+     "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+     "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+    },
+    {
      "name": "The Daily Wire",
      "lean": 2,
      "label": "Right",
      "title": "Jensen Huang Reveals Shocking Detail About Chinese Lover’s Access To His Personal Devices",
      "url": "https://www.dailywire.com/news/jensen-huang-reveals-shocking-detail-about-chinese-lovers-access-to-his-personal-devices"
-    },
-    {
-     "name": "Daily Caller",
-     "lean": 2,
-     "label": "Right",
-     "title": "‘Wet Fish On The End Of The Line’: Megyn Kelly Rips Jensen Huang Over Squirmy Senate Testimony",
-     "url": "https://dailycaller.com/2026/12/04/megyn-kelly-jensen-huang-senate-hearing-alleged-spy-chips-china"
     }
    ],
    "factchecks": [],
    "videos": [
     {
-     "videoId": "wWr0DIPXbZg",
-     "title": "Lawmakers consider subpoena for Nvidia board after Huang's contentious Senate testimony",
-     "thumb": "https://i.ytimg.com/vi/wWr0DIPXbZg/hqdefault.jpg",
+     "videoId": "xV71XfYrW98",
+     "title": "Jensen Huang's testimonies on Nvidia; Trump taps Mike Waltz for White House press secretary",
+     "thumb": "https://i.ytimg.com/vi/xV71XfYrW98/hqdefault.jpg",
      "channel": "CBS News",
      "lean": -1,
      "label": "Lean Left"
@@ -672,11 +715,11 @@
     2
    ],
    "span": 4,
-   "n_sources": 5,
+   "n_sources": 3,
    "balance": {
     "l": 1,
-    "c": 2,
-    "r": 2
+    "c": 1,
+    "r": 1
    },
    "blindspot": null,
    "sources": [
@@ -695,25 +738,11 @@
      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "name": "Axios",
-     "lean": 0,
-     "label": "Center",
-     "title": "Trump critic John Bolton gets six months behind bars",
-     "url": "https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information"
-    },
-    {
      "name": "The Federalist",
      "lean": 2,
      "label": "Right",
      "title": "John Bolton Hit With 6-Month Prison Sentence For Mishandling Classified Info",
      "url": "https://thefederalist.com/2026/12/04/john-bolton-hit-with-6-month-prison-sentence-for-mishandling-classified-info/?utm_source=rss&utm_medium=rss&utm_campaign=john-bolton-hit-with-6-month-prison-sentence-for-mishandling-classified-info"
-    },
-    {
-     "name": "Daily Caller",
-     "lean": 2,
-     "label": "Right",
-     "title": "John Bolton Sentenced To 6 Months In Prison",
-     "url": "https://dailycaller.com/2026/12/04/john-bolton-sentenced-six-months-prison"
     }
    ],
    "factchecks": [],
@@ -725,6 +754,146 @@
      "channel": "PBS NewsHour",
      "lean": -1,
      "label": "Lean Left"
+    },
+    {
+     "videoId": "i7dbKaabpdo",
+     "title": "John Bolton REACTS to prison sentence: 'I WAS WRONG'",
+     "thumb": "https://i.ytimg.com/vi/i7dbKaabpdo/hqdefault.jpg",
+     "channel": "Fox News",
+     "lean": 2,
+     "label": "Right"
+    }
+   ]
+  },
+  {
+   "title": "Live updates: Nidal Hasan to be executed at Fort Hood",
+   "summary": "Convicted mass shooter Nidal Hasan is scheduled to be put to death at 2 p.m. EST on Saturday, marking the U.S. military’s first execution by firing squad since World War II. The military plans to execute Hasan, a former Army psychiatrist, in Fort Hood, Texas — the same base where",
+   "category": "World",
+   "leans": [
+    -1,
+    0,
+    1,
+    2
+   ],
+   "span": 3,
+   "n_sources": 10,
+   "balance": {
+    "l": 4,
+    "c": 3,
+    "r": 3
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Last-minute legal filings denied as Fort Hood gunman set to be executed by firing squad",
+     "url": "https://www.today.com/video/last-minute-legal-filings-denied-as-fort-hood-gunman-set-to-be-executed-by-firing-squad-274711621640"
+    },
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Fort Hood gunman to be executed by firing squad today",
+     "url": "https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/"
+    },
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Nidal Hasan set to die by firing squad at Army base where he committed massacre",
+     "url": "https://abcnews.com/Politics/fort-hood-shooter-nidal-hasan-set-die-firing/story?id=138646233"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
+     "url": "https://www.pbs.org/newshour/nation/army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood"
+    },
+    {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+     "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "Live updates: Nidal Hasan to be executed at Fort Hood",
+     "url": "https://thehill.com/homenews/administration/6260956-live-trump-press-secretary-army-execution/"
+    },
+    {
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "Hasan files second last-minute Supreme Court motion to delay execution",
+     "url": "https://thehill.com/regulation/court-battles/6261242-court-denies-nidal-hasan-delay/"
+    },
+    {
+     "name": "Axios",
+     "lean": 0,
+     "label": "Center",
+     "title": "Supreme Court clears way for first U.S. military execution in 65 years",
+     "url": "https://www.axios.com/2026/12/04/supreme-court-fort-hood-execution-nidal-hasan"
+    },
+    {
+     "name": "Washington Examiner",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Nidal Hasan lawyers appeal to Supreme Court to stay execution",
+     "url": "https://www.washingtonexaminer.com/news/supreme-court/4824299/nidal-hasan-lawyer-appeal-supreme-court-stay-execution/"
+    },
+    {
+     "name": "Washington Examiner",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Federal court rejects Fort Hood shooter’s last-ditch legal effort",
+     "url": "https://www.washingtonexaminer.com/news/justice/4824235/federal-court-reject-fort-hood-shooter-nidal-hasan-legal-effort/"
+    },
+    {
+     "name": "The Daily Wire",
+     "lean": 2,
+     "label": "Right",
+     "title": "Pentagon Builds Special Execution Chamber For Fort Hood Terrorist",
+     "url": "https://www.dailywire.com/news/pentagon-builds-special-execution-chamber-for-fort-hood-terrorist"
+    },
+    {
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "Army to Execute Nidal Hasan for Fort Hood Shooting",
+     "url": "https://www.newsmax.com/newsfront/nidal-hasan-firing-squad-execution/2026/12/05/id/1278552"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "4SQtXuzLoMI",
+     "title": "LIVE: Witness statements following execution of Fort Hood shooter Nidal Hasan",
+     "thumb": "https://i.ytimg.com/vi/4SQtXuzLoMI/hqdefault.jpg",
+     "channel": "AP",
+     "lean": 0,
+     "label": "Center"
+    },
+    {
+     "videoId": "EUEcxbL1hp4",
+     "title": "LIVE: Fort Hood officials give briefing ahead of Nidal Hasan's execution",
+     "thumb": "https://i.ytimg.com/vi/EUEcxbL1hp4/hqdefault.jpg",
+     "channel": "Reuters",
+     "lean": 0,
+     "label": "Center"
+    },
+    {
+     "videoId": "kHysud6qDdY",
+     "title": "Fort Hood gunman's last-minute appeal DENIED",
+     "thumb": "https://i.ytimg.com/vi/kHysud6qDdY/hqdefault.jpg",
+     "channel": "Fox News",
+     "lean": 2,
+     "label": "Right"
     }
    ]
   },
@@ -741,8 +910,8 @@
    "span": 3,
    "n_sources": 8,
    "balance": {
-    "l": 1,
-    "c": 2,
+    "l": 2,
+    "c": 1,
     "r": 5
    },
    "blindspot": null,
@@ -755,18 +924,18 @@
      "url": "https://abcnews.com/US/wireStory/trump-renames-california-national-forest-after-john-wayne-138681997"
     },
     {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump renames California national forest after John Wayne days after airport removal",
+     "url": "https://www.pbs.org/newshour/nation/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal"
+    },
+    {
      "name": "BBC News",
      "lean": 0,
      "label": "Center",
      "title": "Trump renames California forest after film star John Wayne",
      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Newsweek",
-     "lean": 0,
-     "label": "Center",
-     "title": "List of Places Donald Trump Wants to Name After John Wayne",
-     "url": "https://www.newsweek.com/list-of-places-donald-trump-wants-to-name-after-john-wayne-12796971"
     },
     {
      "name": "National Review",
@@ -807,11 +976,6 @@
    "factchecks": [
     {
      "org": "FactCheck.org",
-     "title": "Trump Incorrectly Claims ‘Extreme’ Climate Science Was ‘Debunked’",
-     "link": "https://www.factcheck.org/2026/12/trump-incorrectly-claims-extreme-climate-science-was-debunked/"
-    },
-    {
-     "org": "FactCheck.org",
      "title": "FactChecking Trump’s Auto Plants Claims",
      "link": "https://www.factcheck.org/2026/11/factchecking-trumps-auto-plants-claims/"
     }
@@ -842,15 +1006,14 @@
    "leans": [
     -1,
     0,
-    1,
     2
    ],
    "span": 3,
-   "n_sources": 5,
+   "n_sources": 6,
    "balance": {
-    "l": 1,
+    "l": 3,
     "c": 2,
-    "r": 2
+    "r": 1
    },
    "blindspot": null,
    "sources": [
@@ -860,6 +1023,20 @@
      "label": "Lean Left",
      "title": "U.S. pilot rescued by drone boat",
      "url": "https://www.nbcnews.com/nightly-news/video/u-s-pilot-rescued-by-drone-boat-274691653919"
+    },
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "F-16 downed near Strait of Hormuz, pilot rescued",
+     "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "F-16 goes down over Strait of Hormuz and drone boat helps rescue pilot, U.S. says",
+     "url": "https://www.pbs.org/newshour/world/f-16-goes-down-over-strait-of-hormuz-and-drone-boat-helps-rescue-pilot-u-s-says"
     },
     {
      "name": "BBC News",
@@ -876,13 +1053,6 @@
      "url": "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv"
     },
     {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "F-16 goes down over Strait of Hormuz and drone boat helps rescue the pilot",
-     "url": "https://www.washingtontimes.com/news/2026/dec/4/f-16-goes-strait-hormuz-drone-boat-helps-rescue-pilot-says-us/"
-    },
-    {
      "name": "The Daily Wire",
      "lean": 2,
      "label": "Right",
@@ -892,14 +1062,6 @@
    ],
    "factchecks": [],
    "videos": [
-    {
-     "videoId": "-SzlH5fQCe8",
-     "title": "American pilot rescued after F-16 goes down near Strait of Hormuz, officials say",
-     "thumb": "https://i.ytimg.com/vi/-SzlH5fQCe8/hqdefault.jpg",
-     "channel": "CBS News",
-     "lean": -1,
-     "label": "Lean Left"
-    },
     {
      "videoId": "VOTWkT45nS0",
      "title": "Sea drone RESCUES downed F-16 pilot near Strait of Hormuz #foxnews #news #shorts #iran #middleeast",
@@ -915,8 +1077,123 @@
      "channel": "PBS NewsHour",
      "lean": -1,
      "label": "Lean Left"
+    },
+    {
+     "videoId": "-_Mict8G0OE",
+     "title": "Iran claims US military jet downed by friendly fire near Strait of Hormuz",
+     "thumb": "https://i.ytimg.com/vi/-_Mict8G0OE/hqdefault.jpg",
+     "channel": "CNN",
+     "lean": -1,
+     "label": "Lean Left"
     }
    ]
+  },
+  {
+   "title": "Luigi Mangione asks judge to cap prison sentence at 25 years",
+   "summary": "Luigi Mangione, the man accused of fatally shooting UnitedHealthcare CEO Brian Thompson in 2024, is urging a federal judge to sentence him to no more than 25 years in prison. Mangione apologized to the Thompson family in a letter to U.S. District Judge Margaret Garnett and said h",
+   "category": "Economy",
+   "leans": [
+    -1,
+    0,
+    1,
+    2
+   ],
+   "span": 3,
+   "n_sources": 5,
+   "balance": {
+    "l": 2,
+    "c": 1,
+    "r": 2
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Luigi Mangione's defense argues for sentence no more than 25 years",
+     "url": "https://abcnews.com/US/luigi-mangiones-defense-argues-sentence-25-years/story?id=138688760"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO",
+     "url": "https://www.pbs.org/newshour/nation/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo"
+    },
+    {
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "Luigi Mangione asks judge to cap prison sentence at 25 years",
+     "url": "https://thehill.com/regulation/court-battles/6261275-luigi-mangione-25-year-sentence-judge/"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Luigi Mangione says he's 'not a hero,' apologizes for killing healthcare CEO",
+     "url": "https://www.washingtontimes.com/news/2026/dec/5/luigi-mangione-says-hes-not-hero-apologizes-killing-healthcare-ceo/"
+    },
+    {
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "Mangione Seeks No More Than 25 Years for Killing CEO",
+     "url": "https://www.newsmax.com/newsfront/luigi-mangione-unitedhealthcare-brian-thompson/2026/12/05/id/1278559"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "EXCLUSIVE: NYC Councilwoman Rips Mamdani After Chef Dies From Subway Beating",
+   "summary": "New York City Councilwoman Vickie Paladino called for tougher consequences Friday after a chef died following a brutal beating at a Brooklyn subway station. “If you’re old enough to beat the person to death, then you’re old enough to face consequences,” Paladino told The Daily Wi",
+   "category": "General",
+   "leans": [
+    -1,
+    2
+   ],
+   "span": 3,
+   "n_sources": 4,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 3
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Chinese immigrant chef dies after NYC subway attack, 12-year-old among charged",
+     "url": "https://www.pbs.org/newshour/nation/chinese-immigrant-chef-dies-after-nyc-subway-attack-12-year-old-among-charged"
+    },
+    {
+     "name": "Fox News",
+     "lean": 2,
+     "label": "Right",
+     "title": "Mayor Zohran Mamdani visits Jacky Liang's family after chef dies from subway attack injuries",
+     "url": "https://www.foxnews.com/us/mayor-zohran-mamdani-visits-jacky-liang-family-chef-dies-subway-attack-injuries"
+    },
+    {
+     "name": "The Daily Wire",
+     "lean": 2,
+     "label": "Right",
+     "title": "EXCLUSIVE: NYC Councilwoman Rips Mamdani After Chef Dies From Subway Beating",
+     "url": "https://www.dailywire.com/news/exclusive-nyc-councilwoman-rips-mamdani-after-chef-dies-from-subway-beating"
+    },
+    {
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "NYC Subway Attack Kills Chinese Immigrant Chef",
+     "url": "https://www.newsmax.com/newsfront/new-york-subway-attack-charges/2026/12/05/id/1278567"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
   },
   {
    "title": "Warren Buffett’s Climate Legacy: The Good, the Bad, and the Ugly",
@@ -928,11 +1205,11 @@
     1
    ],
    "span": 3,
-   "n_sources": 4,
+   "n_sources": 3,
    "balance": {
     "l": 1,
     "c": 1,
-    "r": 2
+    "r": 1
    },
    "blindspot": null,
    "sources": [
@@ -958,13 +1235,6 @@
      "url": "https://www.csmonitor.com/Editorials/the-monitors-view/2026/1204/Warren-Buffett-the-humble-giver-of-Omaha?icid=rss"
     },
     {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Warren Buffett quietly funneled billions to anti-cop protests, woke activists pushing ‘post-capitalist world’",
-     "url": "https://nypost.com/2026/12/05/us-news/warren-buffett-funneled-billions-to-woke-activists/"
-    },
-    {
      "name": "National Review",
      "lean": 1,
      "label": "Lean Right",
@@ -972,67 +1242,18 @@
      "url": "https://www.nationalreview.com/article/the-mixed-legacy-of-warren-buffett"
     }
    ],
-   "factchecks": [
-    {
-     "org": "Snopes",
-     "title": "Did Trump share post calling Warren Buffett's life 'wasted'?",
-     "link": "https://www.snopes.com/fact-check/trump-warren-buffett-overrated-post/"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "title": "Luigi Mangione asks judge to cap prison sentence at 25 years",
-   "summary": "Luigi Mangione, the man accused of fatally shooting UnitedHealthcare CEO Brian Thompson in 2024, is urging a federal judge to sentence him to no more than 25 years in prison. Mangione apologized to the Thompson family in a letter to U.S. District Judge Margaret Garnett and said h",
-   "category": "Economy",
-   "leans": [
-    -1,
-    0,
-    2
-   ],
-   "span": 3,
-   "n_sources": 3,
-   "balance": {
-    "l": 1,
-    "c": 1,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "ABC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Luigi Mangione's defense argues for sentence no more than 25 years",
-     "url": "https://abcnews.com/US/luigi-mangiones-defense-argues-sentence-25-years/story?id=138688760"
-    },
-    {
-     "name": "The Hill",
-     "lean": 0,
-     "label": "Center",
-     "title": "Luigi Mangione asks judge to cap prison sentence at 25 years",
-     "url": "https://thehill.com/regulation/court-battles/6261275-luigi-mangione-25-year-sentence-judge/"
-    },
-    {
-     "name": "Newsmax",
-     "lean": 2,
-     "label": "Right",
-     "title": "Mangione Seeks No More Than 25 Years for Killing CEO",
-     "url": "https://www.newsmax.com/newsfront/luigi-mangione-unitedhealthcare-brian-thompson/2026/12/05/id/1278559"
-    }
-   ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "Army to Execute Nidal Hasan for Fort Hood Shooting",
-   "summary": "The U.S. Army is set to execute former Maj. Nidal Hasan by firing squad Saturday at 1 p.m. CST at the same military base where he killed 13 people in an attack on fellow soldiers in 2009.",
-   "category": "General",
+   "title": "Singer Billie Holiday granted posthumous pardon  for a federal drug conviction",
+   "summary": "President Trump has granted a posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction in Pennsylvania nearly 80 years ago, the Justice Department announced Friday.",
+   "category": "Politics",
    "leans": [
     -1,
-    2
+    1
    ],
-   "span": 3,
+   "span": 2,
    "n_sources": 2,
    "balance": {
     "l": 1,
@@ -1042,64 +1263,46 @@
    "blindspot": null,
    "sources": [
     {
-     "name": "ABC News",
+     "name": "NPR",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Nidal Hasan set to die by firing squad at Army base where he committed massacre",
-     "url": "https://abcnews.com/Politics/fort-hood-shooter-nidal-hasan-set-die-firing/story?id=138646233"
+     "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+     "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday"
     },
     {
-     "name": "Newsmax",
-     "lean": 2,
-     "label": "Right",
-     "title": "Army to Execute Nidal Hasan for Fort Hood Shooting",
-     "url": "https://www.newsmax.com/newsfront/nidal-hasan-firing-squad-execution/2026/12/05/id/1278552"
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Singer Billie Holiday granted posthumous pardon  for a federal drug conviction",
+     "url": "https://www.washingtontimes.com/news/2026/dec/5/singer-billie-holiday-granted-posthumous-pardon-federal-drug/"
     }
    ],
    "factchecks": [],
-   "videos": [
-    {
-     "videoId": "4SQtXuzLoMI",
-     "title": "LIVE: Witness statements following execution of Fort Hood shooter Nidal Hasan",
-     "thumb": "https://i.ytimg.com/vi/4SQtXuzLoMI/hqdefault.jpg",
-     "channel": "AP",
-     "lean": 0,
-     "label": "Center"
-    },
-    {
-     "videoId": "H9oaOXFIFfo",
-     "title": "LIVE: Demonstrators gather outside Fort Hood ahead of firing squad execution",
-     "thumb": "https://i.ytimg.com/vi/H9oaOXFIFfo/hqdefault.jpg",
-     "channel": "Reuters",
-     "lean": 0,
-     "label": "Center"
-    }
-   ]
+   "videos": []
   },
   {
-   "title": "5 new details from Huang's closed-door House hearing",
-   "summary": "Nvidia CEO Jensen Huang is facing renewed scrutiny after the release of his closed-door testimony before a House panel earlier this week on Friday evening, in which lawmakers grilled him about his affair with a suspected Chinese spy. Reps. Brian Mast (R-Fla.) and John Moolenaar (",
-   "category": "Politics",
+   "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
+   "summary": "The committees said Huang said \"I do not recall\" 138 times and \"I don't know\" 122 times during his testimony, according to a summary of the more than 250-page transcript.",
+   "category": "Tech",
    "leans": [
     -1,
-    0,
-    1
+    0
    ],
-   "span": 2,
-   "n_sources": 5,
+   "span": 1,
+   "n_sources": 3,
    "balance": {
     "l": 1,
-    "c": 3,
-    "r": 1
+    "c": 2,
+    "r": 0
    },
    "blindspot": null,
    "sources": [
     {
-     "name": "NPR",
+     "name": "PBS NewsHour",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
-     "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony"
+     "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
+     "url": "https://www.pbs.org/newshour/politics/nvidia-ceo-huang-said-he-did-not-know-or-could-not-recall-more-than-200-times-in-private-interview"
     },
     {
      "name": "BBC News",
@@ -1109,25 +1312,11 @@
      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
     },
     {
-     "name": "The Hill",
-     "lean": 0,
-     "label": "Center",
-     "title": "5 new details from Huang's closed-door House hearing",
-     "url": "https://thehill.com/homenews/house/6261194-nvidia-ceo-jensen-huang-testimony/"
-    },
-    {
      "name": "CNBC",
      "lean": 0,
      "label": "Center",
      "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
      "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html"
-    },
-    {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
-     "url": "https://www.washingtontimes.com/news/2026/dec/4/nvidias-ceo-huang-said-not-know-could-not-recall-200-times-private/"
     }
    ],
    "factchecks": [],
@@ -1139,95 +1328,6 @@
      "channel": "CBS News",
      "lean": -1,
      "label": "Lean Left"
-    }
-   ]
-  },
-  {
-   "title": "Hasan files second last-minute Supreme Court motion to delay execution",
-   "summary": "Convicted mass shooter Nidal Hasan filed a last-minute push to the Supreme Court to delay his execution scheduled for Saturday 2 p.m. EST after a federal court denied his “emergency motion.” Hasan, represented by his lawyers from the American Civil Liberties Union, requested the ",
-   "category": "Politics",
-   "leans": [
-    -1,
-    0,
-    1
-   ],
-   "span": 2,
-   "n_sources": 5,
-   "balance": {
-    "l": 1,
-    "c": 3,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Last-minute legal filings denied as Fort Hood gunman set to be executed by firing squad",
-     "url": "https://www.today.com/video/last-minute-legal-filings-denied-as-fort-hood-gunman-set-to-be-executed-by-firing-squad-274711621640"
-    },
-    {
-     "name": "BBC News",
-     "lean": 0,
-     "label": "Center",
-     "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-     "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "The Hill",
-     "lean": 0,
-     "label": "Center",
-     "title": "Hasan files second last-minute Supreme Court motion to delay execution",
-     "url": "https://thehill.com/regulation/court-battles/6261242-court-denies-nidal-hasan-delay/"
-    },
-    {
-     "name": "Axios",
-     "lean": 0,
-     "label": "Center",
-     "title": "Supreme Court clears way for first U.S. military execution in 65 years",
-     "url": "https://www.axios.com/2026/12/04/supreme-court-fort-hood-execution-nidal-hasan"
-    },
-    {
-     "name": "Washington Examiner",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Nidal Hasan lawyers appeal to Supreme Court to stay execution",
-     "url": "https://www.washingtonexaminer.com/news/supreme-court/4824299/nidal-hasan-lawyer-appeal-supreme-court-stay-execution/"
-    },
-    {
-     "name": "Washington Examiner",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Federal court rejects Fort Hood shooter’s last-ditch legal effort",
-     "url": "https://www.washingtonexaminer.com/news/justice/4824235/federal-court-reject-fort-hood-shooter-nidal-hasan-legal-effort/"
-    }
-   ],
-   "factchecks": [],
-   "videos": [
-    {
-     "videoId": "kHysud6qDdY",
-     "title": "Fort Hood gunman's last-minute appeal DENIED",
-     "thumb": "https://i.ytimg.com/vi/kHysud6qDdY/hqdefault.jpg",
-     "channel": "Fox News",
-     "lean": 2,
-     "label": "Right"
-    },
-    {
-     "videoId": "4SQtXuzLoMI",
-     "title": "LIVE: Witness statements following execution of Fort Hood shooter Nidal Hasan",
-     "thumb": "https://i.ytimg.com/vi/4SQtXuzLoMI/hqdefault.jpg",
-     "channel": "AP",
-     "lean": 0,
-     "label": "Center"
-    },
-    {
-     "videoId": "H9oaOXFIFfo",
-     "title": "LIVE: Demonstrators gather outside Fort Hood ahead of firing squad execution",
-     "thumb": "https://i.ytimg.com/vi/H9oaOXFIFfo/hqdefault.jpg",
-     "channel": "Reuters",
-     "lean": 0,
-     "label": "Center"
     }
    ]
   },
@@ -1346,6 +1446,50 @@
    "videos": []
   },
   {
+   "title": "Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration",
+   "summary": "The annual Doha Forum in Qatar's capital brought together a region that has seen key economic and other infrastructure targeted in the war that still has no end in sight.",
+   "category": "World",
+   "leans": [
+    -1,
+    0
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 1,
+    "c": 1,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration",
+     "url": "https://www.pbs.org/newshour/world/iran-says-war-with-u-s-remains-volatile-as-leaders-at-doha-forum-voice-frustration"
+    },
+    {
+     "name": "Al Jazeera",
+     "lean": 0,
+     "label": "Center",
+     "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "vyGwxqJcdPE",
+     "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum | AJ #shorts",
+     "thumb": "https://i.ytimg.com/vi/vyGwxqJcdPE/hqdefault.jpg",
+     "channel": "Al Jazeera",
+     "lean": 0,
+     "label": "Center"
+    }
+   ]
+  },
+  {
    "title": "The 10 Best Albums of 2026",
    "summary": "From Kelela's 'new avatar' to Cameron Winter's 'Live at Carnegie Hall'",
    "category": "General",
@@ -1416,6 +1560,41 @@
    "videos": []
   },
   {
+   "title": "Low-flying aircraft drops mysterious objects as Trump  pressures Cuba",
+   "summary": "A low-flying aircraft bearing a Cuban flag swept over Havana on Dec 4, drawing crowds of residents to rooftops and balconies. The plane also dropped pamphlets bearing the title “Independence Declaration of the Cuban People,” according to footage from Reuters. The unusual flyover ",
+   "category": "Politics",
+   "leans": [
+    0,
+    1
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 1,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "Newsweek",
+     "lean": 0,
+     "label": "Center",
+     "title": "Trump Says Cuba Will ‘Soon’ Be Free",
+     "url": "https://www.newsweek.com/trump-says-cuba-will-soon-be-free-12797075"
+    },
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Low-flying aircraft drops mysterious objects as Trump  pressures Cuba",
+     "url": "https://nypost.com/video/low-flying-aircraft-drops-mysterious-objects-as-trump-pressures-cuba/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
    "title": "Supreme Court Considers ‘The Most Dangerous Six-Pack In History’",
    "summary": "A case surrounding the “most dangerous six-pack in history” appears poised to upend the typical ideological fault lines of the nation’s top court. The Supreme Court on Tuesday heard oral arguments in a case over whether Alaska can seize a plane belonging to bush pilot Ken Jouppi ",
    "category": "Politics",
@@ -1445,6 +1624,75 @@
      "label": "Right",
      "title": "Supreme Court Considers ‘The Most Dangerous Six-Pack In History’",
      "url": "https://www.dailywire.com/news/supreme-court-considers-the-most-dangerous-six-pack-in-history"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Two Men Arrested, More Details Revealed In Beloved Police Chief’s Fatal Shooting",
+   "summary": "Two men were arrested after a police chief was shot and killed near his home in South Minneapolis on Friday, a shooting that sparked a shelter-in-place order for residents in the area while police searched for the gunman. Investigators are now working to determine if either of th",
+   "category": "General",
+   "leans": [
+    1,
+    2
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 0,
+    "r": 2
+   },
+   "blindspot": "left",
+   "sources": [
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Two suspects in custody for fatal shooting of Minnesota police chief",
+     "url": "https://www.washingtontimes.com/news/2026/dec/5/two-suspects-custody-fatal-shooting-minnesota-police-chief/"
+    },
+    {
+     "name": "The Daily Wire",
+     "lean": 2,
+     "label": "Right",
+     "title": "Two Men Arrested, More Details Revealed In Beloved Police Chief’s Fatal Shooting",
+     "url": "https://www.dailywire.com/news/two-men-arrested-more-details-revealed-in-beloved-police-chiefs-fatal-shooting"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Hezbollah says it is launching political movement to defend its existence",
+   "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+   "category": "General",
+   "leans": [
+    0
+   ],
+   "span": 0,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 2,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "Hezbollah says it is launching political movement to defend its existence",
+     "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "lean": 0,
+     "label": "Center",
+     "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
+     "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss"
     }
    ],
    "factchecks": [],
@@ -1482,73 +1730,6 @@
     }
    ],
    "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "EXCLUSIVE: NYC Councilwoman Rips Mamdani After Chef Dies From Subway Beating",
-   "summary": "New York City Councilwoman Vickie Paladino called for tougher consequences Friday after a chef died following a brutal beating at a Brooklyn subway station. “If you’re old enough to beat the person to death, then you’re old enough to face consequences,” Paladino told The Daily Wi",
-   "category": "General",
-   "leans": [
-    2
-   ],
-   "span": 0,
-   "n_sources": 2,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 2
-   },
-   "blindspot": "left",
-   "sources": [
-    {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "Mayor Zohran Mamdani visits Jacky Liang's family after chef dies from subway attack injuries",
-     "url": "https://www.foxnews.com/us/mayor-zohran-mamdani-visits-jacky-liang-family-chef-dies-subway-attack-injuries"
-    },
-    {
-     "name": "The Daily Wire",
-     "lean": 2,
-     "label": "Right",
-     "title": "EXCLUSIVE: NYC Councilwoman Rips Mamdani After Chef Dies From Subway Beating",
-     "url": "https://www.dailywire.com/news/exclusive-nyc-councilwoman-rips-mamdani-after-chef-dies-from-subway-beating"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Why NYC’s rent prices are actually so high: Letters to the Editor — Dec. 6, 2026",
-   "summary": "NYPost readers discuss New York City's rent-price fallacy.",
-   "category": "Economy",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Why NYC’s rent prices are actually so high: Letters to the Editor — Dec. 6, 2026",
-     "url": "https://nypost.com/2026/12/05/opinion/why-nycs-rent-prices-are-actually-so-high-letters/"
-    }
-   ],
-   "factchecks": [
-    {
-     "org": "Full Fact",
-     "title": "Clip shared as recent LA earthquake footage is from 2024 Taiwan earthquake",
-     "link": "https://fullfact.org/us/clip-la-earthquake-miscaptioned/"
-    }
-   ],
    "videos": []
   },
   {
@@ -1687,33 +1868,6 @@
    "videos": []
   },
   {
-   "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
-   "summary": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Health coverage for 40,000 Bostonians is at stake, city officials say.",
-   "category": "Health",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NPR",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
-     "url": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "They tried psychedelic treatment for mental illness. They had lingering side effects",
    "summary": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs.",
    "category": "Health",
@@ -1735,6 +1889,33 @@
      "label": "Lean Left",
      "title": "They tried psychedelic treatment for mental illness. They had lingering side effects",
      "url": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
+   "summary": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Health coverage for 40,000 Bostonians is at stake, city officials say.",
+   "category": "Health",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
+     "url": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command"
     }
    ],
    "factchecks": [],
@@ -2254,9 +2435,9 @@
    "videos": []
   },
   {
-   "title": "Mangione's lawyers seek 25-year sentence in death of healthcare CEO",
-   "summary": "The 81-page document details Mangione's life history and his struggle with \"being in intense, never-ending pain.\"",
-   "category": "Health",
+   "title": "Man shot by ICE agent in San Antonio \"didn't do anything,\" witness says",
+   "summary": "The shooting was the latest involving federal immigration agents during President Trump's second term.",
+   "category": "Politics",
    "leans": [
     -1
    ],
@@ -2273,16 +2454,16 @@
      "name": "CBS News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Mangione's lawyers seek 25-year sentence in death of healthcare CEO",
-     "url": "https://www.cbsnews.com/news/luigi-mangione-lawyers-seek-25-year-sentence-memo/"
+     "title": "Man shot by ICE agent in San Antonio \"didn't do anything,\" witness says",
+     "url": "https://www.cbsnews.com/news/man-shot-ice-san-antonio/"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "Ella Langley shares her favorite lyrics from Grammy-nominated album \"Dandelion\"",
-   "summary": "Country singer-songwriter Ella Langley is nominated for seven Grammy Awards. Watch more of her interview with Tracy Smith on \"CBS Sunday Morning,\" airing on CBS and streaming on Paramount+.",
+   "title": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
+   "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
    "category": "World",
    "leans": [
     -1
@@ -2300,89 +2481,8 @@
      "name": "CBS News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Ella Langley shares her favorite lyrics from Grammy-nominated album \"Dandelion\"",
-     "url": "https://www.cbsnews.com/video/ella-langley-shares-her-favorite-lyrics-from-grammy-nominated-album-dandelion/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Saturday Session: Amble performs \"Moral Victory\"",
-   "summary": "Irish folk trio Amble has earned critical acclaim for their captivating songs, alchemical performances and warm, grounded energy. Here's Amble with \"Moral Victory.\"",
-   "category": "World",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Saturday Session: Amble performs \"Moral Victory\"",
-     "url": "https://www.cbsnews.com/video/saturday-session-amble-performs-moral-victory/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Chef Gabriel Kreuther shares a taste of his Alsatian childhood with NYC's Saverne",
-   "summary": "Chef Gabriel Kreuther's Saverne is a feast for the eyes and taste buds, pairing homey French flavors with masterful technique.",
-   "category": "Tech",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Chef Gabriel Kreuther shares a taste of his Alsatian childhood with NYC's Saverne",
-     "url": "https://www.cbsnews.com/video/chef-gabriel-kreuther-shares-a-taste-of-his-alsatian-childhood-with-nycs-saverne/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Meet the mastermind behind The New York Times game \"Connections\"",
-   "summary": "The New York Times game \"Connections\" both frustrates and delights players around the world. Meg Oliver met the master riddler building this popular puzzle game.",
-   "category": "Economy",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Meet the mastermind behind The New York Times game \"Connections\"",
-     "url": "https://www.cbsnews.com/video/meet-the-mastermind-behind-the-new-york-times-game-connections/"
+     "title": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
     }
    ],
    "factchecks": [],
@@ -2461,13 +2561,14 @@
    "videos": []
   },
   {
-   "title": "EXCLUSIVE: NYC Councilwoman Rips Mamdani After Chef Dies From Subway Beating",
-   "summary": "New York City Councilwoman Vickie Paladino called for tougher consequences Friday after a chef died following a brutal beating at a Brooklyn subway station. “If you’re old enough to beat the person to death, then you’re old enough to face consequences,” Paladino told The Daily Wi",
+   "title": "Two Men Arrested, More Details Revealed In Beloved Police Chief’s Fatal Shooting",
+   "summary": "Two men were arrested after a police chief was shot and killed near his home in South Minneapolis on Friday, a shooting that sparked a shelter-in-place order for residents in the area while police searched for the gunman. Investigators are now working to determine if either of th",
    "category": "General",
    "leans": [
+    1,
     2
    ],
-   "span": 0,
+   "span": 1,
    "n_sources": 2,
    "balance": {
     "l": 0,
@@ -2477,18 +2578,18 @@
    "blindspot": "left",
    "sources": [
     {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "Mayor Zohran Mamdani visits Jacky Liang's family after chef dies from subway attack injuries",
-     "url": "https://www.foxnews.com/us/mayor-zohran-mamdani-visits-jacky-liang-family-chef-dies-subway-attack-injuries"
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Two suspects in custody for fatal shooting of Minnesota police chief",
+     "url": "https://www.washingtontimes.com/news/2026/dec/5/two-suspects-custody-fatal-shooting-minnesota-police-chief/"
     },
     {
      "name": "The Daily Wire",
      "lean": 2,
      "label": "Right",
-     "title": "EXCLUSIVE: NYC Councilwoman Rips Mamdani After Chef Dies From Subway Beating",
-     "url": "https://www.dailywire.com/news/exclusive-nyc-councilwoman-rips-mamdani-after-chef-dies-from-subway-beating"
+     "title": "Two Men Arrested, More Details Revealed In Beloved Police Chief’s Fatal Shooting",
+     "url": "https://www.dailywire.com/news/two-men-arrested-more-details-revealed-in-beloved-police-chiefs-fatal-shooting"
     }
    ],
    "factchecks": [],
