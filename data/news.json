@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06T07:00:37Z",
- "generated_human": "Dec 06, 2026 · 07:00 UTC",
+ "generated": "2026-12-06T08:00:31Z",
+ "generated_human": "Dec 06, 2026 · 08:00 UTC",
  "sources": [
   {
    "name": "NPR",
@@ -206,19 +206,23 @@
    "count": 12
   }
  ],
- "n_articles": 335,
+ "n_articles": 336,
  "n_videos": 140,
  "trending": [
   {
    "term": "trump",
-   "n": 18
+   "n": 19
   },
   {
    "term": "secretary",
-   "n": 12
+   "n": 13
   },
   {
    "term": "press",
+   "n": 12
+  },
+  {
+   "term": "house",
    "n": 11
   },
   {
@@ -226,11 +230,7 @@
    "n": 11
   },
   {
-   "term": "house",
-   "n": 10
-  },
-  {
-   "term": "fort",
+   "term": "waltz",
    "n": 10
   },
   {
@@ -238,19 +238,15 @@
    "n": 10
   },
   {
+   "term": "fort",
+   "n": 10
+  },
+  {
    "term": "huang",
    "n": 10
   },
   {
-   "term": "john",
-   "n": 9
-  },
-  {
-   "term": "wayne",
-   "n": 9
-  },
-  {
-   "term": "waltz",
+   "term": "white",
    "n": 9
   },
   {
@@ -258,15 +254,19 @@
    "n": 9
   },
   {
-   "term": "white",
+   "term": "wayne",
    "n": 8
   },
   {
-   "term": "nidal",
+   "term": "john",
    "n": 8
   },
   {
    "term": "hasan",
+   "n": 8
+  },
+  {
+   "term": "nidal",
    "n": 8
   },
   {
@@ -275,6 +275,46 @@
   }
  ],
  "videos": [
+  {
+   "videoId": "YsSoydTX1kY",
+   "title": "RFK Jr makes 'HISTORIC' MAHA announcements",
+   "thumb": "https://i.ytimg.com/vi/YsSoydTX1kY/hqdefault.jpg",
+   "channel": "Fox News",
+   "lean": 2,
+   "label": "Right"
+  },
+  {
+   "videoId": "N-ldiBsSkhA",
+   "title": "Rohingya in Kuala Lumpur Live in Limbo as Repatriations Begin",
+   "thumb": "https://i.ytimg.com/vi/N-ldiBsSkhA/hqdefault.jpg",
+   "channel": "Al Jazeera",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "yNPOYY_L7Q0",
+   "title": "‘Serious mistake’: Photo shows Jensen Huang’s handwritten notes during testimony",
+   "thumb": "https://i.ytimg.com/vi/yNPOYY_L7Q0/hqdefault.jpg",
+   "channel": "CNN",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "TU3sEjsevKs",
+   "title": "Are AI Glasses a privacy threat or life-changing tool? | Focus on Europe",
+   "thumb": "https://i.ytimg.com/vi/TU3sEjsevKs/hqdefault.jpg",
+   "channel": "DW News",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "a6rnZWeSmk4",
+   "title": "Russell T Davies on turning TV hit It's A Sin into dance show",
+   "thumb": "https://i.ytimg.com/vi/a6rnZWeSmk4/hqdefault.jpg",
+   "channel": "Sky News",
+   "lean": 0,
+   "label": "Center"
+  },
   {
    "videoId": "fpCxl8CTNzE",
    "title": "Kayleigh McEnany: 'I cannot WAIT to watch this'",
@@ -362,46 +402,6 @@
    "channel": "Fox News",
    "lean": 2,
    "label": "Right"
-  },
-  {
-   "videoId": "1jmfTEMesH4",
-   "title": "Hezbollah leader vows protests will continue as unrest in Lebanon enters fifth night",
-   "thumb": "https://i.ytimg.com/vi/1jmfTEMesH4/hqdefault.jpg",
-   "channel": "Al Jazeera",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "d1w5o8mBGDU",
-   "title": "NBC Nightly News Full Episode - Dec. 5",
-   "thumb": "https://i.ytimg.com/vi/d1w5o8mBGDU/hqdefault.jpg",
-   "channel": "NBC News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "w5SdRfAqtds",
-   "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’ | AJ #shorts",
-   "thumb": "https://i.ytimg.com/vi/w5SdRfAqtds/hqdefault.jpg",
-   "channel": "Al Jazeera",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "UbigPMYc1qs",
-   "title": "US has 'more of a stake' in ending Yemen war, says ex-envoy Tim Lenderking",
-   "thumb": "https://i.ytimg.com/vi/UbigPMYc1qs/hqdefault.jpg",
-   "channel": "Al Jazeera",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "Ev1AW0BxC6Y",
-   "title": "Miley Cyrus accepts CNN Hero Legacy Award for Dolly Parton",
-   "thumb": "https://i.ytimg.com/vi/Ev1AW0BxC6Y/hqdefault.jpg",
-   "channel": "CNN",
-   "lean": -1,
-   "label": "Lean Left"
   }
  ],
  "stories": [
@@ -608,14 +608,15 @@
     -2,
     -1,
     0,
+    1,
     2
    ],
    "span": 4,
-   "n_sources": 11,
+   "n_sources": 12,
    "balance": {
     "l": 5,
     "c": 4,
-    "r": 2
+    "r": 3
    },
    "blindspot": null,
    "sources": [
@@ -688,6 +689,13 @@
      "label": "Center",
      "title": "Trump picks his third White House press secretary this term",
      "url": "https://www.axios.com/2026/12/05/trump-mike-waltz-white-house-press-secretary"
+    },
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Mike Waltz vows to be a ‘fighter’ for Trump as next White House press secretary",
+     "url": "https://nypost.com/2026/12/06/us-news/mike-waltz-vows-to-be-a-fighter-for-trump-as-next-white-house-press-secretary/"
     },
     {
      "name": "The Daily Wire",
@@ -835,14 +843,13 @@
    "category": "Politics",
    "leans": [
     -2,
-    0,
     2
    ],
    "span": 4,
-   "n_sources": 3,
+   "n_sources": 2,
    "balance": {
     "l": 1,
-    "c": 1,
+    "c": 0,
     "r": 1
    },
    "blindspot": null,
@@ -853,13 +860,6 @@
      "label": "Left",
      "title": "John Bolton Sentenced to Six Months in Prison",
      "url": "https://www.motherjones.com/politics/2026/12/john-bolton-prison-court-book-classified-information-leak/"
-    },
-    {
-     "name": "BBC News",
-     "lean": 0,
-     "label": "Center",
-     "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-     "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
     },
     {
      "name": "The Federalist",
@@ -882,8 +882,8 @@
    ]
   },
   {
-   "title": "Trump says government has no plans to comply with John Wayne airport name change on maps",
-   "summary": "President Trump doubled down on his support for actor John Wayne after a decision to strip his name from an Orange County airport over resurfaced remarks on white supremacy. Mr. Trump said the federal government will not comply with the change to aviation maps. Akiko Fujita has t",
+   "title": "Trump renames California national forest after John Wayne days after airport removal",
+   "summary": "California's Orange County voted Tuesday to drop the movie star's name from its airport after discussing his past racist remarks. Trump had called the decision \"terrible\" and said he was looking into possible federal action.",
    "category": "Politics",
    "leans": [
     -1,
@@ -892,9 +892,9 @@
     2
    ],
    "span": 3,
-   "n_sources": 8,
+   "n_sources": 7,
    "balance": {
-    "l": 3,
+    "l": 2,
     "c": 1,
     "r": 4
    },
@@ -906,13 +906,6 @@
      "label": "Lean Left",
      "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
      "url": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change"
-    },
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Trump says government has no plans to comply with John Wayne airport name change on maps",
-     "url": "https://www.cbsnews.com/video/trump-says-government-has-no-plans-to-comply-with-john-wayne-airport-name-change-on-maps/"
     },
     {
      "name": "PBS NewsHour",
@@ -967,88 +960,6 @@
    "videos": []
   },
   {
-   "title": "Chinese immigrant chef dies after NYC subway attack, 12-year-old among charged",
-   "summary": "Liang Jie Cai, 42, was heading back from work when three people approached him in a subway car, according to officials and graphic video shared across social media. Liang was punched and kicked in the attack, which spilled out onto the platform.",
-   "category": "World",
-   "leans": [
-    -1,
-    0,
-    1,
-    2
-   ],
-   "span": 3,
-   "n_sources": 6,
-   "balance": {
-    "l": 2,
-    "c": 1,
-    "r": 3
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Chef brutally beaten in subway assault dies, his family announces",
-     "url": "https://www.cbsnews.com/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/"
-    },
-    {
-     "name": "PBS NewsHour",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Chinese immigrant chef dies after NYC subway attack, 12-year-old among charged",
-     "url": "https://www.pbs.org/newshour/nation/chinese-immigrant-chef-dies-after-nyc-subway-attack-12-year-old-among-charged"
-    },
-    {
-     "name": "Al Jazeera",
-     "lean": 0,
-     "label": "Center",
-     "title": "New Yorkers march to honour Chinese chef killed in subway attack",
-     "url": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss"
-    },
-    {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway",
-     "url": "https://www.washingtontimes.com/news/2026/dec/5/march-across-brooklyn-bridge-honors-chinese-chef-killed-subway/"
-    },
-    {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "Thousands march across Brooklyn Bridge, chant 'Where is Mamdani?' after chef's brutal death",
-     "url": "https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death"
-    },
-    {
-     "name": "Newsmax",
-     "lean": 2,
-     "label": "Right",
-     "title": "NYC Subway Attack Kills Chinese Immigrant Chef",
-     "url": "https://www.newsmax.com/newsfront/new-york-subway-attack-charges/2026/12/05/id/1278567"
-    }
-   ],
-   "factchecks": [],
-   "videos": [
-    {
-     "videoId": "psEiMd8_1KY",
-     "title": "Thousands march across Brooklyn Bridge for victim of NYC Subway attack",
-     "thumb": "https://i.ytimg.com/vi/psEiMd8_1KY/hqdefault.jpg",
-     "channel": "CNN",
-     "lean": -1,
-     "label": "Lean Left"
-    },
-    {
-     "videoId": "Mx8XzPOCqtA",
-     "title": "Brooklyn chef dies after NYC subway attack",
-     "thumb": "https://i.ytimg.com/vi/Mx8XzPOCqtA/hqdefault.jpg",
-     "channel": "NBC News",
-     "lean": -1,
-     "label": "Lean Left"
-    }
-   ]
-  },
-  {
    "title": "Luigi Mangione Submits New Sentencing Request As Judge Weighs Life In Prison",
    "summary": "Luigi Mangione, who stalked and gunned down UnitedHealthcare CEO Brian Thompson two years ago, asked a federal judge to sentence him to no more than 25 years in prison. The judge is set to hand down a sentencing decision later this month. Mangione’s lawyers submitted a court fili",
    "category": "Economy",
@@ -1101,6 +1012,73 @@
      "videoId": "W8rEUdOJt6o",
      "title": "Luigi Mangione’s legal team requests 25-year sentence",
      "thumb": "https://i.ytimg.com/vi/W8rEUdOJt6o/hqdefault.jpg",
+     "channel": "NBC News",
+     "lean": -1,
+     "label": "Lean Left"
+    }
+   ]
+  },
+  {
+   "title": "Chinese immigrant chef dies after NYC subway attack, 12-year-old among charged",
+   "summary": "Liang Jie Cai, 42, was heading back from work when three people approached him in a subway car, according to officials and graphic video shared across social media. Liang was punched and kicked in the attack, which spilled out onto the platform.",
+   "category": "World",
+   "leans": [
+    -1,
+    1,
+    2
+   ],
+   "span": 3,
+   "n_sources": 4,
+   "balance": {
+    "l": 2,
+    "c": 0,
+    "r": 2
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Chef brutally beaten in subway assault dies, his family announces",
+     "url": "https://www.cbsnews.com/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Chinese immigrant chef dies after NYC subway attack, 12-year-old among charged",
+     "url": "https://www.pbs.org/newshour/nation/chinese-immigrant-chef-dies-after-nyc-subway-attack-12-year-old-among-charged"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway",
+     "url": "https://www.washingtontimes.com/news/2026/dec/5/march-across-brooklyn-bridge-honors-chinese-chef-killed-subway/"
+    },
+    {
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "NYC Subway Attack Kills Chinese Immigrant Chef",
+     "url": "https://www.newsmax.com/newsfront/new-york-subway-attack-charges/2026/12/05/id/1278567"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "psEiMd8_1KY",
+     "title": "Thousands march across Brooklyn Bridge for victim of NYC Subway attack",
+     "thumb": "https://i.ytimg.com/vi/psEiMd8_1KY/hqdefault.jpg",
+     "channel": "CNN",
+     "lean": -1,
+     "label": "Lean Left"
+    },
+    {
+     "videoId": "Mx8XzPOCqtA",
+     "title": "Brooklyn chef dies after NYC subway attack",
+     "thumb": "https://i.ytimg.com/vi/Mx8XzPOCqtA/hqdefault.jpg",
      "channel": "NBC News",
      "lean": -1,
      "label": "Lean Left"
@@ -1303,56 +1281,6 @@
    "videos": []
   },
   {
-   "title": "Texas, Arch Manning unable to overcome early deficit as Georgia wins SEC championship",
-   "summary": "The Georgia Bulldogs raced out to an early lead and never looked back, beating Texas in the SEC championship game behind a strong team effort.",
-   "category": "Economy",
-   "leans": [
-    0,
-    1,
-    2
-   ],
-   "span": 2,
-   "n_sources": 3,
-   "balance": {
-    "l": 0,
-    "c": 1,
-    "r": 2
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Newsweek",
-     "lean": 0,
-     "label": "Center",
-     "title": "Curt Cignetti Calls Out Georgia After Indiana Wins Big Ten Championship",
-     "url": "https://www.newsweek.com/sports/ncaa/curt-cignetti-calls-out-georgia-after-indiana-wins-big-ten-championship-12797824"
-    },
-    {
-     "name": "Newsweek",
-     "lean": 0,
-     "label": "Center",
-     "title": "Steve Sarkisian Sends Strong Message to Arch Manning After Costly Texas Loss",
-     "url": "https://www.newsweek.com/sports/ncaa/steve-sarkisian-sends-strong-message-to-arch-manning-after-costly-texas-loss-12797768"
-    },
-    {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Arch Manning brutalized by Georgia in Texas SEC championship collapse",
-     "url": "https://nypost.com/2026/12/05/sports/arch-manning-brutalized-by-georgia-in-texas-sec-championship-collapse/"
-    },
-    {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "Texas, Arch Manning unable to overcome early deficit as Georgia wins SEC championship",
-     "url": "https://www.foxnews.com/outkick-sports/texas-arch-manning-unable-overcome-early-deficit-georgia-wins-sec-championship"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "Talarico, Hinojosa join Cruz, Cornyn, Abbott in push to recoup Texas border costs",
    "summary": "Sitting Republican officials from Texas and newly elected Democrats in the state issued a joint plea Friday to urge the Trump administration to reimburse the Lone Star State for the billions of dollars it spent on border security. GOP Sen. John Cornyn and Gov. Greg Abbott (R) sig",
    "category": "World",
@@ -1382,6 +1310,48 @@
      "label": "Right",
      "title": "Texas Dems Join Abbott, Cornyn, Cruz in Border Fund Push",
      "url": "https://www.newsmax.com/newsfront/texas-border-security-federal-reimbursement/2026/12/05/id/1278578"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Texas, Arch Manning unable to overcome early deficit as Georgia wins SEC championship",
+   "summary": "The Georgia Bulldogs raced out to an early lead and never looked back, beating Texas in the SEC championship game behind a strong team effort.",
+   "category": "Economy",
+   "leans": [
+    0,
+    2
+   ],
+   "span": 2,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 1,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "Newsweek",
+     "lean": 0,
+     "label": "Center",
+     "title": "Curt Cignetti Calls Out Georgia After Indiana Wins Big Ten Championship",
+     "url": "https://www.newsweek.com/sports/ncaa/curt-cignetti-calls-out-georgia-after-indiana-wins-big-ten-championship-12797824"
+    },
+    {
+     "name": "Newsweek",
+     "lean": 0,
+     "label": "Center",
+     "title": "Steve Sarkisian Sends Strong Message to Arch Manning After Costly Texas Loss",
+     "url": "https://www.newsweek.com/sports/ncaa/steve-sarkisian-sends-strong-message-to-arch-manning-after-costly-texas-loss-12797768"
+    },
+    {
+     "name": "Fox News",
+     "lean": 2,
+     "label": "Right",
+     "title": "Texas, Arch Manning unable to overcome early deficit as Georgia wins SEC championship",
+     "url": "https://www.foxnews.com/outkick-sports/texas-arch-manning-unable-overcome-early-deficit-georgia-wins-sec-championship"
     }
    ],
    "factchecks": [],
@@ -1632,8 +1602,8 @@
    "videos": []
   },
   {
-   "title": "UCLA football can’t forge storybook ending after stumbling in Big Ten title game",
-   "summary": "INDIANAPOLIS — The team that owned the fourth quarter all season appeared to be on the verge of doing it once more. After an epic series of mistakes in the third quarter Saturday night, UCLA was right there with Indiana in the final minutes of the Big Ten Championship game. All t",
+   "title": "Two Men Arrested, More Details Revealed In Beloved Police Chief’s Fatal Shooting",
+   "summary": "Two men were arrested after a police chief was shot and killed near his home in South Minneapolis on Friday, a shooting that sparked a shelter-in-place order for residents in the area while police searched for the gunman. Investigators are now working to determine if either of th",
    "category": "General",
    "leans": [
     1,
@@ -1652,15 +1622,49 @@
      "name": "New York Post",
      "lean": 1,
      "label": "Lean Right",
-     "title": "UCLA football can’t forge storybook ending after stumbling in Big Ten title game",
-     "url": "https://nypost.com/2026/12/05/sports/ucla-football-big-ten-title-game-indiana-cfp/"
+     "title": "Missouri police chief ID’d as man who died from disease after eating cheesesteak, second confirmed fatal case",
+     "url": "https://nypost.com/2026/12/06/health/missouri-police-chief-tyler-beasley-second-confirmed-death-to-alpha-gal-syndrome-reaction/"
     },
     {
-     "name": "Fox News",
+     "name": "The Daily Wire",
      "lean": 2,
      "label": "Right",
-     "title": "Indiana tops UCLA to win second-straight Big Ten title, punches ticket to College Football Playoff",
-     "url": "https://www.foxnews.com/outkick-sports/indiana-tops-ucla-win-second-straight-big-ten-title-punches-ticket-college-football-playoff"
+     "title": "Two Men Arrested, More Details Revealed In Beloved Police Chief’s Fatal Shooting",
+     "url": "https://www.dailywire.com/news/two-men-arrested-more-details-revealed-in-beloved-police-chiefs-fatal-shooting"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
+   "summary": "It is not clear if Nafiz Sabih, the fifth head of Hamas's military wing since the start of the Gaza war, was killed in the strike.",
+   "category": "World",
+   "leans": [
+    0
+   ],
+   "span": 0,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 2,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
+     "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "lean": 0,
+     "label": "Center",
+     "title": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
+     "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss"
     }
    ],
    "factchecks": [],
@@ -2379,87 +2383,6 @@
    "videos": []
   },
   {
-   "title": "A Utah family's decades-long search for answers in teen's disappearance",
-   "summary": "Kiplyn Davis's family has spent decades looking for their daughter who was 15 when she disappeared from her Spanish Fork, Utah, high school. They believe three of Kiplyn's classmates may hold the key to finding out what happened to her.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "A Utah family's decades-long search for answers in teen's disappearance",
-     "url": "https://www.cbsnews.com/news/kiplyn-davis-utah-teen-disappearance-48-hours/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Keeping the Porch Light on for Kiplyn",
-   "summary": "A Spanish Fork, Utah, family keeps a light on until their missing daughter Kiplyn Davis is found. Her classmates may hold the key. \"48 Hours\" correspondent Peter Van Sant reports.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Keeping the Porch Light on for Kiplyn",
-     "url": "https://www.cbsnews.com/video/120526-48-hours-keeping-the-porch-light-on-for-kiplyn-davis/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "This week on \"Sunday Morning\" (Dec. 6)",
-   "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "This week on \"Sunday Morning\" (Dec. 6)",
-     "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-6-2026/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "\"48 Hours\" show schedule",
    "summary": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense.",
    "category": "General",
@@ -2508,6 +2431,60 @@
      "label": "Lean Left",
      "title": "Who pulled the trigger in North Carolina firefighter's shooting death?",
      "url": "https://www.cbsnews.com/news/mj-auman-heather-auman-seagrove-north-carolina-firefighter-shot-dead-48-hours/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "A Utah family's decades-long search for answers in teen's disappearance",
+   "summary": "Kiplyn Davis's family has spent decades looking for their daughter who was 15 when she disappeared from her Spanish Fork, Utah, high school. They believe three of Kiplyn's classmates may hold the key to finding out what happened to her.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "A Utah family's decades-long search for answers in teen's disappearance",
+     "url": "https://www.cbsnews.com/news/kiplyn-davis-utah-teen-disappearance-48-hours/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Keeping the Porch Light on for Kiplyn",
+   "summary": "A Spanish Fork, Utah, family keeps a light on until their missing daughter Kiplyn Davis is found. Her classmates may hold the key. \"48 Hours\" correspondent Peter Van Sant reports.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Keeping the Porch Light on for Kiplyn",
+     "url": "https://www.cbsnews.com/video/120526-48-hours-keeping-the-porch-light-on-for-kiplyn-davis/"
     }
    ],
    "factchecks": [],
@@ -2586,8 +2563,8 @@
    "videos": []
   },
   {
-   "title": "UCLA football can’t forge storybook ending after stumbling in Big Ten title game",
-   "summary": "INDIANAPOLIS — The team that owned the fourth quarter all season appeared to be on the verge of doing it once more. After an epic series of mistakes in the third quarter Saturday night, UCLA was right there with Indiana in the final minutes of the Big Ten Championship game. All t",
+   "title": "Two Men Arrested, More Details Revealed In Beloved Police Chief’s Fatal Shooting",
+   "summary": "Two men were arrested after a police chief was shot and killed near his home in South Minneapolis on Friday, a shooting that sparked a shelter-in-place order for residents in the area while police searched for the gunman. Investigators are now working to determine if either of th",
    "category": "General",
    "leans": [
     1,
@@ -2606,15 +2583,15 @@
      "name": "New York Post",
      "lean": 1,
      "label": "Lean Right",
-     "title": "UCLA football can’t forge storybook ending after stumbling in Big Ten title game",
-     "url": "https://nypost.com/2026/12/05/sports/ucla-football-big-ten-title-game-indiana-cfp/"
+     "title": "Missouri police chief ID’d as man who died from disease after eating cheesesteak, second confirmed fatal case",
+     "url": "https://nypost.com/2026/12/06/health/missouri-police-chief-tyler-beasley-second-confirmed-death-to-alpha-gal-syndrome-reaction/"
     },
     {
-     "name": "Fox News",
+     "name": "The Daily Wire",
      "lean": 2,
      "label": "Right",
-     "title": "Indiana tops UCLA to win second-straight Big Ten title, punches ticket to College Football Playoff",
-     "url": "https://www.foxnews.com/outkick-sports/indiana-tops-ucla-win-second-straight-big-ten-title-punches-ticket-college-football-playoff"
+     "title": "Two Men Arrested, More Details Revealed In Beloved Police Chief’s Fatal Shooting",
+     "url": "https://www.dailywire.com/news/two-men-arrested-more-details-revealed-in-beloved-police-chiefs-fatal-shooting"
     }
    ],
    "factchecks": [],
