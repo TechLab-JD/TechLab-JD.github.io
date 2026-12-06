@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06T03:00:48Z",
- "generated_human": "Dec 06, 2026 · 03:00 UTC",
+ "generated": "2026-12-06T04:00:47Z",
+ "generated_human": "Dec 06, 2026 · 04:00 UTC",
  "sources": [
   {
    "name": "NPR",
@@ -206,15 +206,27 @@
    "count": 12
   }
  ],
- "n_articles": 333,
+ "n_articles": 335,
  "n_videos": 140,
  "trending": [
   {
    "term": "trump",
-   "n": 19
+   "n": 18
   },
   {
    "term": "huang",
+   "n": 13
+  },
+  {
+   "term": "secretary",
+   "n": 12
+  },
+  {
+   "term": "hood",
+   "n": 12
+  },
+  {
+   "term": "fort",
    "n": 12
   },
   {
@@ -226,16 +238,8 @@
    "n": 11
   },
   {
-   "term": "secretary",
-   "n": 11
-  },
-  {
-   "term": "hood",
-   "n": 11
-  },
-  {
-   "term": "fort",
-   "n": 11
+   "term": "john",
+   "n": 10
   },
   {
    "term": "house",
@@ -246,15 +250,11 @@
    "n": 10
   },
   {
-   "term": "iran",
-   "n": 10
-  },
-  {
    "term": "squad",
    "n": 10
   },
   {
-   "term": "john",
+   "term": "waltz",
    "n": 9
   },
   {
@@ -262,11 +262,11 @@
    "n": 9
   },
   {
-   "term": "wayne",
-   "n": 8
+   "term": "iran",
+   "n": 9
   },
   {
-   "term": "waltz",
+   "term": "wayne",
    "n": 8
   },
   {
@@ -275,6 +275,30 @@
   }
  ],
  "videos": [
+  {
+   "videoId": "7byVVslHeH4",
+   "title": "Levin: This is such a fraud",
+   "thumb": "https://i.ytimg.com/vi/7byVVslHeH4/hqdefault.jpg",
+   "channel": "Fox News",
+   "lean": 2,
+   "label": "Right"
+  },
+  {
+   "videoId": "1jmfTEMesH4",
+   "title": "Hezbollah leader vows protests will continue as unrest in Lebanon enters fifth night",
+   "thumb": "https://i.ytimg.com/vi/1jmfTEMesH4/hqdefault.jpg",
+   "channel": "Al Jazeera",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "d1w5o8mBGDU",
+   "title": "NBC Nightly News Full Episode - Dec. 5",
+   "thumb": "https://i.ytimg.com/vi/d1w5o8mBGDU/hqdefault.jpg",
+   "channel": "NBC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
   {
    "videoId": "w5SdRfAqtds",
    "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’ | AJ #shorts",
@@ -372,36 +396,12 @@
    "label": "Center"
   },
   {
-   "videoId": "7byVVslHeH4",
-   "title": "Levin: This is such a fraud",
-   "thumb": "https://i.ytimg.com/vi/7byVVslHeH4/hqdefault.jpg",
-   "channel": "Fox News",
-   "lean": 2,
-   "label": "Right"
-  },
-  {
    "videoId": "F8MFV7NyaLU",
    "title": "Could quantum computers CRACK encryption in just two years?",
    "thumb": "https://i.ytimg.com/vi/F8MFV7NyaLU/hqdefault.jpg",
    "channel": "Fox News",
    "lean": 2,
    "label": "Right"
-  },
-  {
-   "videoId": "ZU0SX_9xoow",
-   "title": "Fort Hood victim’s mom speaks out after gunman is EXECUTED",
-   "thumb": "https://i.ytimg.com/vi/ZU0SX_9xoow/hqdefault.jpg",
-   "channel": "Fox News",
-   "lean": 2,
-   "label": "Right"
-  },
-  {
-   "videoId": "QzwntH1fM5Q",
-   "title": "Republican midterm losses mean new openings and risks for potential 2028 presidential candidates",
-   "thumb": "https://i.ytimg.com/vi/QzwntH1fM5Q/hqdefault.jpg",
-   "channel": "AP",
-   "lean": 0,
-   "label": "Center"
   }
  ],
  "stories": [
@@ -417,11 +417,11 @@
     2
    ],
    "span": 4,
-   "n_sources": 14,
+   "n_sources": 15,
    "balance": {
-    "l": 5,
-    "c": 4,
-    "r": 5
+    "l": 4,
+    "c": 5,
+    "r": 6
    },
    "blindspot": null,
    "sources": [
@@ -445,20 +445,6 @@
      "label": "Lean Left",
      "title": "Defense Department officials told to film multiple angles of Fort Hood gunman’s execution",
      "url": "https://www.nbcnews.com/politics/national-security/soldiers-told-film-multiple-angles-fort-hood-gunmans-execution-rcna613027"
-    },
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Fort Hood gunman Nidal Hasan executed by firing squad",
-     "url": "https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/"
-    },
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Fort Hood shooting survivors, family members express feeling closure after gunman's execution",
-     "url": "https://www.cbsnews.com/video/fort-hood-shooting-survivors-family-members-express-feeling-closure-after-gunmans-execution/"
     },
     {
      "name": "ABC News",
@@ -524,6 +510,20 @@
      "url": "https://www.axios.com/2026/12/04/supreme-court-fort-hood-execution-nidal-hasan"
     },
     {
+     "name": "Al Jazeera",
+     "lean": 0,
+     "label": "Center",
+     "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss"
+    },
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Fort Hood terrorist Nidal Hasan declined final meal — but US granted dying request to comply with Islamic beliefs",
+     "url": "https://nypost.com/2026/12/05/us-news/fort-hood-terrorist-nidal-hasan-refused-last-minute-accomodations-before-execution/"
+    },
+    {
      "name": "Washington Examiner",
      "lean": 1,
      "label": "Lean Right",
@@ -536,13 +536,6 @@
      "label": "Lean Right",
      "title": "Army executes Fort Hood shooter Nidal Hasan, the first military execution in 65 years",
      "url": "https://www.washingtonexaminer.com/policy/defense/4823622/army-execute-nidal-hasan-first-military-execution-65-years/"
-    },
-    {
-     "name": "Washington Examiner",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Nidal Hasan lawyers appeal to Supreme Court to stay execution",
-     "url": "https://www.washingtonexaminer.com/news/supreme-court/4824299/nidal-hasan-lawyer-appeal-supreme-court-stay-execution/"
     },
     {
      "name": "Washington Times",
@@ -580,6 +573,13 @@
      "url": "https://thefederalist.com/2026/12/04/scotus-rejects-teens-plea-to-forgo-maines-school-vaccine-mandate/?utm_source=rss&utm_medium=rss&utm_campaign=scotus-rejects-teens-plea-to-forgo-maines-school-vaccine-mandate"
     },
     {
+     "name": "The Federalist",
+     "lean": 2,
+     "label": "Right",
+     "title": "Islamic Terrorist Nidal Hasan Is A Warning Against Suicidal Political Correctness",
+     "url": "https://thefederalist.com/2026/12/04/islamic-terrorist-nidal-hasan-is-a-warning-against-suicidal-political-correctness/?utm_source=rss&utm_medium=rss&utm_campaign=islamic-terrorist-nidal-hasan-is-a-warning-against-suicidal-political-correctness"
+    },
+    {
      "name": "Daily Caller",
      "lean": 2,
      "label": "Right",
@@ -588,6 +588,11 @@
     }
    ],
    "factchecks": [
+    {
+     "org": "FactCheck.org",
+     "title": "Trump’s Misguided Claim That ‘They’ Waited to Lower Gas Prices Until After the Midterms",
+     "link": "https://www.factcheck.org/2026/11/trumps-misguided-claim-that-they-waited-to-lower-gas-prices-until-after-the-midterms/"
+    },
     {
      "org": "FactCheck.org",
      "title": "Former Trump Administration Health Adviser Misleads About mRNA Flu Vaccine",
@@ -612,12 +617,12 @@
      "label": "Lean Left"
     },
     {
-     "videoId": "zQ5BiYtHE8g",
-     "title": "Full Video: Fort Hood shooting survivors and family members speak following gunman’s execution",
-     "thumb": "https://i.ytimg.com/vi/zQ5BiYtHE8g/hqdefault.jpg",
-     "channel": "CBS News",
-     "lean": -1,
-     "label": "Lean Left"
+     "videoId": "w5SdRfAqtds",
+     "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’ | AJ #shorts",
+     "thumb": "https://i.ytimg.com/vi/w5SdRfAqtds/hqdefault.jpg",
+     "channel": "Al Jazeera",
+     "lean": 0,
+     "label": "Center"
     }
    ]
   },
@@ -632,9 +637,9 @@
     2
    ],
    "span": 4,
-   "n_sources": 10,
+   "n_sources": 11,
    "balance": {
-    "l": 4,
+    "l": 5,
     "c": 4,
     "r": 2
    },
@@ -653,6 +658,13 @@
      "label": "Lean Left",
      "title": "What you need to know about new White House press secretary Mike Waltz",
      "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz"
+    },
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump names Mike Waltz as White House press secretary",
+     "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/"
     },
     {
      "name": "PBS NewsHour",
@@ -749,14 +761,15 @@
     -2,
     -1,
     0,
+    1,
     2
    ],
    "span": 4,
-   "n_sources": 9,
+   "n_sources": 10,
    "balance": {
     "l": 6,
     "c": 2,
-    "r": 1
+    "r": 2
    },
    "blindspot": null,
    "sources": [
@@ -845,6 +858,20 @@
      "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html"
     },
     {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Michael Goodwin: Jensen Huang was finally able to unite Congress — all it took was his philandering",
+     "url": "https://nypost.com/2026/12/05/opinion/michael-goodwin-jensen-huang-was-finally-able-to-unite-congress-with-his-philandering/"
+    },
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "The writing is on the wall for Nvidia’s Jensen Huang after disastrous Senate showing — expect another ouster",
+     "url": "https://nypost.com/2026/12/05/business/the-writing-is-on-the-wall-for-nvidias-jensen-huang-after-disastrous-senate-showing-expect-another-ouster/"
+    },
+    {
      "name": "The Daily Wire",
      "lean": 2,
      "label": "Right",
@@ -852,7 +879,18 @@
      "url": "https://www.dailywire.com/news/jensen-huang-reveals-shocking-detail-about-chinese-lovers-access-to-his-personal-devices"
     }
    ],
-   "factchecks": [],
+   "factchecks": [
+    {
+     "org": "Snopes",
+     "title": "Did Trump paint antique George Washington statue in Oval Office gold? We took a look",
+     "link": "https://www.snopes.com/news/2026/12/04/trump-george-washington-statue-gold/"
+    },
+    {
+     "org": "FactCheck.org",
+     "title": "Trump Officials Overstate Role in Drug-Death Decline",
+     "link": "https://www.factcheck.org/2026/11/trump-officials-overstate-role-in-drug-death-decline/"
+    }
+   ],
    "videos": [
     {
      "videoId": "RELnJeaZcj0",
@@ -861,6 +899,14 @@
      "channel": "NBC News",
      "lean": -1,
      "label": "Lean Left"
+    },
+    {
+     "videoId": "YELXcxP7Dr8",
+     "title": "Can Jensen Huang survive as Nvidia boss after Congress grilling? | BBC Americast",
+     "thumb": "https://i.ytimg.com/vi/YELXcxP7Dr8/hqdefault.jpg",
+     "channel": "BBC News",
+     "lean": 0,
+     "label": "Center"
     },
     {
      "videoId": "xV71XfYrW98",
@@ -1282,55 +1328,6 @@
    "videos": []
   },
   {
-   "title": "Talarico, Hinojosa join Cruz, Cornyn, Abbott in push to recoup Texas border costs",
-   "summary": "Sitting Republican officials from Texas and newly elected Democrats in the state issued a joint plea Friday to urge the Trump administration to reimburse the Lone Star State for the billions of dollars it spent on border security. GOP Sen. John Cornyn and Gov. Greg Abbott (R) sig",
-   "category": "World",
-   "leans": [
-    0,
-    2
-   ],
-   "span": 2,
-   "n_sources": 4,
-   "balance": {
-    "l": 0,
-    "c": 3,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "The Hill",
-     "lean": 0,
-     "label": "Center",
-     "title": "Talarico, Hinojosa join Cruz, Cornyn, Abbott in push to recoup Texas border costs",
-     "url": "https://thehill.com/homenews/state-watch/6261542-cornyn-abbott-talarico-hinojosa-cruz-border/"
-    },
-    {
-     "name": "Axios",
-     "lean": 0,
-     "label": "Center",
-     "title": "Trump's border wall puts access to a Texas Rangers massacre site in doubt",
-     "url": "https://www.axios.com/2026/12/05/border-wall-texas-massacre-site-latinos-lynching"
-    },
-    {
-     "name": "Newsweek",
-     "lean": 0,
-     "label": "Center",
-     "title": "Ted Cruz, Texas Democrats Press Trump Admin Over Billions in Border Funds",
-     "url": "https://www.newsweek.com/ted-cruz-texas-democrats-trump-border-funds-12797601"
-    },
-    {
-     "name": "Newsmax",
-     "lean": 2,
-     "label": "Right",
-     "title": "Texas Dems Join Abbott, Cornyn, Cruz in Border Fund Push",
-     "url": "https://www.newsmax.com/newsfront/texas-border-security-federal-reimbursement/2026/12/05/id/1278578"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
    "summary": "Juan Proano, the CEO of the League of United Latin American Citizens, or LULAC, said 48-year-old Jose Marcos Izaguirre was on his way to paint a gym with a family crew when ICE agents stopped them. Proano said he spoke with Leslie Ramirez, Izaguirre's sister-in-law, on Saturday.",
    "category": "General",
@@ -1367,6 +1364,41 @@
      "label": "Lean Right",
      "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
      "url": "https://www.washingtontimes.com/news/2026/dec/5/man-shot-ice-san-antonio-critical-stable-condition-civil-rights-group/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Talarico, Hinojosa join Cruz, Cornyn, Abbott in push to recoup Texas border costs",
+   "summary": "Sitting Republican officials from Texas and newly elected Democrats in the state issued a joint plea Friday to urge the Trump administration to reimburse the Lone Star State for the billions of dollars it spent on border security. GOP Sen. John Cornyn and Gov. Greg Abbott (R) sig",
+   "category": "World",
+   "leans": [
+    0,
+    2
+   ],
+   "span": 2,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 1,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "Talarico, Hinojosa join Cruz, Cornyn, Abbott in push to recoup Texas border costs",
+     "url": "https://thehill.com/homenews/state-watch/6261542-cornyn-abbott-talarico-hinojosa-cruz-border/"
+    },
+    {
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "Texas Dems Join Abbott, Cornyn, Cruz in Border Fund Push",
+     "url": "https://www.newsmax.com/newsfront/texas-border-security-federal-reimbursement/2026/12/05/id/1278578"
     }
    ],
    "factchecks": [],
@@ -1653,6 +1685,41 @@
      "label": "Lean Left",
      "title": "The 10 Best Albums of 2026",
      "url": "https://time.com/article/2026/12/04/the-10-best-albums-of-2026/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Kirby Smart brutally trolls Texas in Georgia’s statement win in SEC title game",
+   "summary": "Kirby Smart said goodnight to Texas, the SEC Championship and anyone doubting the top-ranked team in college football.",
+   "category": "General",
+   "leans": [
+    0,
+    1
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 1,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "Newsweek",
+     "lean": 0,
+     "label": "Center",
+     "title": "Kirby Smart Shares Big Announcement After Georgia Wins Third Straight SEC Title",
+     "url": "https://www.newsweek.com/sports/ncaa/kirby-smart-shares-big-announcement-after-georgia-wins-third-straight-sec-title-12797741"
+    },
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Kirby Smart brutally trolls Texas in Georgia’s statement win in SEC title game",
+     "url": "https://nypost.com/2026/12/05/sports/kirby-smart-brutally-trolls-texas-in-georgias-sec-title-game-win/"
     }
    ],
    "factchecks": [],
@@ -2370,6 +2437,60 @@
    "videos": []
   },
   {
+   "title": "Who pulled the trigger in North Carolina firefighter's shooting death?",
+   "summary": "MJ Auman, 37, a Seagrove, N.C. firefighter and devoted father, died of a gunshot wound. His wife, Heather Auman, told police he took his own life after they had an argument. But after an investigation, authorities say the evidence pointed in another direction.",
+   "category": "Politics",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Who pulled the trigger in North Carolina firefighter's shooting death?",
+     "url": "https://www.cbsnews.com/news/mj-auman-heather-auman-seagrove-north-carolina-firefighter-shot-dead-48-hours/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "A Utah family's decades-long search for answers in teen's disappearance",
+   "summary": "Kiplyn Davis's family has spent decades looking for their daughter who was 15 when she disappeared from her Spanish Fork, Utah, high school. They believe three of Kiplyn's classmates may hold the key to finding out what happened to her.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "A Utah family's decades-long search for answers in teen's disappearance",
+     "url": "https://www.cbsnews.com/news/kiplyn-davis-utah-teen-disappearance-48-hours/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
    "title": "Head Start could soon see major changes under White House proposal",
    "summary": "Founded in 1965, Head Start, an early childhood education program, has historically seen itself as an anti-poverty program.",
    "category": "Politics",
@@ -2472,87 +2593,6 @@
      "label": "Lean Left",
      "title": "Trump administration set to overhaul early childhood education program that serves over 700,000",
      "url": "https://www.cbsnews.com/video/trump-administration-to-overhaul-early-childhood-education-program-that-serves-over-700000/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Fatal subway attack highlights surge in NYC felony assaults",
-   "summary": "Reported felony assaults rose 41% in New York City between 2019 and 2025, according to a CBS News analysis of NYPD data, while reported felony assaults in the subway have risen by 88% since 2019.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Fatal subway attack highlights surge in NYC felony assaults",
-     "url": "https://www.cbsnews.com/news/fatal-subway-attack-highlights-surge-nyc-felony-assaults/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
-   "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
-   "category": "World",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
-     "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "LIVE:  ABC News Live",
-   "summary": "24/7 coverage of breaking news and live events",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "ABC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "LIVE:  ABC News Live",
-     "url": "https://abcnews.com/video/41463246/"
     }
    ],
    "factchecks": [],
