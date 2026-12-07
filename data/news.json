@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-07T04:00:35Z",
- "generated_human": "Dec 07, 2026 · 04:00 UTC",
+ "generated": "2026-12-07T05:00:33Z",
+ "generated_human": "Dec 07, 2026 · 05:00 UTC",
  "sources": [
   {
    "name": "NPR",
@@ -223,7 +223,7 @@
   },
   {
    "term": "2028",
-   "n": 13
+   "n": 14
   },
   {
    "term": "chuck",
@@ -234,24 +234,24 @@
    "n": 11
   },
   {
-   "term": "iran",
-   "n": 11
-  },
-  {
    "term": "leader",
    "n": 11
   },
   {
-   "term": "formed",
+   "term": "iran",
    "n": 10
   },
   {
    "term": "military",
-   "n": 9
+   "n": 10
   },
   {
    "term": "fire",
-   "n": 9
+   "n": 10
+  },
+  {
+   "term": "formed",
+   "n": 10
   },
   {
    "term": "israel",
@@ -262,7 +262,7 @@
    "n": 8
   },
   {
-   "term": "secretary",
+   "term": "friendly",
    "n": 8
   },
   {
@@ -270,11 +270,51 @@
    "n": 8
   },
   {
-   "term": "opposition",
+   "term": "attack",
    "n": 7
   }
  ],
  "videos": [
+  {
+   "videoId": "_XmOcrbL5Nc",
+   "title": "Five children killed by a landslide in Ecuador | DW News",
+   "thumb": "https://i.ytimg.com/vi/_XmOcrbL5Nc/hqdefault.jpg",
+   "channel": "DW News",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "Glxnk4939UQ",
+   "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
+   "thumb": "https://i.ytimg.com/vi/Glxnk4939UQ/hqdefault.jpg",
+   "channel": "Reuters",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "nn_HRBbUU0c",
+   "title": "Israel is moving closer to getting a new prime minister | DW News",
+   "thumb": "https://i.ytimg.com/vi/nn_HRBbUU0c/hqdefault.jpg",
+   "channel": "DW News",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "xK8GbvD6F_o",
+   "title": "Speculation GROWS after Schumer announces retirement: 'Glad he's moving on'",
+   "thumb": "https://i.ytimg.com/vi/xK8GbvD6F_o/hqdefault.jpg",
+   "channel": "Fox News",
+   "lean": 2,
+   "label": "Right"
+  },
+  {
+   "videoId": "P7c24iHc7DM",
+   "title": "US Coast Guard OPENS FIRE on suspected drug boat",
+   "thumb": "https://i.ytimg.com/vi/P7c24iHc7DM/hqdefault.jpg",
+   "channel": "Fox News",
+   "lean": 2,
+   "label": "Right"
+  },
   {
    "videoId": "zMowH5JACEk",
    "title": "New White House press secretary says Trump wants a ‘fighter’ in the briefing room",
@@ -362,46 +402,6 @@
    "channel": "Al Jazeera",
    "lean": 0,
    "label": "Center"
-  },
-  {
-   "videoId": "4kwc1XIpumc",
-   "title": "New Yorkers rally for justice after deadly attack on subway",
-   "thumb": "https://i.ytimg.com/vi/4kwc1XIpumc/hqdefault.jpg",
-   "channel": "NBC News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "syMXFuQDUyY",
-   "title": "US Senate Democratic leader Chuck Schumer to retire in 2028",
-   "thumb": "https://i.ytimg.com/vi/syMXFuQDUyY/hqdefault.jpg",
-   "channel": "Reuters",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "qm9YDxZZoUw",
-   "title": "Ukrainian women in Kyiv find joy without waiting for the war to end",
-   "thumb": "https://i.ytimg.com/vi/qm9YDxZZoUw/hqdefault.jpg",
-   "channel": "Al Jazeera",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "9Ip2ld4bRgg",
-   "title": "BREAKING: Israel’s Eisenkot says he has formed a government to OUST Netanyahu",
-   "thumb": "https://i.ytimg.com/vi/9Ip2ld4bRgg/hqdefault.jpg",
-   "channel": "Fox News",
-   "lean": 2,
-   "label": "Right"
-  },
-  {
-   "videoId": "dq_ke72z72s",
-   "title": "ABC World News Tonight with David Muir Full Broadcast - Dec. 6, 2026",
-   "thumb": "https://i.ytimg.com/vi/dq_ke72z72s/hqdefault.jpg",
-   "channel": "ABC News",
-   "lean": -1,
-   "label": "Lean Left"
   }
  ],
  "stories": [
@@ -577,11 +577,11 @@
     2
    ],
    "span": 4,
-   "n_sources": 5,
+   "n_sources": 6,
    "balance": {
     "l": 3,
     "c": 0,
-    "r": 2
+    "r": 3
    },
    "blindspot": null,
    "sources": [
@@ -619,6 +619,13 @@
      "label": "Lean Right",
      "title": "Incoming press secretary Waltz says if he can ‘take on terrorists,’ he can handle media",
      "url": "https://www.washingtonexaminer.com/news/white-house/4824521/press-secretary-mike-waltz-terrorists-media/"
+    },
+    {
+     "name": "Fox News",
+     "lean": 2,
+     "label": "Right",
+     "title": "Trump reveals stunning vision for Lincoln Memorial waterfront promenade",
+     "url": "https://www.foxnews.com/politics/trump-reveals-stunning-vision-lincoln-memorial-waterfront-promenade"
     },
     {
      "name": "The Daily Wire",
@@ -930,11 +937,11 @@
     2
    ],
    "span": 3,
-   "n_sources": 10,
+   "n_sources": 11,
    "balance": {
     "l": 2,
     "c": 3,
-    "r": 5
+    "r": 6
    },
    "blindspot": null,
    "sources": [
@@ -970,8 +977,15 @@
      "name": "Al Jazeera",
      "lean": 0,
      "label": "Center",
-     "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss"
+     "title": "US admits F-16 shot down by ‘friendly fire’",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss"
+    },
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "F-16 crashed in the Mideast after ‘incorrect targeting’ by another US aircraft, military says",
+     "url": "https://nypost.com/2026/12/06/world-news/f-16-crashed-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft-military-says/"
     },
     {
      "name": "Washington Examiner",
@@ -1131,15 +1145,14 @@
    "category": "Politics",
    "leans": [
     -1,
-    1,
     2
    ],
    "span": 3,
-   "n_sources": 4,
+   "n_sources": 3,
    "balance": {
     "l": 1,
     "c": 0,
-    "r": 3
+    "r": 2
    },
    "blindspot": null,
    "sources": [
@@ -1149,13 +1162,6 @@
      "label": "Lean Left",
      "title": "Dusty Baker, Bruce Bochy elected to baseball's Hall of Fame",
      "url": "https://www.cbsnews.com/news/dusty-baker-and-bruce-bochy-elected-to-baseballs-hall-of-fame-2/"
-    },
-    {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Bruce Bochy, Dusty Baker elected unanimously to Baseball Hall of Fame",
-     "url": "https://nypost.com/2026/12/06/sports/bruce-bochy-dusty-baker-elected-to-baseball-hall-of-fame/"
     },
     {
      "name": "Fox News",
@@ -1235,6 +1241,41 @@
    ]
   },
   {
+   "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
+   "summary": "Steven Mylrea and his dog buzzed Havana in an ultralight seaplane on Friday, before returning to Florida airport A Canadian man and his dog buzzed Havana in an ultralight seaplane on Friday, scattering pamphlets calling for the overthrow of Cuba’s communist government, and droppi",
+   "category": "General",
+   "leans": [
+    -1,
+    2
+   ],
+   "span": 3,
+   "n_sources": 2,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
+     "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot"
+    },
+    {
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "Reports: Pilot Who Dropped Leaflets Over Cuba Missing After Crash",
+     "url": "https://www.newsmax.com/newsfront/missing-pilot-cuba-leaflets/2026/12/06/id/1278651"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
    "title": "Jensen Huang 'certainly didn't tell us the whole truth,' GOP Rep. Moolenaar says",
    "summary": "Michigan Republican Rep. John Moolenaar was among lawmakers who questioned Nvidia CEO Jensen Huang behind closed doors.",
    "category": "Politics",
@@ -1287,11 +1328,11 @@
     2
    ],
    "span": 2,
-   "n_sources": 4,
+   "n_sources": 3,
    "balance": {
     "l": 0,
     "c": 2,
-    "r": 2
+    "r": 1
    },
    "blindspot": null,
    "sources": [
@@ -1315,13 +1356,48 @@
      "label": "Right",
      "title": "'Who is the boss, Trump or Putin?' Zelenskyy dares Russian leader to meet him after G20 snub",
      "url": "https://www.foxnews.com/world/who-boss-trump-putin-zelenskyy-dares-russian-leader-meet-him-after-g20-snub"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Ex-NBA player Jontay Porter says $500M gambling addiction led him to rig his own stats",
+   "summary": "The former forward, who pleaded guilty in July 2024 to the federal charge of conspiracy to commit wire fraud, went into detail about his betting habits in an interview with “60 Minutes.”",
+   "category": "World",
+   "leans": [
+    -1,
+    1
+   ],
+   "span": 2,
+   "n_sources": 2,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "60 Minutes Transcript: Jontay Porter's gambling addiction",
+     "url": "https://www.cbsnews.com/news/jontay-porter-banned-from-the-nba-for-sports-gambling-speaks-out-60-minutes-transcript/"
     },
     {
-     "name": "Newsmax",
-     "lean": 2,
-     "label": "Right",
-     "title": "Zelenskyy: 'Who Is the Boss, Trump or Putin', Cites Newsmax",
-     "url": "https://www.newsmax.com/newsfront/volodymyr-zelenskyy-newsmax-donald-trump/2026/12/06/id/1278630"
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "How Jontay Porter came to terms with his NBA ban",
+     "url": "https://www.cbsnews.com/news/jontay-porter-gambling-addiction-nba-60-minutes/"
+    },
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Ex-NBA player Jontay Porter says $500M gambling addiction led him to rig his own stats",
+     "url": "https://nypost.com/2026/12/06/sports/ex-nba-player-jontay-porter-says-500m-gambling-addiction-led-him-to-rig-his-own-stats/"
     }
    ],
    "factchecks": [],
@@ -1696,6 +1772,41 @@
    "videos": []
   },
   {
+   "title": "Hugging Face CEO calls Jensen Huang scandal 'trial by headlines, not really based on facts'",
+   "summary": "Hugging Face CEO Clement Delangue on Sunday said the scandal surrounding Nvidia Jensen Huang, including questions over whether the company's advanced AI chips were diverted to China, has been a \"trial by headlines, not really based on facts.\" CBS News's Margaret Brennan on \"Face ",
+   "category": "World",
+   "leans": [
+    -1,
+    0
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 1,
+    "c": 1,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Atlantic",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "<em>SNL </em>Gets Why the Jensen Huang Scandal Is So Addictive",
+     "url": "https://www.theatlantic.com/culture/2026/12/snl-jensen-huang-senate-cold-open/689691/?utm_source=feed"
+    },
+    {
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "Hugging Face CEO calls Jensen Huang scandal 'trial by headlines, not really based on facts'",
+     "url": "https://thehill.com/policy/technology/6262733-hugging-face-ceo-jensen-huang-scandal/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
    "title": "SNL mocks Jensen Huang’s Senate testimony with ‘It Wasn’t Me’ parody",
    "summary": "Saturday Night Live took aim at Nvidia CEO Jensen Huang’s contentious congressional testimony, turning a national security investigation into a bizarre bipartisan roast featuring a musical rendition of Shaggy’s “It Wasn’t Me.” The sketch, which aired Saturday, opened with Kenan T",
    "category": "Politics",
@@ -1738,6 +1849,41 @@
      "label": "Lean Left"
     }
    ]
+  },
+  {
+   "title": "How Vance will play his cards in the run-up to 2028",
+   "summary": "Vice President Vance aims to define his political identity ahead of 2028 by leaning into his working-class roots, invoking his faith and speaking to Americans' economic frustrations, people close to Vance tell Axios. One thing he'll avoid: emphasizing policy differences with Pres",
+   "category": "General",
+   "leans": [
+    0,
+    1
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 1,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "Axios",
+     "lean": 0,
+     "label": "Center",
+     "title": "How Vance will play his cards in the run-up to 2028",
+     "url": "https://www.axios.com/2026/12/06/vance-strategy-2028-trump"
+    },
+    {
+     "name": "Washington Examiner",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "From JD Vance, a preview of 2028",
+     "url": "https://www.washingtonexaminer.com/daily-memo/4824584/from-jd-vance-a-preview-of-2028/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
   },
   {
    "title": "Kennedy threatens to strip Lutnick of export controls over China chip scrutiny",
@@ -1889,49 +2035,6 @@
      "channel": "Fox News",
      "lean": 2,
      "label": "Right"
-    }
-   ]
-  },
-  {
-   "title": "Georgia, Utah, Notre Dame and Wake Forest top College Football Playoff bracket",
-   "summary": "Anyone who thought this year's bracket rollout was a predictable, uncontroversial ranking of college football's 12 national title contenders only needed to check Indiana coach Curt Cignetti's social media feed.",
-   "category": "Tech",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 2,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 2
-   },
-   "blindspot": "left",
-   "sources": [
-    {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "College Football Playoff expansion does nothing but harm — except to two parties",
-     "url": "https://nypost.com/2026/12/06/sports/college-football-playoff-expansion-does-nothing-but-harm-except-to-two-parties/"
-    },
-    {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Georgia, Utah, Notre Dame and Wake Forest top College Football Playoff bracket",
-     "url": "https://www.washingtontimes.com/news/2026/dec/6/georgia-utah-notre-dame-wake-forest-top-college-football-playoff/"
-    }
-   ],
-   "factchecks": [],
-   "videos": [
-    {
-     "videoId": "RIumZT4gSL8",
-     "title": "Which teams topped the College Football Playoff bracket?",
-     "thumb": "https://i.ytimg.com/vi/RIumZT4gSL8/hqdefault.jpg",
-     "channel": "AP",
-     "lean": 0,
-     "label": "Center"
     }
    ]
   },
@@ -2200,33 +2303,6 @@
      "label": "Lean Left",
      "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
      "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
-   "summary": "Steven Mylrea and his dog buzzed Havana in an ultralight seaplane on Friday, before returning to Florida airport A Canadian man and his dog buzzed Havana in an ultralight seaplane on Friday, scattering pamphlets calling for the overthrow of Cuba’s communist government, and droppi",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
-     "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot"
     }
    ],
    "factchecks": [],
@@ -2510,60 +2586,6 @@
    ],
    "factchecks": [],
    "videos": []
-  },
-  {
-   "title": "2026 Rockefeller Center Christmas Tree Arrives in New York City",
-   "summary": "A magnificent Norway spruce has made its journey from West Edmeston, New York, to Rockefeller Center. The tree will undergo a glow-up ahead of the lighting ceremony on Dec. 2.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "2026 Rockefeller Center Christmas Tree Arrives in New York City",
-     "url": "https://www.today.com/video/2026-rockefeller-center-christmas-tree-arrives-in-new-york-city-273069125683"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Shedeur Sanders helps keep the Cleveland Browns’ playoff hopes alive",
-   "summary": "The Cleveland Browns’ rollercoaster season is making another climb.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Shedeur Sanders helps keep the Cleveland Browns’ playoff hopes alive",
-     "url": "https://www.nbcnews.com/sports/nfl/shedeur-sanders-nfl-cleveland-browns-cincinnati-bengals-rcna613159"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
   }
  ],
  "blindspots": [
@@ -2677,49 +2699,6 @@
    ],
    "factchecks": [],
    "videos": []
-  },
-  {
-   "title": "Georgia, Utah, Notre Dame and Wake Forest top College Football Playoff bracket",
-   "summary": "Anyone who thought this year's bracket rollout was a predictable, uncontroversial ranking of college football's 12 national title contenders only needed to check Indiana coach Curt Cignetti's social media feed.",
-   "category": "Tech",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 2,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 2
-   },
-   "blindspot": "left",
-   "sources": [
-    {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "College Football Playoff expansion does nothing but harm — except to two parties",
-     "url": "https://nypost.com/2026/12/06/sports/college-football-playoff-expansion-does-nothing-but-harm-except-to-two-parties/"
-    },
-    {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Georgia, Utah, Notre Dame and Wake Forest top College Football Playoff bracket",
-     "url": "https://www.washingtontimes.com/news/2026/dec/6/georgia-utah-notre-dame-wake-forest-top-college-football-playoff/"
-    }
-   ],
-   "factchecks": [],
-   "videos": [
-    {
-     "videoId": "RIumZT4gSL8",
-     "title": "Which teams topped the College Football Playoff bracket?",
-     "thumb": "https://i.ytimg.com/vi/RIumZT4gSL8/hqdefault.jpg",
-     "channel": "AP",
-     "lean": 0,
-     "label": "Center"
-    }
-   ]
   }
  ],
  "factchecks": [
