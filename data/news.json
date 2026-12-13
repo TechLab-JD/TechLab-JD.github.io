@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T04:00:41Z",
- "generated_human": "Dec 13, 2026 · 04:00 UTC",
+ "generated": "2026-12-13T05:00:35Z",
+ "generated_human": "Dec 13, 2026 · 05:00 UTC",
  "sources": [
   {
    "name": "NPR",
@@ -218,15 +218,11 @@
    "n": 14
   },
   {
-   "term": "bill",
+   "term": "house",
    "n": 11
   },
   {
-   "term": "house",
-   "n": 10
-  },
-  {
-   "term": "shutdown",
+   "term": "bill",
    "n": 10
   },
   {
@@ -234,19 +230,15 @@
    "n": 9
   },
   {
+   "term": "shutdown",
+   "n": 9
+  },
+  {
    "term": "milwaukee",
    "n": 8
   },
   {
-   "term": "attack",
-   "n": 8
-  },
-  {
    "term": "life",
-   "n": 8
-  },
-  {
-   "term": "government",
    "n": 8
   },
   {
@@ -258,11 +250,15 @@
    "n": 7
   },
   {
-   "term": "signs",
+   "term": "attack",
    "n": 7
   },
   {
    "term": "killing",
+   "n": 7
+  },
+  {
+   "term": "government",
    "n": 7
   },
   {
@@ -272,9 +268,53 @@
   {
    "term": "subway",
    "n": 6
+  },
+  {
+   "term": "home",
+   "n": 6
   }
  ],
  "videos": [
+  {
+   "videoId": "7D_jg7Uyovk",
+   "title": "Child chess prodigy in the making? | DW News",
+   "thumb": "https://i.ytimg.com/vi/7D_jg7Uyovk/hqdefault.jpg",
+   "channel": "DW News",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "AAXAv5qFeYg",
+   "title": "Newt Gingrich: Marco Rubio is the most articulate person I’ve seen on this",
+   "thumb": "https://i.ytimg.com/vi/AAXAv5qFeYg/hqdefault.jpg",
+   "channel": "Fox News",
+   "lean": 2,
+   "label": "Right"
+  },
+  {
+   "videoId": "VyTg4ReOMHY",
+   "title": "Republicans win two House runoffs in Louisiana, NBC News projects",
+   "thumb": "https://i.ytimg.com/vi/VyTg4ReOMHY/hqdefault.jpg",
+   "channel": "NBC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "ZGwLGGtcv14",
+   "title": "Republicans projected to win Louisiana runoff elections",
+   "thumb": "https://i.ytimg.com/vi/ZGwLGGtcv14/hqdefault.jpg",
+   "channel": "NBC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "0p90b1B3BLo",
+   "title": "Israelis rally for and against new government | DW News",
+   "thumb": "https://i.ytimg.com/vi/0p90b1B3BLo/hqdefault.jpg",
+   "channel": "DW News",
+   "lean": 0,
+   "label": "Center"
+  },
   {
    "videoId": "xLJxX9zhSE4",
    "title": "Man wanted by police for allegedly trying to kidnap 3 year old in London #shorts",
@@ -362,46 +402,6 @@
    "channel": "NBC News",
    "lean": -1,
    "label": "Lean Left"
-  },
-  {
-   "videoId": "0dSo2WYxoE0",
-   "title": "Protests in Israel as Netanyahu rallies supporters against Eisenkot | AJ #shorts",
-   "thumb": "https://i.ytimg.com/vi/0dSo2WYxoE0/hqdefault.jpg",
-   "channel": "Al Jazeera",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "92NFhGZrPXY",
-   "title": "Factory explosions kill 11 in Serbia",
-   "thumb": "https://i.ytimg.com/vi/92NFhGZrPXY/hqdefault.jpg",
-   "channel": "Fox News",
-   "lean": 2,
-   "label": "Right"
-  },
-  {
-   "videoId": "sIpyCs3Hsk4",
-   "title": "Nationwide protests honor Brooklyn chef Jacky Liang, call for change",
-   "thumb": "https://i.ytimg.com/vi/sIpyCs3Hsk4/hqdefault.jpg",
-   "channel": "Fox News",
-   "lean": 2,
-   "label": "Right"
-  },
-  {
-   "videoId": "ZZ4EEOYpQLA",
-   "title": "Nationwide rallies call for justice for Jacky Liang",
-   "thumb": "https://i.ytimg.com/vi/ZZ4EEOYpQLA/hqdefault.jpg",
-   "channel": "NBC News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "riLxwbYG1y0",
-   "title": "Should we worry about AI agents making secret plans? | DW News",
-   "thumb": "https://i.ytimg.com/vi/riLxwbYG1y0/hqdefault.jpg",
-   "channel": "DW News",
-   "lean": 0,
-   "label": "Center"
   }
  ],
  "stories": [
@@ -460,13 +460,6 @@
      "url": "https://www.cbsnews.com/news/milwaukee-islamic-center-mourns-comes-together-fatal-targeted-shooting/"
     },
     {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Deadly shooting at Islamic center was \"targeted attack,\" police say",
-     "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/"
-    },
-    {
      "name": "ABC News",
      "lean": -1,
      "label": "Lean Left",
@@ -493,13 +486,6 @@
      "label": "Center",
      "title": "Trump says Milwaukee mosque shooting ‘terrible thing’",
      "url": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "lean": 0,
-     "label": "Center",
-     "title": "Trump condemns Milwaukee mosque shooting",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss"
     },
     {
      "name": "Washington Examiner",
@@ -642,8 +628,8 @@
    ]
   },
   {
-   "title": "Trump signs funding bill preventing government shutdown",
-   "summary": "President Donald Trump signed the congressionally approved funding patch to avert a government shutdown, he told White House press reporters on Saturday morning. “I signed the agreement,” Trump told the White House press pool on Saturday morning, referencing the end-of-year fundi",
+   "title": "Republican wins Louisiana runoff for Letlow seat",
+   "summary": "Republican Gabe Firment is projected to win the Louisiana runoff for Sen.-elect Julia Letlow’s (R) House seat in the 5th District, according to Decision Desk HQ. With 70 percent reporting, Firment leads with about 56 percent to state Rep. Pat Moore's (D) 44 percent. Firment, a st",
    "category": "Politics",
    "leans": [
     -1,
@@ -661,12 +647,129 @@
    "blindspot": null,
    "sources": [
     {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Republicans win two House runoffs in Louisiana, NBC News projects",
+     "url": "https://www.nbcnews.com/now/video/republicans-win-two-house-runoffs-in-louisiana-nbc-news-projects-275181637711"
+    },
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Republicans win two House runoffs in Louisiana",
+     "url": "https://www.nbcnews.com/politics/2026-election/republicans-win-two-house-runoffs-louisiana-rcna613304"
+    },
+    {
      "name": "CBS News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Government shutdown averted as Trump signs short-term funding bill",
-     "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/"
+     "title": "GOP win last 2 House seats of midterms in Louisiana runoffs, CBS News projects",
+     "url": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/"
     },
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Republicans win 2 runoffs in Louisiana in final 2026 House races: AP projects",
+     "url": "https://abcnews.com/Politics/republicans-win-2-runoffs-louisiana-final-2026-house/story?id=138880603"
+    },
+    {
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "Republican wins Louisiana runoff for Letlow seat",
+     "url": "https://thehill.com/homenews/house/6275454-firment-wins-louisiana-runoff/"
+    },
+    {
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "Republican wins Fields's redistricted House seat in Louisiana",
+     "url": "https://thehill.com/homenews/house/6272844-miguez-wins-louisiana-house-runoff/"
+    },
+    {
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "Louisiana's Fields wins state Senate seat after declining House reelection bid",
+     "url": "https://thehill.com/homenews/campaign/6275713-fields-wins-louisiana-state-senate-election/"
+    },
+    {
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "Live results: Firment, Moore vie for Letlow's House seat in Louisiana",
+     "url": "https://thehill.com/homenews/house/6265873-live-results-louisiana-house-runoff-firment-moore/"
+    },
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Republicans win pair of House seats in Louisiana runoff elections following midterms shellacking",
+     "url": "https://nypost.com/2026/12/12/us-news/republicans-win-pair-of-house-seats-in-louisiana-runoff-elections-following-midterms-shellacking/"
+    },
+    {
+     "name": "Washington Examiner",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Blake Miguez flips redistricted House seat in Louisiana runoff",
+     "url": "https://www.washingtonexaminer.com/news/campaigns/congressional/4832007/blake-miguez-chauna-banks-house-seat-louisiana-runoff-result/"
+    },
+    {
+     "name": "Washington Examiner",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Republican Gabe Firment wins Louisiana House runoff to succeed Letlow",
+     "url": "https://www.washingtonexaminer.com/news/campaigns/congressional/4832045/gabe-firment-pat-moore-louisiana-house-runoff-result/"
+    },
+    {
+     "name": "The Daily Wire",
+     "lean": 2,
+     "label": "Right",
+     "title": "The Last Two House Seats Are Up For Grabs On Saturday Night",
+     "url": "https://www.dailywire.com/news/the-last-two-house-seats-are-up-for-grabs-on-saturday-night"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "VyTg4ReOMHY",
+     "title": "Republicans win two House runoffs in Louisiana, NBC News projects",
+     "thumb": "https://i.ytimg.com/vi/VyTg4ReOMHY/hqdefault.jpg",
+     "channel": "NBC News",
+     "lean": -1,
+     "label": "Lean Left"
+    },
+    {
+     "videoId": "1AzfzFOA2z4",
+     "title": "Mississippi approves new House and Senate maps to boost Republican seats",
+     "thumb": "https://i.ytimg.com/vi/1AzfzFOA2z4/hqdefault.jpg",
+     "channel": "AP",
+     "lean": 0,
+     "label": "Center"
+    }
+   ]
+  },
+  {
+   "title": "Trump signs funding bill preventing government shutdown",
+   "summary": "President Donald Trump signed the congressionally approved funding patch to avert a government shutdown, he told White House press reporters on Saturday morning. “I signed the agreement,” Trump told the White House press pool on Saturday morning, referencing the end-of-year fundi",
+   "category": "Politics",
+   "leans": [
+    -1,
+    0,
+    1,
+    2
+   ],
+   "span": 3,
+   "n_sources": 6,
+   "balance": {
+    "l": 2,
+    "c": 1,
+    "r": 3
+   },
+   "blindspot": null,
+   "sources": [
     {
      "name": "PBS NewsHour",
      "lean": -1,
@@ -863,65 +966,6 @@
    "videos": []
   },
   {
-   "title": "Ohio State's Jeremiah Smith is the fifth true wide receiver to win the Heisman Trophy",
-   "summary": "Jeremiah Smith won the Heisman Trophy as college football’s top player, a coronation of the Ohio State wide receiver’s season that is also expected to make him one of the top picks in the NFL draft next year",
-   "category": "General",
-   "leans": [
-    -1,
-    0,
-    2
-   ],
-   "span": 3,
-   "n_sources": 3,
-   "balance": {
-    "l": 1,
-    "c": 1,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "ABC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Ohio State's Jeremiah Smith is the fifth true wide receiver to win the Heisman Trophy",
-     "url": "https://abcnews.com/Sports/wireStory/ohio-state-receiver-jeremiah-smith-prohibitive-favorite-win-138871876"
-    },
-    {
-     "name": "Newsweek",
-     "lean": 0,
-     "label": "Center",
-     "title": "Jeremiah Smith Makes His Priorities Clear After Heisman Win",
-     "url": "https://www.newsweek.com/sports/ncaa/jeremiah-smith-makes-his-priorities-clear-after-heisman-win-12820181"
-    },
-    {
-     "name": "Newsweek",
-     "lean": 0,
-     "label": "Center",
-     "title": "Ohio State Makes History After Jeremiah Smith Wins 2026 Heisman Trophy",
-     "url": "https://www.newsweek.com/sports/ncaa/ohio-state-makes-history-after-jeremiah-smith-wins-2026-heisman-trophy-12820145"
-    },
-    {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "Ohio State superstar wide receiver Jeremiah Smith wins the 2026 Heisman Trophy",
-     "url": "https://www.foxnews.com/outkick-sports/ohio-state-superstar-wide-receiver-jeremiah-smith-wins-2026-heisman-trophy"
-    }
-   ],
-   "factchecks": [],
-   "videos": [
-    {
-     "videoId": "dVc2OxeiCSI",
-     "title": "Ohio State receiver Jeremiah Smith wins 2026 Heisman Trophy",
-     "thumb": "https://i.ytimg.com/vi/dVc2OxeiCSI/hqdefault.jpg",
-     "channel": "ABC News",
-     "lean": -1,
-     "label": "Lean Left"
-    }
-   ]
-  },
-  {
    "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
    "summary": "The Social Security Administration has cut off computer connections from state unemployment insurance programs in an apparent attempt to protect its huge trove of data from also being affected by cyberattacks that have impacted state computer systems this month.",
    "category": "Economy",
@@ -1035,108 +1079,6 @@
    "videos": []
   },
   {
-   "title": "Republican wins Louisiana runoff for Letlow seat",
-   "summary": "Republican Gabe Firment is projected to win the Louisiana runoff for Sen.-elect Julia Letlow’s (R) House seat in the 5th District, according to Decision Desk HQ. With 70 percent reporting, Firment leads with about 56 percent to state Rep. Pat Moore's (D) 44 percent. Firment, a st",
-   "category": "Politics",
-   "leans": [
-    -1,
-    0,
-    1
-   ],
-   "span": 2,
-   "n_sources": 5,
-   "balance": {
-    "l": 2,
-    "c": 1,
-    "r": 2
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Republicans win two House runoffs in Louisiana",
-     "url": "https://www.nbcnews.com/politics/2026-election/republicans-win-two-house-runoffs-louisiana-rcna613304"
-    },
-    {
-     "name": "ABC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Republicans win 2 runoffs in Louisiana in final 2026 House races",
-     "url": "https://abcnews.com/Politics/republicans-win-2-runoffs-louisiana-final-2026-house/story?id=138880603"
-    },
-    {
-     "name": "The Hill",
-     "lean": 0,
-     "label": "Center",
-     "title": "Republican wins Louisiana runoff for Letlow seat",
-     "url": "https://thehill.com/homenews/house/6275454-firment-wins-louisiana-runoff/"
-    },
-    {
-     "name": "The Hill",
-     "lean": 0,
-     "label": "Center",
-     "title": "Republican wins Fields's redistricted House seat in Louisiana",
-     "url": "https://thehill.com/homenews/house/6272844-miguez-wins-louisiana-house-runoff/"
-    },
-    {
-     "name": "The Hill",
-     "lean": 0,
-     "label": "Center",
-     "title": "Louisiana's Fields wins state Senate seat after declining House reelection bid",
-     "url": "https://thehill.com/homenews/campaign/6275713-fields-wins-louisiana-state-senate-election/"
-    },
-    {
-     "name": "The Hill",
-     "lean": 0,
-     "label": "Center",
-     "title": "Live results: Firment, Moore vie for Letlow's House seat in Louisiana",
-     "url": "https://thehill.com/homenews/house/6265873-live-results-louisiana-house-runoff-firment-moore/"
-    },
-    {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Republicans win pair of House seats in Louisiana runoff elections following midterms shellacking",
-     "url": "https://nypost.com/2026/12/12/us-news/republicans-win-pair-of-house-seats-in-louisiana-runoff-elections-following-midterms-shellacking/"
-    },
-    {
-     "name": "Washington Examiner",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Blake Miguez flips redistricted House seat in Louisiana runoff",
-     "url": "https://www.washingtonexaminer.com/news/campaigns/congressional/4832007/blake-miguez-chauna-banks-house-seat-louisiana-runoff-result/"
-    },
-    {
-     "name": "Washington Examiner",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Republican Gabe Firment wins Louisiana House runoff to succeed Letlow",
-     "url": "https://www.washingtonexaminer.com/news/campaigns/congressional/4832045/gabe-firment-pat-moore-louisiana-house-runoff-result/"
-    }
-   ],
-   "factchecks": [],
-   "videos": [
-    {
-     "videoId": "cUKeefrvaXI",
-     "title": "LIVE: Kornacki Cam: Watch Steve analyze Louisiana House runoff races | NBC News",
-     "thumb": "https://i.ytimg.com/vi/cUKeefrvaXI/hqdefault.jpg",
-     "channel": "NBC News",
-     "lean": -1,
-     "label": "Lean Left"
-    },
-    {
-     "videoId": "1AzfzFOA2z4",
-     "title": "Mississippi approves new House and Senate maps to boost Republican seats",
-     "thumb": "https://i.ytimg.com/vi/1AzfzFOA2z4/hqdefault.jpg",
-     "channel": "AP",
-     "lean": 0,
-     "label": "Center"
-    }
-   ]
-  },
-  {
    "title": "Prosecutors seek life sentence for Luigi Mangione, liken healthcare CEO killing to terrorism",
    "summary": "Prosecutors wrote in a submission ahead of Mangione's Dec. 18 sentencing in New York that the killing \"advanced a profoundly dangerous proposition: that an individual who believes strongly enough in the righteousness of a cause is justified in resorting to violence to compel othe",
    "category": "Health",
@@ -1186,65 +1128,6 @@
    "videos": []
   },
   {
-   "title": "Live updates: Trump heads to Mar-a-Lago after Army-Navy game; Vance calls globalism era 'over' at G20 roundtable",
-   "summary": "President Trump will spend Saturday night in Mar-a-Lago after attending this afternoon's Army-Navy Game in East Rutherford, N.J. after he signed Congress's last-minute budget resolution — which averted a shutdown just hours before federal funding was set to expire. Trump joined t",
-   "category": "Politics",
-   "leans": [
-    -1,
-    0,
-    1
-   ],
-   "span": 2,
-   "n_sources": 4,
-   "balance": {
-    "l": 1,
-    "c": 2,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Army outduels Navy in 27-24 thriller",
-     "url": "https://www.cbsnews.com/news/army-defeats-navy-in-127th-annual-edition-of-rivalry/"
-    },
-    {
-     "name": "The Hill",
-     "lean": 0,
-     "label": "Center",
-     "title": "Live updates: Trump heads to Mar-a-Lago after Army-Navy game; Vance calls globalism era 'over' at G20 roundtable",
-     "url": "https://thehill.com/homenews/administration/6276512-live-trump-army-navy-government-shutdown/"
-    },
-    {
-     "name": "Newsweek",
-     "lean": 0,
-     "label": "Center",
-     "title": "Army's Jeff Monken Gives Emotional Reaction to Beating Navy in Historic Game",
-     "url": "https://www.newsweek.com/sports/ncaa/army-jeff-monken-gives-emotional-reaction-to-beating-navy-in-historic-game-12820066"
-    },
-    {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Trump keeps Army-Navy tradition with coin toss, Air Force One flyover",
-     "url": "https://www.washingtontimes.com/news/2026/dec/12/trump-attends-127th-army-navy-game-performs-coin-toss-metlife-stadium/"
-    }
-   ],
-   "factchecks": [],
-   "videos": [
-    {
-     "videoId": "sbml7TvEVMg",
-     "title": "Army-Navy rival game tradition marks 9/11, pearl harbor anniversaries",
-     "thumb": "https://i.ytimg.com/vi/sbml7TvEVMg/hqdefault.jpg",
-     "channel": "ABC News",
-     "lean": -1,
-     "label": "Lean Left"
-    }
-   ]
-  },
-  {
    "title": "Vance knocks Mamdani in address to business leaders: ‘Selling retribution’",
    "summary": "Vice President JD Vance knocked New York City Mayor Zohran Mamdani on Saturday night while delivering a speech to business leaders as part of the G20 Global Business Leaders Summit. “When people stop seeing growth in their own lives, they start listening to anyone, even a crazy p",
    "category": "General",
@@ -1290,6 +1173,58 @@
      "title": "WATCH: ‘The era of globalism is over,’ Vance tells business leaders in Florida ahead of G20 summit",
      "thumb": "https://i.ytimg.com/vi/hhL3kFwde0g/hqdefault.jpg",
      "channel": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left"
+    }
+   ]
+  },
+  {
+   "title": "Live updates: Trump heads to Mar-a-Lago after Army-Navy game; Vance calls globalism era 'over' at G20 roundtable",
+   "summary": "President Trump will spend Saturday night in Mar-a-Lago after attending this afternoon's Army-Navy Game in East Rutherford, N.J. after he signed Congress's last-minute budget resolution — which averted a shutdown just hours before federal funding was set to expire. Trump joined t",
+   "category": "Politics",
+   "leans": [
+    -1,
+    0,
+    1
+   ],
+   "span": 2,
+   "n_sources": 3,
+   "balance": {
+    "l": 1,
+    "c": 1,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Army outduels Navy in 27-24 thriller",
+     "url": "https://www.cbsnews.com/news/army-defeats-navy-in-127th-annual-edition-of-rivalry/"
+    },
+    {
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "Live updates: Trump heads to Mar-a-Lago after Army-Navy game; Vance calls globalism era 'over' at G20 roundtable",
+     "url": "https://thehill.com/homenews/administration/6276512-live-trump-army-navy-government-shutdown/"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Trump keeps Army-Navy tradition with coin toss, Air Force One flyover",
+     "url": "https://www.washingtontimes.com/news/2026/dec/12/trump-attends-127th-army-navy-game-performs-coin-toss-metlife-stadium/"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "sbml7TvEVMg",
+     "title": "Army-Navy rival game tradition marks 9/11, pearl harbor anniversaries",
+     "thumb": "https://i.ytimg.com/vi/sbml7TvEVMg/hqdefault.jpg",
+     "channel": "ABC News",
      "lean": -1,
      "label": "Lean Left"
     }
@@ -1478,57 +1413,6 @@
    "videos": []
   },
   {
-   "title": "Baby in Gaza is delivered alive but in critical condition after Israeli strike kills his mother",
-   "summary": "The strike killed the baby's parents, Tawfiq Abu Mousa, 38, and his wife, Rawia Abu Mousa, 35, when their tent was hit in the Muwasi area of Khan Younis.",
-   "category": "World",
-   "leans": [
-    -1,
-    0
-   ],
-   "span": 1,
-   "n_sources": 3,
-   "balance": {
-    "l": 2,
-    "c": 1,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Baby delivered alive after Israeli strike kills his parents in Gaza",
-     "url": "https://www.cbsnews.com/news/baby-delivered-alive-after-israeli-strike-kills-his-parents-gaza/"
-    },
-    {
-     "name": "PBS NewsHour",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Baby in Gaza is delivered alive but in critical condition after Israeli strike kills his mother",
-     "url": "https://www.pbs.org/newshour/world/baby-in-gaza-is-delivered-alive-but-in-critical-condition-after-israeli-strike-kills-his-mother"
-    },
-    {
-     "name": "BBC News",
-     "lean": 0,
-     "label": "Center",
-     "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-     "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "factchecks": [],
-   "videos": [
-    {
-     "videoId": "kxLcYyihkpE",
-     "title": "Doctors deliver a baby whose mother was killed in an Israel strike in Gaza",
-     "thumb": "https://i.ytimg.com/vi/kxLcYyihkpE/hqdefault.jpg",
-     "channel": "AP",
-     "lean": 0,
-     "label": "Center"
-    }
-   ]
-  },
-  {
    "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
    "summary": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.",
    "category": "General",
@@ -1589,6 +1473,101 @@
    ]
   },
   {
+   "title": "Ohio State's Jeremiah Smith is the fifth true wide receiver to win the Heisman Trophy",
+   "summary": "Jeremiah Smith won the Heisman Trophy as college football’s top player, a coronation of the Ohio State wide receiver’s season that is also expected to make him one of the top picks in the NFL draft next year",
+   "category": "General",
+   "leans": [
+    -1,
+    0
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 1,
+    "c": 1,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Ohio State's Jeremiah Smith is the fifth true wide receiver to win the Heisman Trophy",
+     "url": "https://abcnews.com/Sports/wireStory/ohio-state-receiver-jeremiah-smith-prohibitive-favorite-win-138871876"
+    },
+    {
+     "name": "Newsweek",
+     "lean": 0,
+     "label": "Center",
+     "title": "Jeremiah Smith Makes His Priorities Clear After Heisman Win",
+     "url": "https://www.newsweek.com/sports/ncaa/jeremiah-smith-makes-his-priorities-clear-after-heisman-win-12820181"
+    },
+    {
+     "name": "Newsweek",
+     "lean": 0,
+     "label": "Center",
+     "title": "Ohio State Makes History After Jeremiah Smith Wins 2026 Heisman Trophy",
+     "url": "https://www.newsweek.com/sports/ncaa/ohio-state-makes-history-after-jeremiah-smith-wins-2026-heisman-trophy-12820145"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "dVc2OxeiCSI",
+     "title": "Ohio State receiver Jeremiah Smith wins 2026 Heisman Trophy",
+     "thumb": "https://i.ytimg.com/vi/dVc2OxeiCSI/hqdefault.jpg",
+     "channel": "ABC News",
+     "lean": -1,
+     "label": "Lean Left"
+    }
+   ]
+  },
+  {
+   "title": "Baby in Gaza is delivered alive but in critical condition after Israeli strike kills his mother",
+   "summary": "The strike killed the baby's parents, Tawfiq Abu Mousa, 38, and his wife, Rawia Abu Mousa, 35, when their tent was hit in the Muwasi area of Khan Younis.",
+   "category": "World",
+   "leans": [
+    -1,
+    0
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 1,
+    "c": 1,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Baby in Gaza is delivered alive but in critical condition after Israeli strike kills his mother",
+     "url": "https://www.pbs.org/newshour/world/baby-in-gaza-is-delivered-alive-but-in-critical-condition-after-israeli-strike-kills-his-mother"
+    },
+    {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+     "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "kxLcYyihkpE",
+     "title": "Doctors deliver a baby whose mother was killed in an Israel strike in Gaza",
+     "thumb": "https://i.ytimg.com/vi/kxLcYyihkpE/hqdefault.jpg",
+     "channel": "AP",
+     "lean": 0,
+     "label": "Center"
+    }
+   ]
+  },
+  {
    "title": "Trump’s Bet on Huang Is Souring Before Our Eyes",
    "summary": "Congress, public opinion, and even the stock market have turned against the Nvidia CEO. What accounts for President Trump’s unusually steadfast support for him?",
    "category": "Politics",
@@ -1618,6 +1597,41 @@
      "label": "Center",
      "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
      "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Thousands evacuated from a city near Haiti's capital as international forces battle local gangs",
+   "summary": "Haiti evacuated thousands of people on Saturday from Carrefour, a city where international security forces are battling local gangs just next to the country's capital, Port-au-Prince.",
+   "category": "General",
+   "leans": [
+    0,
+    1
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 1,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "lean": 0,
+     "label": "Center",
+     "title": "Haiti evacuates thousands from city near capital as forces battle gangs",
+     "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Thousands evacuated from a city near Haiti's capital as international forces battle local gangs",
+     "url": "https://www.washingtontimes.com/news/2026/dec/12/haiti-thousands-evacuated-carrefour-international-forces-battle-local/"
     }
    ],
    "factchecks": [],
@@ -2190,33 +2204,6 @@
    "videos": []
   },
   {
-   "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-   "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation ",
-   "category": "Politics",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-     "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
    "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that r",
    "category": "Economy",
@@ -2238,6 +2225,33 @@
      "label": "Lean Left",
      "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
      "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+   "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation ",
+   "category": "Politics",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+     "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds"
     }
    ],
    "factchecks": [],
@@ -2463,33 +2477,6 @@
      "label": "Lean Left",
      "title": "Pediatricians Advise Earlier Measles Vaccinations for Some Babies",
      "url": "https://www.today.com/video/new-measles-guidance-suggests-earlier-vaccinations-for-babies-275020869748"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "The NFL’s preseason Super Bowl favorite is playing for its playoff life",
-   "summary": "The Los Angeles Rams’ title beliefs hinged on their superstar-loaded roster, but injuries have whittled away the team’s playmakers and left them just 7-5.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "The NFL’s preseason Super Bowl favorite is playing for its playoff life",
-     "url": "https://www.nbcnews.com/sports/nfl/nfl-super-bowl-favorite-los-angeles-rams-postseason-rcna613825"
     }
    ],
    "factchecks": [],
