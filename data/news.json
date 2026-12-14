@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T20:00:55Z",
- "generated_human": "Dec 14, 2026 · 20:00 UTC",
+ "generated": "2026-12-14T21:00:40Z",
+ "generated_human": "Dec 14, 2026 · 21:00 UTC",
  "sources": [
   {
    "name": "NPR",
@@ -148,163 +148,263 @@
    "label": "Lean Right",
    "fact": "Mixed",
    "count": 12
+  },
+  {
+   "name": "Washington Examiner",
+   "lean": 1,
+   "label": "Lean Right",
+   "fact": "Mostly",
+   "count": 10
+  },
+  {
+   "name": "National Review",
+   "lean": 1,
+   "label": "Lean Right",
+   "fact": "Mostly",
+   "count": 12
+  },
+  {
+   "name": "Washington Times",
+   "lean": 1,
+   "label": "Lean Right",
+   "fact": "Mostly",
+   "count": 12
+  },
+  {
+   "name": "Fox News",
+   "lean": 2,
+   "label": "Right",
+   "fact": "Mixed",
+   "count": 12
+  },
+  {
+   "name": "The Daily Wire",
+   "lean": 2,
+   "label": "Right",
+   "fact": "Mixed",
+   "count": 12
+  },
+  {
+   "name": "The Federalist",
+   "lean": 2,
+   "label": "Right",
+   "fact": "Mixed",
+   "count": 12
+  },
+  {
+   "name": "Newsmax",
+   "lean": 2,
+   "label": "Right",
+   "fact": "Mixed",
+   "count": 12
+  },
+  {
+   "name": "Daily Caller",
+   "lean": 2,
+   "label": "Right",
+   "fact": "Mixed",
+   "count": 12
   }
  ],
- "n_articles": 242,
- "n_videos": 0,
+ "n_articles": 334,
+ "n_videos": 140,
  "trending": [
   {
    "term": "trump",
-   "n": 15
+   "n": 23
   },
   {
    "term": "holiday",
-   "n": 10
+   "n": 9
   },
   {
    "term": "ukraine",
-   "n": 8
-  },
-  {
-   "term": "public",
-   "n": 6
-  },
-  {
-   "term": "judge",
-   "n": 6
+   "n": 9
   },
   {
    "term": "russia",
-   "n": 6
+   "n": 9
   },
   {
-   "term": "white",
-   "n": 5
+   "term": "judge",
+   "n": 8
   },
   {
    "term": "china",
-   "n": 5
-  },
-  {
-   "term": "subway",
-   "n": 5
-  },
-  {
-   "term": "court",
-   "n": 5
+   "n": 7
   },
   {
    "term": "putin",
-   "n": 5
-  },
-  {
-   "term": "christmas",
-   "n": 5
-  },
-  {
-   "term": "2026",
-   "n": 5
+   "n": 7
   },
   {
    "term": "life",
-   "n": 5
+   "n": 7
+  },
+  {
+   "term": "public",
+   "n": 7
+  },
+  {
+   "term": "america",
+   "n": 7
+  },
+  {
+   "term": "states",
+   "n": 6
+  },
+  {
+   "term": "death",
+   "n": 6
+  },
+  {
+   "term": "christmas",
+   "n": 6
+  },
+  {
+   "term": "state",
+   "n": 6
+  },
+  {
+   "term": "american",
+   "n": 6
   },
   {
    "term": "vance",
-   "n": 5
-  },
-  {
-   "term": "israel",
-   "n": 4
+   "n": 6
   }
  ],
- "videos": [],
- "stories": [
+ "videos": [
   {
-   "title": "Trump Hosts G20 Summit in Florida: Who’s Invited and Who’s Not",
-   "summary": "President Donald Trump is hosting this year’s gathering of leaders from the world’s largest economies at his own properties in South Florida. Included in the G20 summit is Xi Jinping amid questions over China’s role in the Nvidia scandal, and Russian President Vladimir Putin who ",
-   "category": "World",
-   "leans": [
-    -1,
-    0,
-    1
-   ],
-   "span": 2,
-   "n_sources": 8,
-   "balance": {
-    "l": 4,
-    "c": 3,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NPR",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
-     "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing"
-    },
-    {
-     "name": "NPR",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Trump's Florida G20 summit begins Monday with some notable absences",
-     "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit"
-    },
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Trump Hosts G20 Summit in Florida: Who’s Invited and Who’s Not",
-     "url": "https://www.today.com/video/trump-hosts-g20-summit-in-florida-who-s-invited-and-who-s-not-275222597605"
-    },
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "What we know about Trump and Xi's agenda at the G20 summit",
-     "url": "https://www.cbsnews.com/video/what-we-know-about-trump-and-xis-agenda-at-the-g20-summit/"
-    },
-    {
-     "name": "PBS NewsHour",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "White House says there is no active criminal investigation of Federal Reserve governor Lisa Cook",
-     "url": "https://www.pbs.org/newshour/politics/white-house-says-there-is-no-active-criminal-investigation-of-federal-reserve-governor-lisa-cook"
-    },
-    {
-     "name": "CNBC",
-     "lean": 0,
-     "label": "Center",
-     "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-     "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html"
-    },
-    {
-     "name": "Axios",
-     "lean": 0,
-     "label": "Center",
-     "title": "Fed governor Cook's lawyer calls White House hearing \"an ambush\"",
-     "url": "https://www.axios.com/2026/12/14/lisa-cook-hearing-ambush-mortgage-fraud"
-    },
-    {
-     "name": "The Christian Science Monitor",
-     "lean": 0,
-     "label": "Center",
-     "title": "As Trump hosts G20 in Miami, his guests will be navigating a shifting US",
-     "url": "https://www.csmonitor.com/USA/Foreign-Policy/2026/1213/As-Trump-hosts-G20-in-Miami-his-guests-will-be-navigating-a-shifting-US?icid=rss"
-    },
-    {
-     "name": "Reason",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Trump Hosts G20",
-     "url": "https://reason.com/2026/12/14/trump-hosts-g20/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
+   "videoId": "4AQAThTx4vU",
+   "title": "Brothers speak out after 73 days in ICE detention",
+   "thumb": "https://i.ytimg.com/vi/4AQAThTx4vU/hqdefault.jpg",
+   "channel": "ABC News",
+   "lean": -1,
+   "label": "Lean Left"
   },
+  {
+   "videoId": "AbSpS89OSDU",
+   "title": "How rising hybrid warfare is hitting the UK. #BBCNews",
+   "thumb": "https://i.ytimg.com/vi/AbSpS89OSDU/hqdefault.jpg",
+   "channel": "BBC News",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "2WxW0HjQ9ls",
+   "title": "Family SPEAKS OUT after Newsom announces death sentence commutations",
+   "thumb": "https://i.ytimg.com/vi/2WxW0HjQ9ls/hqdefault.jpg",
+   "channel": "Fox News",
+   "lean": 2,
+   "label": "Right"
+  },
+  {
+   "videoId": "oaV25T1jvDE",
+   "title": "Enten unpacks Vance’s chances at 2028; CNN panels survey the GOP field",
+   "thumb": "https://i.ytimg.com/vi/oaV25T1jvDE/hqdefault.jpg",
+   "channel": "CNN",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "F2avF6d3FBI",
+   "title": "Former politicians to be investigated over Beirut port explosion",
+   "thumb": "https://i.ytimg.com/vi/F2avF6d3FBI/hqdefault.jpg",
+   "channel": "Al Jazeera",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "8xJlCGML1sE",
+   "title": "Mornings with Ridge and Frost | Tuesday 15 December 2026",
+   "thumb": "https://i.ytimg.com/vi/8xJlCGML1sE/hqdefault.jpg",
+   "channel": "Sky News",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "SB_JwhpZYJM",
+   "title": "Trump opens the G20 summit with trade, Iran and the Russia-Ukraine war",
+   "thumb": "https://i.ytimg.com/vi/SB_JwhpZYJM/hqdefault.jpg",
+   "channel": "AP",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "ks0PRdeam5c",
+   "title": "Why Rubio’s Ukraine comments worry Europe",
+   "thumb": "https://i.ytimg.com/vi/ks0PRdeam5c/hqdefault.jpg",
+   "channel": "PBS NewsHour",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "Gc48OIS9OEs",
+   "title": "UK just accused Russia of its first energy cyber attack. What happened? | BBC News  | BBC News",
+   "thumb": "https://i.ytimg.com/vi/Gc48OIS9OEs/hqdefault.jpg",
+   "channel": "BBC News",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "jztEp5VjHM4",
+   "title": "WATCH: Fighter jet SOARS over G20 leaders during group photo #foxnews #news #world #plane #military",
+   "thumb": "https://i.ytimg.com/vi/jztEp5VjHM4/hqdefault.jpg",
+   "channel": "Fox News",
+   "lean": 2,
+   "label": "Right"
+  },
+  {
+   "videoId": "vRSAfXmzBy8",
+   "title": "LIVE: Trump hosts the G20 summit at his Doral golf resort in Florida",
+   "thumb": "https://i.ytimg.com/vi/vRSAfXmzBy8/hqdefault.jpg",
+   "channel": "AP",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "WsDxnSIcC5o",
+   "title": "Melania Trump unveils nuclear education initiative",
+   "thumb": "https://i.ytimg.com/vi/WsDxnSIcC5o/hqdefault.jpg",
+   "channel": "NBC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "5pGNQBxQBYg",
+   "title": "WATCH LIVE: House Rules Committee takes up revised Protect College Sports Act",
+   "thumb": "https://i.ytimg.com/vi/5pGNQBxQBYg/hqdefault.jpg",
+   "channel": "PBS NewsHour",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "iCBl3UIUq54",
+   "title": "Supreme Court rejects challenge to Ten Commandments laws in Texas and Louisiana",
+   "thumb": "https://i.ytimg.com/vi/iCBl3UIUq54/hqdefault.jpg",
+   "channel": "NBC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "Uz5FgSEKmZY",
+   "title": "Trump touts his tariffs to U.S. allies and enemies among world’s biggest economies | This is America",
+   "thumb": "https://i.ytimg.com/vi/Uz5FgSEKmZY/hqdefault.jpg",
+   "channel": "Al Jazeera",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "Nuat44AtoPc",
+   "title": "How should the BBC be funded? Director-General speaks to Sky News | The Cathy Newman Show",
+   "thumb": "https://i.ytimg.com/vi/Nuat44AtoPc/hqdefault.jpg",
+   "channel": "Sky News",
+   "lean": 0,
+   "label": "Center"
+  }
+ ],
+ "stories": [
   {
    "title": "Is Trump’s “Holiday Ceasefire” for real?",
    "summary": "This story appeared in The Logoff, a daily newsletter that helps you stay informed about the Trump administration without letting political news take over your life. Subscribe here. Welcome to The Logoff: Donald Trump is promising a “Holiday Ceasefire” in Ukraine. It might not ha",
@@ -312,14 +412,15 @@
    "leans": [
     -2,
     -1,
-    0
+    0,
+    2
    ],
-   "span": 2,
-   "n_sources": 7,
+   "span": 4,
+   "n_sources": 8,
    "balance": {
     "l": 4,
-    "c": 3,
-    "r": 0
+    "c": 2,
+    "r": 2
    },
    "blindspot": null,
    "sources": [
@@ -373,30 +474,209 @@
      "url": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump"
     },
     {
-     "name": "Al Jazeera",
-     "lean": 0,
-     "label": "Center",
-     "title": "Russia agrees additional holiday pause in hostilities against Ukraine",
-     "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss"
+     "name": "Fox News",
+     "lean": 2,
+     "label": "Right",
+     "title": "Trump announces 'traditional Christmas' ceasefire in Russia-Ukraine war",
+     "url": "https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war"
+    },
+    {
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "Russia Announces 3 Holiday Ceasefires in Ukraine",
+     "url": "https://www.newsmax.com/newsfront/russia-christmas-ceasefire/2026/12/14/id/1279462"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "81s4MosgM5A",
+     "title": "Trump announces new holiday ceasefire in Russia-Ukraine war",
+     "thumb": "https://i.ytimg.com/vi/81s4MosgM5A/hqdefault.jpg",
+     "channel": "NBC News",
+     "lean": -1,
+     "label": "Lean Left"
+    },
+    {
+     "videoId": "CezyoS5oAF4",
+     "title": "Russia confirms 3 holiday ceasefires in Ukraine",
+     "thumb": "https://i.ytimg.com/vi/CezyoS5oAF4/hqdefault.jpg",
+     "channel": "CBS News",
+     "lean": -1,
+     "label": "Lean Left"
+    }
+   ]
+  },
+  {
+   "title": "Do you owe your kids religion?",
+   "summary": "Editor’s note, December 13, 8 am ET: We’re bringing you some of our best-loved Your Mileage May Vary. The one below was originally published in October 2024. This unconventional advice column offers you a unique framework for thinking through moral dilemmas. It’s based on value p",
+   "category": "General",
+   "leans": [
+    -2,
+    2
+   ],
+   "span": 4,
+   "n_sources": 2,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "Vox",
+     "lean": -2,
+     "label": "Left",
+     "title": "Do you owe your kids religion?",
+     "url": "https://www.vox.com/future-perfect/378423/religion-humanism-atheism-parenting-good-without-god"
+    },
+    {
+     "name": "The Federalist",
+     "lean": 2,
+     "label": "Right",
+     "title": "Kids Aren’t Expensive. Your Lifestyle Is",
+     "url": "https://thefederalist.com/2026/12/14/kids-arent-expensive-your-lifestyle-is/?utm_source=rss&utm_medium=rss&utm_campaign=kids-arent-expensive-your-lifestyle-is"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "Teen defendant in deadly New York subway beating to be tried as an adult",
-   "summary": "A Brooklyn judge has decided that the oldest suspect in Jackie Liang's fatal beating will be tried as an adult. The 17-year-old entered a not guilty plea. NBC News' Steven Romo reports on the courtroom scene.",
-   "category": "General",
+   "title": "Fed governor Cook's lawyer calls White House hearing \"an ambush\"",
+   "summary": "The Trump administration held a hearing Monday morning aimed at creating a legal case for firing Federal Reserve governor Lisa Cook — after days of volleying over what her lawyers characterize as a sham proceeding. Driving the news: The hearing at the White House was set to begin",
+   "category": "Politics",
    "leans": [
     -1,
-    0
+    0,
+    1,
+    2
    ],
-   "span": 1,
-   "n_sources": 5,
+   "span": 3,
+   "n_sources": 8,
    "balance": {
-    "l": 4,
+    "l": 3,
+    "c": 3,
+    "r": 2
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+     "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing"
+    },
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump's Florida G20 summit begins Monday with some notable absences",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit"
+    },
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "What we know about Trump and Xi's agenda at the G20 summit",
+     "url": "https://www.cbsnews.com/video/what-we-know-about-trump-and-xis-agenda-at-the-g20-summit/"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "White House says there is no active criminal investigation of Federal Reserve governor Lisa Cook",
+     "url": "https://www.pbs.org/newshour/politics/white-house-says-there-is-no-active-criminal-investigation-of-federal-reserve-governor-lisa-cook"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "China's Xi calls for 'unfettered trade' as G20 summit opens in Florida",
+     "url": "https://www.pbs.org/newshour/world/mar-a-lago-g20-summit-talks-expected-to-touch-on-ai-and-war-in-ukraine"
+    },
+    {
+     "name": "CNBC",
+     "lean": 0,
+     "label": "Center",
+     "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+     "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html"
+    },
+    {
+     "name": "Axios",
+     "lean": 0,
+     "label": "Center",
+     "title": "Fed governor Cook's lawyer calls White House hearing \"an ambush\"",
+     "url": "https://www.axios.com/2026/12/14/lisa-cook-hearing-ambush-mortgage-fraud"
+    },
+    {
+     "name": "The Christian Science Monitor",
+     "lean": 0,
+     "label": "Center",
+     "title": "As Trump hosts G20 in Miami, his guests will be navigating a shifting US",
+     "url": "https://www.csmonitor.com/USA/Foreign-Policy/2026/1213/As-Trump-hosts-G20-in-Miami-his-guests-will-be-navigating-a-shifting-US?icid=rss"
+    },
+    {
+     "name": "Reason",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Trump Hosts G20",
+     "url": "https://reason.com/2026/12/14/trump-hosts-g20/"
+    },
+    {
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "Trump Opens G20 Summit With Trade, Wars in Focus",
+     "url": "https://www.newsmax.com/newsfront/G20-summit-trump-russia/2026/12/14/id/1279461"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "SB_JwhpZYJM",
+     "title": "Trump opens the G20 summit with trade, Iran and the Russia-Ukraine war",
+     "thumb": "https://i.ytimg.com/vi/SB_JwhpZYJM/hqdefault.jpg",
+     "channel": "AP",
+     "lean": 0,
+     "label": "Center"
+    },
+    {
+     "videoId": "kzoN22rsVDc",
+     "title": "President Trump hosts world leaders in Florida for economic summit",
+     "thumb": "https://i.ytimg.com/vi/kzoN22rsVDc/hqdefault.jpg",
+     "channel": "ABC News",
+     "lean": -1,
+     "label": "Lean Left"
+    },
+    {
+     "videoId": "b04RgIPT5B8",
+     "title": "What we know about Trump and Xi's agenda at the G20 summit",
+     "thumb": "https://i.ytimg.com/vi/b04RgIPT5B8/hqdefault.jpg",
+     "channel": "CBS News",
+     "lean": -1,
+     "label": "Lean Left"
+    }
+   ]
+  },
+  {
+   "title": "Seventeen-year-old charged in death of chef Jacky Liang pleads not guilty",
+   "summary": "The 17-year-old suspect in the murder of a 42-year-old Chinese immigrant and New York City chef pleaded not guilty to murder and manslaughter charges on Monday. The prosecutor argued during the Monday arraignment that Naizaya Gaddist, the oldest of three suspects charged in the f",
+   "category": "World",
+   "leans": [
+    -1,
+    0,
+    1,
+    2
+   ],
+   "span": 3,
+   "n_sources": 7,
+   "balance": {
+    "l": 3,
     "c": 1,
-    "r": 0
+    "r": 3
    },
    "blindspot": null,
    "sources": [
@@ -413,13 +693,6 @@
      "label": "Lean Left",
      "title": "17-year-old will be tried as an adult in Liang ‘Jacky’ Jie Cai’s killing, judge rules as tears flow in court",
      "url": "https://www.nbcnews.com/news/us-news/judge-rules-teen-will-tried-adult-jacky-liang-killing-rcna614099"
-    },
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "17-year-old suspect in Jacky Liang's death pleads not guilty, will be tried as an adult, judge says",
-     "url": "https://www.cbsnews.com/video/17-year-old-suspect-in-jacky-liangs-death-pleads-not-guilty-will-be-tried-as-an-adult-judge-says/"
     },
     {
      "name": "ABC News",
@@ -441,6 +714,506 @@
      "label": "Center",
      "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
      "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Washington Examiner",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Seventeen-year-old charged in death of chef Jacky Liang pleads not guilty",
+     "url": "https://www.washingtonexaminer.com/news/crime/4833415/17-year-old-charged-death-chef-jacky-liang-pleads-not-guilty/"
+    },
+    {
+     "name": "The Daily Wire",
+     "lean": 2,
+     "label": "Right",
+     "title": "Teen Thug Blames 12-Year-Old Friend For Jacky Liang Killing",
+     "url": "https://www.dailywire.com/news/teen-thug-blames-12-year-old-friend-for-jacky-liang-killing"
+    },
+    {
+     "name": "The Federalist",
+     "lean": 2,
+     "label": "Right",
+     "title": "Hey, Democrats. You Voted For The Senseless Killing Of Jacky Liang",
+     "url": "https://thefederalist.com/2026/12/11/hey-democrats-you-voted-for-the-senseless-killing-of-jacky-liang/?utm_source=rss&utm_medium=rss&utm_campaign=hey-democrats-you-voted-for-the-senseless-killing-of-jacky-liang"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "m_zvHfFQNkE",
+     "title": "17-year-old suspect in Jacky Liang's death pleads not guilty, will be tried as an adult, judge says",
+     "thumb": "https://i.ytimg.com/vi/m_zvHfFQNkE/hqdefault.jpg",
+     "channel": "CBS News",
+     "lean": -1,
+     "label": "Lean Left"
+    },
+    {
+     "videoId": "iKPgc6mRxys",
+     "title": "Teen defendant in deadly New York subway beating to be tried as an adult",
+     "thumb": "https://i.ytimg.com/vi/iKPgc6mRxys/hqdefault.jpg",
+     "channel": "NBC News",
+     "lean": -1,
+     "label": "Lean Left"
+    },
+    {
+     "videoId": "wAitC9ncZEc",
+     "title": "Suspect pleads not guilty in subway killing of chef Jie Cai 'Jacky' Liang",
+     "thumb": "https://i.ytimg.com/vi/wAitC9ncZEc/hqdefault.jpg",
+     "channel": "ABC News",
+     "lean": -1,
+     "label": "Lean Left"
+    }
+   ]
+  },
+  {
+   "title": "Judge Sends Trump’s DC Golf Plans Out of Bounds",
+   "summary": "Last month, President Donald Trump’s administration attempted to close DC’s beloved 330-acre East Potomac Park indefinitely to make way for Trump’s championship golf course construction. It also shut down the municipal golf course that had operated on the site for more than a cen",
+   "category": "Politics",
+   "leans": [
+    -2,
+    -1,
+    0,
+    1
+   ],
+   "span": 3,
+   "n_sources": 6,
+   "balance": {
+    "l": 3,
+    "c": 2,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "Mother Jones",
+     "lean": -2,
+     "label": "Left",
+     "title": "Judge Sends Trump’s DC Golf Plans Out of Bounds",
+     "url": "https://www.motherjones.com/politics/2026/12/judge-sends-trumps-dc-golf-plans-out-of-bounds/"
+    },
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Judge tosses another Trump administration effort to charge James Comey",
+     "url": "https://www.nbcnews.com/politics/justice-department/judge-tosses-another-trump-administration-effort-charge-james-comey-rcna614601"
+    },
+    {
+     "name": "Time",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Judge Blocks Trump’s Plans for D.C. Golf Course, Orders Its Operations Restored",
+     "url": "https://time.com/article/2026/12/13/judge-blocks-trump-s-plans-for-d-c-golf-course-orders-operations-restored/"
+    },
+    {
+     "name": "CNBC",
+     "lean": 0,
+     "label": "Center",
+     "title": "Judge dismisses criminal leak case against James Comey",
+     "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html"
+    },
+    {
+     "name": "Axios",
+     "lean": 0,
+     "label": "Center",
+     "title": "Judge tosses charges against James Comey",
+     "url": "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Judge again orders Trump administration to remove immigration enforcement rules from FEMA grants",
+     "url": "https://www.washingtontimes.com/news/2026/dec/14/judge-orders-trump-administration-remove-immigration-enforcement/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Supreme Court rejects challenge to Ten Commandments laws in Texas and Louisiana",
+   "summary": "The Supreme Court allowed laws requiring public schools to display the Ten Commandments in classrooms in Texas and Louisiana to stay in place. Groups of families had challenged them in court, arguing the measures violate the First Amendment. NBC News' Gary Grumbach reports on how",
+   "category": "Politics",
+   "leans": [
+    -1,
+    0,
+    2
+   ],
+   "span": 3,
+   "n_sources": 4,
+   "balance": {
+    "l": 2,
+    "c": 1,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Supreme Court rejects challenge to Ten Commandments laws in Texas and Louisiana",
+     "url": "https://www.nbcnews.com/now/video/supreme-court-rejects-challenge-to-ten-commandments-laws-in-texas-and-louisiana-275244613984"
+    },
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Supreme Court rebuffs challenge to laws requiring Ten Commandments in public schools",
+     "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-texas-louisiana-laws-ten-commandments-public-schools-rcna614509"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Supreme Court allows laws in 2 states requiring Ten Commandments in public schools",
+     "url": "https://www.pbs.org/newshour/nation/supreme-court-allows-laws-in-2-states-requiring-ten-commandments-in-public-schools"
+    },
+    {
+     "name": "Axios",
+     "lean": 0,
+     "label": "Center",
+     "title": "Supreme Court lets Louisiana, Texas mandate Ten Commandments in public schools",
+     "url": "https://www.axios.com/local/new-orleans/2026/12/14/supreme-court-ten-commandments-schools-texas-louisiana"
+    },
+    {
+     "name": "The Federalist",
+     "lean": 2,
+     "label": "Right",
+     "title": "SCOTUS Rejects Challenge To Texas Law Requiring Ten Commandments In Classrooms",
+     "url": "https://thefederalist.com/2026/12/14/scotus-rejects-challenge-to-texas-law-requiring-ten-commandments-in-classrooms/?utm_source=rss&utm_medium=rss&utm_campaign=scotus-rejects-challenge-to-texas-law-requiring-ten-commandments-in-classrooms"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "iCBl3UIUq54",
+     "title": "Supreme Court rejects challenge to Ten Commandments laws in Texas and Louisiana",
+     "thumb": "https://i.ytimg.com/vi/iCBl3UIUq54/hqdefault.jpg",
+     "channel": "NBC News",
+     "lean": -1,
+     "label": "Lean Left"
+    }
+   ]
+  },
+  {
+   "title": "Burnham warns Putin over 'first-of-its-kind' cyberattack as Russian leader defends Ukraine war at G20",
+   "summary": "The United Kingdom blamed Russia's FSB for its first known state-sponsored cyberattack on its energy sector, as PM Andy Burnham vowed a robust response.",
+   "category": "World",
+   "leans": [
+    -1,
+    0,
+    2
+   ],
+   "span": 3,
+   "n_sources": 4,
+   "balance": {
+    "l": 2,
+    "c": 1,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Europeans challenge Putin on Ukraine invasion during G20 summit",
+     "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/"
+    },
+    {
+     "name": "Time",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Putin Criticizes Sanctions Against Russia, Denies Ukraine Invasion in Virtual G20 Remarks",
+     "url": "https://time.com/article/2026/12/14/g20-summit-miami-trump-putin-appearance-zelensky-russia-tensions/"
+    },
+    {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+     "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Fox News",
+     "lean": 2,
+     "label": "Right",
+     "title": "Burnham warns Putin over 'first-of-its-kind' cyberattack as Russian leader defends Ukraine war at G20",
+     "url": "https://www.foxnews.com/world/burnham-warns-putin-first-of-its-kind-cyberattack-defends-ukraine-war-g20"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "Fk4tqd4uyTg",
+     "title": "UK's Burnham condemns Russia's invasion of Ukraine",
+     "thumb": "https://i.ytimg.com/vi/Fk4tqd4uyTg/hqdefault.jpg",
+     "channel": "Reuters",
+     "lean": 0,
+     "label": "Center"
+    },
+    {
+     "videoId": "QOdtBkPYXUE",
+     "title": "Putin defends Ukraine invasion to G20. Military expert & analysts react",
+     "thumb": "https://i.ytimg.com/vi/QOdtBkPYXUE/hqdefault.jpg",
+     "channel": "CNN",
+     "lean": -1,
+     "label": "Lean Left"
+    },
+    {
+     "videoId": "ucdzmnzRkCo",
+     "title": "Putin tells G20 leaders Russia did not invade Ukraine",
+     "thumb": "https://i.ytimg.com/vi/ucdzmnzRkCo/hqdefault.jpg",
+     "channel": "Sky News",
+     "lean": 0,
+     "label": "Center"
+    }
+   ]
+  },
+  {
+   "title": "Oklahoma police force resigns after 70-year-old woman tased",
+   "summary": "The police force in a small Oklahoma town resigned after residents criticized a local officer for tasing a 70-year-old woman during a traffic stop. “Public trust is fundamental to effective law enforcement and responsible municipal government,” a Howe, Ok., town official told com",
+   "category": "General",
+   "leans": [
+    -1,
+    0,
+    2
+   ],
+   "span": 3,
+   "n_sources": 3,
+   "balance": {
+    "l": 1,
+    "c": 1,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Entire police force resigns after bodycam shows woman's arrest",
+     "url": "https://www.cbsnews.com/news/body-cam-footage-traffic-stop-ends-oklahoma-town-police-force-resigning/"
+    },
+    {
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "Oklahoma police force resigns after 70-year-old woman tased",
+     "url": "https://thehill.com/homenews/state-watch/6279677-howe-oklahoma-police-force-resigned/"
+    },
+    {
+     "name": "Fox News",
+     "lean": 2,
+     "label": "Right",
+     "title": "Oklahoma police department folds after officer faces charges for tasing woman, 70, unconscious",
+     "url": "https://www.foxnews.com/us/oklahoma-police-department-folds-officer-faces-charges-tasing-woman-70-unconscious"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "ysGMGDc3gRE",
+     "title": "Entire police department resigns after 70-year-old's arrest",
+     "thumb": "https://i.ytimg.com/vi/ysGMGDc3gRE/hqdefault.jpg",
+     "channel": "ABC News",
+     "lean": -1,
+     "label": "Lean Left"
+    }
+   ]
+  },
+  {
+   "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+   "summary": "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures.",
+   "category": "World",
+   "leans": [
+    -1,
+    2
+   ],
+   "span": 3,
+   "n_sources": 2,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
+    },
+    {
+     "name": "Daily Caller",
+     "lean": 2,
+     "label": "Right",
+     "title": "Violence Erupts In Israel As Netanyahu Rallies Supporters Against New Government",
+     "url": "https://dailycaller.com/2026/12/14/violence-erupts-israel-protests-benjamin-netanyahu-gadi-eisenkot"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Trump takes the G20 stage",
+   "summary": "Trump takes the G20 stage lead image",
+   "category": "Politics",
+   "leans": [
+    -1,
+    2
+   ],
+   "span": 3,
+   "n_sources": 2,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "Politico",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump takes the G20 stage",
+     "url": "https://www.politico.com/video/2026/12/14/trump-takes-the-g20-stage-2253957"
+    },
+    {
+     "name": "Daily Caller",
+     "lean": 2,
+     "label": "Right",
+     "title": "Ivanka Trump Takes Herself Out Of Running For Potential Nepotism Appointment",
+     "url": "https://dailycaller.com/2026/12/14/ivanka-trump-melania-donald-nepotism-united-nations-ambassador"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Mass. Town Revolt Threatens Kraft's $16.75 Billion Data Center",
+   "summary": "Billionaire New England Patriots owner Robert Kraft is facing mounting opposition in a rural Massachusetts town that could derail his company's plans for a $16.75 billion data center complex.",
+   "category": "General",
+   "leans": [
+    -1,
+    2
+   ],
+   "span": 3,
+   "n_sources": 2,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Atlantic",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "The Pro-Chinese Communists Guiding the Data-Center Revolt",
+     "url": "https://www.theatlantic.com/politics/2026/12/ai-far-left-communists-oppose-data-centers/689757/?utm_source=feed"
+    },
+    {
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "Mass. Town Revolt Threatens Kraft's $16.75 Billion Data Center",
+     "url": "https://www.newsmax.com/newsfront/robert-kraft-ai-data-center/2026/12/14/id/1279503"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Ohio reports first measles death in more than four decades",
+   "summary": "An unvaccinated 17-year-old in Ohio died of measles, state officials said Monday, marking the state’s first measles-associated death in decades and expanding the national number of fatalities to at least 18. Gov. Mike DeWine (R) during a news conference urged parents to vaccinate",
+   "category": "General",
+   "leans": [
+    0,
+    1,
+    2
+   ],
+   "span": 2,
+   "n_sources": 4,
+   "balance": {
+    "l": 0,
+    "c": 1,
+    "r": 3
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "Ohio reports first measles death in more than four decades",
+     "url": "https://thehill.com/homenews/state-watch/6279717-ohio-first-measles-death-decades/"
+    },
+    {
+     "name": "Washington Examiner",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Ohio state health officials announce first measles-associated death",
+     "url": "https://www.washingtonexaminer.com/policy/healthcare/4833806/ohio-first-measles-associated-death/"
+    },
+    {
+     "name": "Fox News",
+     "lean": 2,
+     "label": "Right",
+     "title": "Unvaccinated teen dies from rare measles complications, marking state’s first death in decades",
+     "url": "https://www.foxnews.com/health/unvaccinated-teen-dies-rare-measles-complications-marking-states-first-death-decades"
+    },
+    {
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "Ohio Records First Measles Death in Decades",
+     "url": "https://www.newsmax.com/newsfront/ohio-measles-vaccination/2026/12/14/id/1279499"
+    }
+   ],
+   "factchecks": [
+    {
+     "org": "FactCheck.org",
+     "title": "With Measles No Longer Eliminated, Politicians Point Fingers",
+     "link": "https://www.factcheck.org/2026/11/with-measles-no-longer-eliminated-politicians-point-fingers/"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "title": "Citation thrown out against Oklahoma woman shocked 3 times by Taser in traffic stop",
+   "summary": "Authorities dropped a traffic citation Monday against a 70-year-old Oklahoma woman who was shocked with a Taser three times during a traffic stop earlier this month - an incident that went viral and led the police chief and all the officers of a small town to resign.",
+   "category": "General",
+   "leans": [
+    -1,
+    1
+   ],
+   "span": 2,
+   "n_sources": 2,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "WATCH:  Legal analyst on use of force in Oklahoma traffic stop",
+     "url": "https://abcnews.com/video/138915015/"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Citation thrown out against Oklahoma woman shocked 3 times by Taser in traffic stop",
+     "url": "https://www.washingtontimes.com/news/2026/dec/14/traffic-citation-thrown-oklahoma-woman-shocked-3-times-taser-traffic/"
     }
    ],
    "factchecks": [],
@@ -500,91 +1273,16 @@
     }
    ],
    "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Supreme Court lets Louisiana, Texas mandate Ten Commandments in public schools",
-   "summary": "Laws requiring schools to display the Ten Commandments in Louisiana and Texas will stand after the Supreme Court declined to hear challenges to the mandates Monday. Why it matters: The move signals the Supreme Court is willing to let states defy its longstanding precedent on the ",
-   "category": "Politics",
-   "leans": [
-    -1,
-    0
-   ],
-   "span": 1,
-   "n_sources": 3,
-   "balance": {
-    "l": 2,
-    "c": 1,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
+   "videos": [
     {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Supreme Court rebuffs challenge to laws requiring Ten Commandments in public schools",
-     "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-texas-louisiana-laws-ten-commandments-public-schools-rcna614509"
-    },
-    {
-     "name": "PBS NewsHour",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Supreme Court allows laws in 2 states requiring Ten Commandments in public schools",
-     "url": "https://www.pbs.org/newshour/nation/supreme-court-allows-laws-in-2-states-requiring-ten-commandments-in-public-schools"
-    },
-    {
-     "name": "Axios",
+     "videoId": "j07tbyKMrbQ",
+     "title": "Rescuers race to reach at least 50 miners trapped after India coal mine blast | DW News",
+     "thumb": "https://i.ytimg.com/vi/j07tbyKMrbQ/hqdefault.jpg",
+     "channel": "DW News",
      "lean": 0,
-     "label": "Center",
-     "title": "Supreme Court lets Louisiana, Texas mandate Ten Commandments in public schools",
-     "url": "https://www.axios.com/local/new-orleans/2026/12/14/supreme-court-ten-commandments-schools-texas-louisiana"
+     "label": "Center"
     }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Putin defends invasion of Ukraine in video message to G20",
-   "summary": "Russian President Vladimir Putin defended his invasion of Ukraine in a video message to the Group of 20 (G20) summit on Monday, addressing more than a dozen of the world’s leading economies, which have imposed economic pressure on Moscow over the course of the nearly five-year wa",
-   "category": "World",
-   "leans": [
-    -1,
-    0
-   ],
-   "span": 1,
-   "n_sources": 3,
-   "balance": {
-    "l": 1,
-    "c": 2,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Time",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Putin Criticizes Sanctions Against Russia, Denies Ukraine Invasion in Virtual G20 Remarks",
-     "url": "https://time.com/article/2026/12/14/g20-summit-miami-trump-putin-appearance-zelensky-russia-tensions/"
-    },
-    {
-     "name": "BBC News",
-     "lean": 0,
-     "label": "Center",
-     "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-     "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "The Hill",
-     "lean": 0,
-     "label": "Center",
-     "title": "Putin defends invasion of Ukraine in video message to G20",
-     "url": "https://thehill.com/policy/international/6279292-putin-defends-ukraine-invasion-g20/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
+   ]
   },
   {
    "title": "Milwaukee Mosque Shooting Follows a Year of Islamophobia by Public Officials",
@@ -622,89 +1320,55 @@
    "videos": []
   },
   {
-   "title": "Judge Sends Trump’s DC Golf Plans Out of Bounds",
-   "summary": "Last month, President Donald Trump’s administration attempted to close DC’s beloved 330-acre East Potomac Park indefinitely to make way for Trump’s championship golf course construction. It also shut down the municipal golf course that had operated on the site for more than a cen",
-   "category": "Politics",
+   "title": "U.S. seeks to deport Iraqi man accused of leading attacks on U.S. forces during war there",
+   "summary": "The Justice Department is attempting to deport from the United States a man who officials allege was an al-Qaida leader who participated in attacks against American service members during the Iraq war two decades ago.",
+   "category": "World",
    "leans": [
-    -2,
-    -1
+    1,
+    2
    ],
    "span": 1,
    "n_sources": 2,
    "balance": {
-    "l": 2,
+    "l": 0,
     "c": 0,
-    "r": 0
+    "r": 2
    },
-   "blindspot": "right",
+   "blindspot": "left",
    "sources": [
     {
-     "name": "Mother Jones",
-     "lean": -2,
-     "label": "Left",
-     "title": "Judge Sends Trump’s DC Golf Plans Out of Bounds",
-     "url": "https://www.motherjones.com/politics/2026/12/judge-sends-trumps-dc-golf-plans-out-of-bounds/"
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "U.S. seeks to deport Iraqi man accused of leading attacks on U.S. forces during war there",
+     "url": "https://www.washingtontimes.com/news/2026/dec/14/us-seeks-deport-iraqi-man-accused-leading-attacks-us-forces-war/"
     },
     {
-     "name": "Time",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Judge Blocks Trump’s Plans for D.C. Golf Course, Orders Its Operations Restored",
-     "url": "https://time.com/article/2026/12/13/judge-blocks-trump-s-plans-for-d-c-golf-course-orders-operations-restored/"
+     "name": "Fox News",
+     "lean": 2,
+     "label": "Right",
+     "title": "DOJ moves to deport Iraqi refugee in Kentucky accused of leading al Qaeda attacks on US troops",
+     "url": "https://www.foxnews.com/us/doj-moves-deport-iraqi-refugee-kentucky-accused-leading-al-qaeda-attacks-us-troops"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "Democrats pick Philadelphia to host the party's 2028 national convention",
-   "summary": "Republicans had previously announced their party's 2028 national convention will be in Houston.",
-   "category": "Politics",
+   "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+   "summary": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction and protect Indigenou",
+   "category": "Science",
    "leans": [
     -1
    ],
    "span": 0,
-   "n_sources": 2,
+   "n_sources": 3,
    "balance": {
-    "l": 2,
+    "l": 3,
     "c": 0,
     "r": 0
    },
    "blindspot": "right",
-   "sources": [
-    {
-     "name": "PBS NewsHour",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Democrats pick Philadelphia to host the party's 2028 national convention",
-     "url": "https://www.pbs.org/newshour/politics/democrats-pick-philadelphia-to-host-the-partys-2028-national-convention"
-    },
-    {
-     "name": "Politico",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "DNC picks Philadelphia for 2028 convention",
-     "url": "https://www.politico.com/news/2026/12/13/democratic-2028-convention-philadelphia-dnc-01209114"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
-   "summary": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
    "sources": [
     {
      "name": "NPR",
@@ -712,9 +1376,127 @@
      "label": "Lean Left",
      "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
      "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies"
+    },
+    {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+     "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Amazonian leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94",
+     "url": "https://www.pbs.org/newshour/world/amazonian-leader-raoni-metuktire-a-fierce-defender-of-indigenous-lands-dies-at-94"
     }
    ],
    "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Exclusive: Trump influencer Alex Bruesewitz warns GOP: You flunked social media during midterms",
+   "summary": "Alex Bruesewitz , one of the best-known and most influential online Trumpworld voices, has a wake-up call for the GOP: He's releasing data showing Democrats dominated social media during midterms, and tells me his party needs radical change for 2028. \"The Republican Party has a h",
+   "category": "World",
+   "leans": [
+    0
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 0,
+    "c": 1,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "Axios",
+     "lean": 0,
+     "label": "Center",
+     "title": "Exclusive: Trump influencer Alex Bruesewitz warns GOP: You flunked social media during midterms",
+     "url": "https://www.axios.com/2026/12/14/exclusive-trump-influencer-alex-bruesewitz-warns-gop-you-flunked-social-media-during-midterms"
+    }
+   ],
+   "factchecks": [
+    {
+     "org": "FactCheck.org",
+     "title": "Trump Incorrectly Claims ‘Extreme’ Climate Science Was ‘Debunked’",
+     "link": "https://www.factcheck.org/2026/12/trump-incorrectly-claims-extreme-climate-science-was-debunked/"
+    },
+    {
+     "org": "FactCheck.org",
+     "title": "Trump’s Misguided Claim That ‘They’ Waited to Lower Gas Prices Until After the Midterms",
+     "link": "https://www.factcheck.org/2026/11/trumps-misguided-claim-that-they-waited-to-lower-gas-prices-until-after-the-midterms/"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "title": "Hochul borrows Trump’s crime playbook — because it works",
+   "summary": "“You can’t keep the Democrats out of the White House forever. And when they get in, I’m back on the streets, with all my criminal buddies.” This line, given by The Simpsons‘ Sideshow Bob in 1992, is representative of the current state of the United States. Now, as both New York C",
+   "category": "Politics",
+   "leans": [
+    1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 0,
+    "c": 0,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "Washington Examiner",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Hochul borrows Trump’s crime playbook — because it works",
+     "url": "https://www.washingtonexaminer.com/in_focus/4831706/hochul-borrows-trumps-crime-playbook-because-it-works/"
+    }
+   ],
+   "factchecks": [
+    {
+     "org": "FactCheck.org",
+     "title": "Former Trump Administration Health Adviser Misleads About mRNA Flu Vaccine",
+     "link": "https://www.factcheck.org/2026/11/former-trump-administration-health-adviser-misleads-about-mrna-flu-vaccine/"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "title": "Trump administration seeking speedy deportation of alleged al Qaeda leader",
+   "summary": "The Trump administration announced Monday it has brought a new case before the Alien Terrorist Removal Court in an attempt to oust an Iraqi citizen accused of helping al Qaeda and anti-U.S. militants during the American invasion earlier this century.",
+   "category": "Politics",
+   "leans": [
+    1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 0,
+    "c": 0,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Trump administration seeking speedy deportation of alleged al Qaeda leader",
+     "url": "https://www.washingtontimes.com/news/2026/dec/14/doj-files-second-ever-case-alien-terrorist-removal-court-alleged-al/"
+    }
+   ],
+   "factchecks": [
+    {
+     "org": "FactCheck.org",
+     "title": "Trump Officials Overstate Role in Drug-Death Decline",
+     "link": "https://www.factcheck.org/2026/11/trump-officials-overstate-role-in-drug-death-decline/"
+    }
+   ],
    "videos": []
   },
   {
@@ -739,33 +1521,6 @@
      "label": "Lean Left",
      "title": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
      "url": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
-   "summary": "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures.",
-   "category": "World",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NPR",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
-     "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
     }
    ],
    "factchecks": [],
@@ -1096,33 +1851,6 @@
    "videos": []
   },
   {
-   "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
-   "summary": "‘I know what I’m buying,’ says owner of Museo de la Moda, a fashion museum in Santiago, Chile, that acquired garment The buyer of the $5.8m (£4.4m) “ revenge dress ” worn by Diana, Princess of Wales, has been revealed as a fashion museum in Santiago, Chile. The Museo de la Moda c",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "Japan sentences remote ringleader of tokuryū crime gang to death",
    "summary": "Yuki Watanabe hired ‘pawns’ on social media to carry out a series of violent robberies in which one person was killed A Japanese court has sentenced the ringleader of a criminal gang to death for remotely orchestrating a series of violent robberies in which one person was killed,",
    "category": "Tech",
@@ -1150,9 +1878,9 @@
    "videos": []
   },
   {
-   "title": "Mamdani on Jacky Liang: Violence against Asian Americans is ‘conversation that is far overdue’",
-   "summary": "In an exclusive interview with Meet the Press, New York City Mayor Zohran Mamdani (D) discusses the outrage and fallout from the killing of Chinese chef Jacky Liang, saying he hasn’t seen evidence that the attack was driven by “hate animus” at this time.",
-   "category": "General",
+   "title": "Putin’s virtual return to G20 fuels tensions as Trump urges respect, leaves out Zelenskyy",
+   "summary": "The mood in Miami took a frosty turn Monday when Russian President Vladimir Putin dialed in to the G20 summit, making a virtual return to the meeting even as he presses ahead with his war in Ukraine.",
+   "category": "World",
    "leans": [
     -1
    ],
@@ -1169,8 +1897,35 @@
      "name": "NBC News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Mamdani on Jacky Liang: Violence against Asian Americans is ‘conversation that is far overdue’",
-     "url": "https://www.nbcnews.com/meet-the-press/video/mamdani-on-jacky-liang-violence-against-asian-americans-is-conversation-that-is-far-overdue-275189829682"
+     "title": "Putin’s virtual return to G20 fuels tensions as Trump urges respect, leaves out Zelenskyy",
+     "url": "https://www.nbcnews.com/world/russia/putin-g20-summit-video-trump-respect-russian-leader-ukraine-burnham-rcna614467"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Family of slain UnitedHealthcare CEO asks judge to sentence Luigi Mangione to life",
+   "summary": "In letters calling for a federal judge to sentence Luigi Mangione to life in prison, the widow and sons of the slain UnitedHealthcare CEO Brian Thompson described him as an affectionate and thoughtful father who would always show up for his children before he was ripped away from",
+   "category": "Economy",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Family of slain UnitedHealthcare CEO asks judge to sentence Luigi Mangione to life",
+     "url": "https://www.nbcnews.com/news/us-news/brian-thompson-family-letters-widow-sons-unitedhealthcare-ceo-want-lif-rcna614494"
     }
    ],
    "factchecks": [],
@@ -1198,33 +1953,6 @@
      "label": "Lean Left",
      "title": "Deen Castronovo, drummer for Journey, dies at 62",
      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/deen-castronovo-drummer-journey-dies-62-rcna614505"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Putin’s virtual return to G20 fuels tensions as Trump urges respect and leaves out Zelenskyy",
-   "summary": "The mood in Miami took a frosty turn Monday when Russian President Vladimir Putin dialed in to the G20 summit, making a virtual return to the meeting even as he presses ahead with his war in Ukraine.",
-   "category": "World",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Putin’s virtual return to G20 fuels tensions as Trump urges respect and leaves out Zelenskyy",
-     "url": "https://www.nbcnews.com/world/russia/putin-g20-summit-video-trump-respect-russian-leader-ukraine-burnham-rcna614467"
     }
    ],
    "factchecks": [],
@@ -1285,35 +2013,8 @@
    "videos": []
   },
   {
-   "title": "Save up to 50% on gifts from Sony, JBL, Bose and more at Amazon",
-   "summary": "Save up to 50% on tech gifts on Amazon like headphones, e-readers, speakers and more from Sony, JBL, Bose and more.",
-   "category": "Tech",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Save up to 50% on gifts from Sony, JBL, Bose and more at Amazon",
-     "url": "https://www.nbcnews.com/select/shopping/amazon-giftable-tech-sale-of-the-week-2026-rcna614542"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "How to wash fleece bedding and clothing the right way, according to an expert",
-   "summary": "I spoke to laundry experts to learn how to properly clean fleece bedding and clothing without ruining them. Plus, I found the best products to help you do it.",
+   "title": "Principal 401(k) users can access accounts again after disruption",
+   "summary": "Principal Financial's CEO said the company is restoring its systems after shutting them down earlier this month due to \"suspicious activity.\"",
    "category": "General",
    "leans": [
     -1
@@ -1328,11 +2029,11 @@
    "blindspot": null,
    "sources": [
     {
-     "name": "NBC News",
+     "name": "CBS News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "How to wash fleece bedding and clothing the right way, according to an expert",
-     "url": "https://www.nbcnews.com/select/shopping/how-to-clean-fleece-bedding-clothing-rcna614503"
+     "title": "Principal 401(k) users can access accounts again after disruption",
+     "url": "https://www.cbsnews.com/news/principal-financial-group-account-access-restored-ceo/"
     }
    ],
    "factchecks": [],
@@ -1393,33 +2094,6 @@
    "videos": []
   },
   {
-   "title": "Entire police force resigns after bodycam shows woman's arrest",
-   "summary": "Disturbing body camera footage of a traffic stop in Oklahoma led a rural town's police force to resign after the video showed an officer pepper-spraying and tasering a 70-year-old woman.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Entire police force resigns after bodycam shows woman's arrest",
-     "url": "https://www.cbsnews.com/news/body-cam-footage-traffic-stop-ends-oklahoma-town-police-force-resigning/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "What to know as G20 summit kicks off at Trump's Doral resort",
    "summary": "President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a \"fairly unscripted meeting.\"",
    "category": "Politics",
@@ -1444,7 +2118,16 @@
     }
    ],
    "factchecks": [],
-   "videos": []
+   "videos": [
+    {
+     "videoId": "vRSAfXmzBy8",
+     "title": "LIVE: Trump hosts the G20 summit at his Doral golf resort in Florida",
+     "thumb": "https://i.ytimg.com/vi/vRSAfXmzBy8/hqdefault.jpg",
+     "channel": "AP",
+     "lean": 0,
+     "label": "Center"
+    }
+   ]
   },
   {
    "title": "Canadian pilot who dropped leaflets in Cuba arrested on unrelated charges",
@@ -1471,7 +2154,16 @@
     }
    ],
    "factchecks": [],
-   "videos": []
+   "videos": [
+    {
+     "videoId": "nsW5oNDh8ao",
+     "title": "Canadian pilot who dropped leaflets in Cuba arrested on unrelated charges",
+     "thumb": "https://i.ytimg.com/vi/nsW5oNDh8ao/hqdefault.jpg",
+     "channel": "CBS News",
+     "lean": -1,
+     "label": "Lean Left"
+    }
+   ]
   },
   {
    "title": "SpaceX shares are hitting kids' Trump Accounts. Here's what to know.",
@@ -1522,33 +2214,6 @@
      "label": "Lean Left",
      "title": "Notable Deaths in 2026",
      "url": "https://www.cbsnews.com/pictures/notable-deaths-in-2026/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Trump touts U.S. economic success during G20 opening remarks",
-   "summary": "President Trump delivered opening remarks at the G20 summit, where he touted U.S. economic success. This comes as world leaders grapple with Mr. Trump's policies and the impact of several conflicts around the world.",
-   "category": "Politics",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Trump touts U.S. economic success during G20 opening remarks",
-     "url": "https://www.cbsnews.com/video/trump-touts-us-economic-success-during-g20-opening-remarks/"
     }
    ],
    "factchecks": [],
@@ -1609,33 +2274,6 @@
    "videos": []
   },
   {
-   "title": "WATCH:  Legal analyst on use of force in Oklahoma traffic stop",
-   "summary": "ABC News legal contributor Bernarda Villalona breaks down the possible charges officers could face in cases of excessive use of force.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "ABC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "WATCH:  Legal analyst on use of force in Oklahoma traffic stop",
-     "url": "https://abcnews.com/video/138915015/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "WATCH:  Small plane flips over during emergency beach landing",
    "summary": "Witnesses are speaking out after a small plane made an emergency landing on Flagler Beach in Florida, flipped over and was caught on camera.",
    "category": "General",
@@ -1688,114 +2326,6 @@
    ],
    "factchecks": [],
    "videos": []
-  },
-  {
-   "title": "WATCH:  Teens’ use of energy drinks continues to rise",
-   "summary": "ABC News' Dr. Tara Narula breaks down the findings of a new report and what parents need to know.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "ABC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "WATCH:  Teens’ use of energy drinks continues to rise",
-     "url": "https://abcnews.com/video/138902267/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "WATCH:  New survey shows more than 50% of Americans find the holiday season stressful",
-   "summary": "ABC News' Bethany Braun-Silva discusses how families can ease the stress and better manage the mental load during the holidays.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "ABC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "WATCH:  New survey shows more than 50% of Americans find the holiday season stressful",
-     "url": "https://abcnews.com/video/138886516/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "WATCH:  A sweet mall encounter between 2 strangers goes viral",
-   "summary": "ABC News' Will Ganss shares how a chance encounter led a young girl to learn a powerful message about beauty.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "ABC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "WATCH:  A sweet mall encounter between 2 strangers goes viral",
-     "url": "https://abcnews.com/video/138870017/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "WATCH:  Bringing millennial nostalgia back to life",
-   "summary": "Digital content creator Melissa Kristin has used millennial nostalgia viral comedy sketches to rack up millions of views online.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "ABC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "WATCH:  Bringing millennial nostalgia back to life",
-     "url": "https://abcnews.com/video/138873830/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
   }
  ],
  "blindspots": [
@@ -1835,74 +2365,226 @@
    "videos": []
   },
   {
-   "title": "Judge Sends Trump’s DC Golf Plans Out of Bounds",
-   "summary": "Last month, President Donald Trump’s administration attempted to close DC’s beloved 330-acre East Potomac Park indefinitely to make way for Trump’s championship golf course construction. It also shut down the municipal golf course that had operated on the site for more than a cen",
-   "category": "Politics",
+   "title": "U.S. seeks to deport Iraqi man accused of leading attacks on U.S. forces during war there",
+   "summary": "The Justice Department is attempting to deport from the United States a man who officials allege was an al-Qaida leader who participated in attacks against American service members during the Iraq war two decades ago.",
+   "category": "World",
    "leans": [
-    -2,
-    -1
+    1,
+    2
    ],
    "span": 1,
    "n_sources": 2,
    "balance": {
-    "l": 2,
+    "l": 0,
     "c": 0,
-    "r": 0
+    "r": 2
    },
-   "blindspot": "right",
+   "blindspot": "left",
    "sources": [
     {
-     "name": "Mother Jones",
-     "lean": -2,
-     "label": "Left",
-     "title": "Judge Sends Trump’s DC Golf Plans Out of Bounds",
-     "url": "https://www.motherjones.com/politics/2026/12/judge-sends-trumps-dc-golf-plans-out-of-bounds/"
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "U.S. seeks to deport Iraqi man accused of leading attacks on U.S. forces during war there",
+     "url": "https://www.washingtontimes.com/news/2026/dec/14/us-seeks-deport-iraqi-man-accused-leading-attacks-us-forces-war/"
     },
     {
-     "name": "Time",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Judge Blocks Trump’s Plans for D.C. Golf Course, Orders Its Operations Restored",
-     "url": "https://time.com/article/2026/12/13/judge-blocks-trump-s-plans-for-d-c-golf-course-orders-operations-restored/"
+     "name": "Fox News",
+     "lean": 2,
+     "label": "Right",
+     "title": "DOJ moves to deport Iraqi refugee in Kentucky accused of leading al Qaeda attacks on US troops",
+     "url": "https://www.foxnews.com/us/doj-moves-deport-iraqi-refugee-kentucky-accused-leading-al-qaeda-attacks-us-troops"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "Democrats pick Philadelphia to host the party's 2028 national convention",
-   "summary": "Republicans had previously announced their party's 2028 national convention will be in Houston.",
-   "category": "Politics",
+   "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+   "summary": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction and protect Indigenou",
+   "category": "Science",
    "leans": [
     -1
    ],
    "span": 0,
-   "n_sources": 2,
+   "n_sources": 3,
    "balance": {
-    "l": 2,
+    "l": 3,
     "c": 0,
     "r": 0
    },
    "blindspot": "right",
    "sources": [
     {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies"
+    },
+    {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+     "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil"
+    },
+    {
      "name": "PBS NewsHour",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Democrats pick Philadelphia to host the party's 2028 national convention",
-     "url": "https://www.pbs.org/newshour/politics/democrats-pick-philadelphia-to-host-the-partys-2028-national-convention"
-    },
-    {
-     "name": "Politico",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "DNC picks Philadelphia for 2028 convention",
-     "url": "https://www.politico.com/news/2026/12/13/democratic-2028-convention-philadelphia-dnc-01209114"
+     "title": "Amazonian leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94",
+     "url": "https://www.pbs.org/newshour/world/amazonian-leader-raoni-metuktire-a-fierce-defender-of-indigenous-lands-dies-at-94"
     }
    ],
    "factchecks": [],
    "videos": []
   }
  ],
- "factchecks": []
+ "factchecks": [
+  {
+   "org": "Snopes",
+   "title": "Does James Lankford have 'bomb' decorated like Christmas tree in Senate office?",
+   "link": "https://www.snopes.com/fact-check/senator-lankford-christmas-bomb/",
+   "summary": "The \"bomb,\" which is actually a replica made of scrap metal, has decorated the Oklahoma Republican's front office since August."
+  },
+  {
+   "org": "Snopes",
+   "title": "26 surprisingly real things Trump said or posted in 2026",
+   "link": "https://www.snopes.com/collections/real-trump-quotes-posts-2026/",
+   "summary": "Here are some unexpected things the U.S. president said or posted in 2026, from AI images of himself to quotes about Iran."
+  },
+  {
+   "org": "Snopes",
+   "title": "Looking back on 2026: US Immigration and Customs Enforcement",
+   "link": "https://www.snopes.com/collections/2026-ice-immigration-rumors/",
+   "summary": "Snopes has covered ICE throughout the year, from claims surrounding the killing of Renee Good to rumors about the agency's surveillance methods."
+  },
+  {
+   "org": "Snopes",
+   "title": "Does image show real barbed wire fence around White House? Here's the truth",
+   "link": "https://www.snopes.com/fact-check/white-house-barbed-wire-fence/",
+   "summary": "While visitors to the White House might encounter additional fencing over the next few weeks, this particular image needs a fact check."
+  },
+  {
+   "org": "Snopes",
+   "title": "Gates Foundation backed research on ticks, but not ones that cause meat allergy",
+   "link": "https://www.snopes.com/fact-check/gates-foundation-ticks-research/",
+   "summary": "The Asian blue tick and the lone star tick are different types of tick, and only one spreads alpha-gal syndrome."
+  },
+  {
+   "org": "Snopes",
+   "title": "Are Trump's businesses seeking foreign workers this season? What records show",
+   "link": "https://www.snopes.com/fact-check/trump-foreign-workers/",
+   "summary": "We reviewed two different Department of Labor databases to examine the claim."
+  },
+  {
+   "org": "Snopes",
+   "title": "Did Margot Robbie use 'Barbie' earnings to buy coffee shop, make it free cafe for people in need?",
+   "link": "https://www.snopes.com/fact-check/margot-robbie-coffee-shop-cafe/",
+   "summary": "People claimed the actor spent more than $2 million to keep the venue open."
+  },
+  {
+   "org": "Snopes",
+   "title": "Jeffrey Epstein isn't walking around Tel Aviv, despite purported images",
+   "link": "https://www.snopes.com/fact-check/epstein-tel-aviv-fake/",
+   "summary": "The digitally altered images first circulated on social media in early 2026."
+  },
+  {
+   "org": "Snopes",
+   "title": "Alleged Blue Cross Blue Shield warning about new 'deadly' COVID variant is a hoax",
+   "link": "https://www.snopes.com/fact-check/blue-cross-blue-shield-new-covid-19-variant/",
+   "summary": "Versions of the sham message have been attributed to various health authorities over the years."
+  },
+  {
+   "org": "Snopes",
+   "title": "Can Nature's Own bread work as a sponge? We put claim to the test",
+   "link": "https://www.snopes.com/fact-check/natures-own-bread-sponge/",
+   "summary": "We tried to clean a mug with four types of bread to determine if the rumor was stale or not."
+  },
+  {
+   "org": "Snopes",
+   "title": "5 claims about measles, debunked",
+   "link": "https://www.snopes.com/collections/5-claims-about-measles-debunked/",
+   "summary": "We took a look back at misinformation about the virus, including false claims about measles outbreaks and the contents of the MMR vaccine."
+  },
+  {
+   "org": "Snopes",
+   "title": "Sudafed: How to pick the kind that works",
+   "link": "https://www.snopes.com/fact-check/sudafed-pe-ineffective/",
+   "summary": "The FDA proposed removing the phenylephrine (PE) brand of Sudafed from shelves in 2024 after an agency review found it didn't function as advertised."
+  },
+  {
+   "org": "FactCheck.org",
+   "title": "CDC Director Wrongly Suggests Lawsuit Prevents Vaccine Promotion, Website Update",
+   "link": "https://www.factcheck.org/2026/12/cdc-director-wrongly-suggests-lawsuit-prevents-vaccine-promotion-website-update/",
+   "summary": "Centers for Disease Control and Prevention Director Dr. Erica Schwartz has indicated that a lawsuit brought by the American Academy of Pediatrics and other medical groups prevents her from promoting vaccines or updating the agency’s vaccine finder website. Legal experts say that’"
+  },
+  {
+   "org": "FactCheck.org",
+   "title": "Medicaid Work Requirements Are Coming Soon. Here’s What to Know",
+   "link": "https://www.factcheck.org/2026/12/medicaid-work-requirements-are-coming-soon-heres-what-to-know/",
+   "summary": "Starting in 2027, millions of Medicaid enrollees will need to meet new work requirements. Here’s a quick guide to the new requirements, whom they affect and when they take effect. The post Medicaid Work Requirements Are Coming Soon. Here’s What to Know appeared first on FactCheck"
+  },
+  {
+   "org": "FactCheck.org",
+   "title": "Trump Offers No Evidence to Support His Claims of ‘Fake’ GDP Figures",
+   "link": "https://www.factcheck.org/2026/12/trump-offers-no-evidence-to-support-his-claims-of-fake-gdp-figures/",
+   "summary": "In late November, the Bureau of Economic Analysis revised its estimate of annualized economic growth for the third quarter of 2026 from 3.4% to 4.3%. After the revision was announced, President Donald Trump began claiming without evidence that the initial 3.4% estimate published "
+  },
+  {
+   "org": "FactCheck.org",
+   "title": "Trump Incorrectly Claims ‘Extreme’ Climate Science Was ‘Debunked’",
+   "link": "https://www.factcheck.org/2026/12/trump-incorrectly-claims-extreme-climate-science-was-debunked/",
+   "summary": "Following failed climate talks, President Donald Trump falsely said in a social media post that a United Nations climate group had “debunked, withdrawn, and taken down” prior climate science. That did not happen. As he did in May, Trump is most likely distorting an updated set of"
+  },
+  {
+   "org": "FactCheck.org",
+   "title": "With Measles No Longer Eliminated, Politicians Point Fingers",
+   "link": "https://www.factcheck.org/2026/11/with-measles-no-longer-eliminated-politicians-point-fingers/",
+   "summary": "With the U.S. losing its measles elimination status, some Democrats are placing blame on Health and Human Services Secretary Robert F. Kennedy Jr. or the current administration. Federal officials, meanwhile, are pointing to other factors, such as the COVID-19 pandemic. Many exper"
+  },
+  {
+   "org": "FactCheck.org",
+   "title": "Trump Officials Overstate Role in Drug-Death Decline",
+   "link": "https://www.factcheck.org/2026/11/trump-officials-overstate-role-in-drug-death-decline/",
+   "summary": "Trump administration officials, and the president himself, have taken credit for a decline in fatal overdoses, citing a \"sealed\" or \"secure\" border and actions against cartels, including airstrikes on alleged drug boats. But overdose deaths were already falling when Trump took of"
+  },
+  {
+   "org": "FactCheck.org",
+   "title": "FactChecking Trump’s Auto Plants Claims",
+   "link": "https://www.factcheck.org/2026/11/factchecking-trumps-auto-plants-claims/",
+   "summary": "In declaring his high tariffs on imported vehicles a success, President Donald Trump often makes false and unsubstantiated claims about auto manufacturing plants in the United States. The post FactChecking Trump’s Auto Plants Claims appeared first on FactCheck.org ."
+  },
+  {
+   "org": "FactCheck.org",
+   "title": "Trump’s Misguided Claim That ‘They’ Waited to Lower Gas Prices Until After the Midterms",
+   "link": "https://www.factcheck.org/2026/11/trumps-misguided-claim-that-they-waited-to-lower-gas-prices-until-after-the-midterms/",
+   "summary": "Gasoline prices have been trending downward, dropping about 75 cents per gallon since Sept. 24, though prices are still about 69 cents higher than this time a year ago. In a social media post on Nov. 17, President Donald Trump wrongly suggested there was a political motivation be"
+  },
+  {
+   "org": "FactCheck.org",
+   "title": "Former Trump Administration Health Adviser Misleads About mRNA Flu Vaccine",
+   "link": "https://www.factcheck.org/2026/11/former-trump-administration-health-adviser-misleads-about-mrna-flu-vaccine/",
+   "summary": "Former Health and Human Services Department adviser Calley Means has misleadingly suggested that the new mRNA influenza vaccine from Moderna isn’t safe and doesn’t work well. Less is known about it because it is a new vaccine, but trial data suggest it works better than standard "
+  },
+  {
+   "org": "FactCheck.org",
+   "title": "Trump Makes False and Misleading Claims About Funding for HBCUs",
+   "link": "https://www.factcheck.org/2026/11/trump-makes-false-and-misleading-claims-about-funding-for-hbcus/",
+   "summary": "President Donald Trump falsely claimed that former Presidents Barack Obama and Joe Biden “did nothing” in terms of funding for historically Black colleges and universities that Trump said he “saved” from bankruptcy. The post Trump Makes False and Misleading Claims About Funding f"
+  },
+  {
+   "org": "Full Fact",
+   "title": "Clip of refugee saying ‘I’m here for my money and my free house’ has been altered",
+   "link": "https://fullfact.org/immigration/video-refugee-money-free-house-altered/",
+   "summary": "A video of a Sudanese refugee in Tunisia has been edited to make it seem like he is speaking in English about getting money and a free house."
+  },
+  {
+   "org": "Full Fact",
+   "title": "Clip of Syrian refugee winning Pride of Britain award is from 2021",
+   "link": "https://fullfact.org/culture-and-society/clip-syrian-refugee-pride-of-britain-award-miscaptioned/",
+   "summary": "A Facebook video claiming to show an asylum seeker winning a 2026 Pride of Britain award is from 2021."
+  }
+ ]
 }
