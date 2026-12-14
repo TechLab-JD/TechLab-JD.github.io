@@ -1,1674 +1,1797 @@
 {
- "generated": "2026-12-14T19:01:01Z",
- "generated_human": "Dec 14, 2026 · 19:01 UTC",
+ "generated": "2026-12-14T20:00:55Z",
+ "generated_human": "Dec 14, 2026 · 20:00 UTC",
  "sources": [
+  {
+   "name": "NPR",
+   "lean": -1,
+   "label": "Lean Left",
+   "fact": "High",
+   "count": 10
+  },
+  {
+   "name": "The Guardian",
+   "lean": -1,
+   "label": "Lean Left",
+   "fact": "High",
+   "count": 12
+  },
+  {
+   "name": "NBC News",
+   "lean": -1,
+   "label": "Lean Left",
+   "fact": "High",
+   "count": 12
+  },
+  {
+   "name": "CBS News",
+   "lean": -1,
+   "label": "Lean Left",
+   "fact": "High",
+   "count": 12
+  },
+  {
+   "name": "ABC News",
+   "lean": -1,
+   "label": "Lean Left",
+   "fact": "High",
+   "count": 12
+  },
+  {
+   "name": "PBS NewsHour",
+   "lean": -1,
+   "label": "Lean Left",
+   "fact": "High",
+   "count": 12
+  },
+  {
+   "name": "Politico",
+   "lean": -1,
+   "label": "Lean Left",
+   "fact": "High",
+   "count": 12
+  },
+  {
+   "name": "Vox",
+   "lean": -2,
+   "label": "Left",
+   "fact": "Mostly",
+   "count": 10
+  },
+  {
+   "name": "Slate",
+   "lean": -2,
+   "label": "Left",
+   "fact": "Mostly",
+   "count": 12
+  },
+  {
+   "name": "Mother Jones",
+   "lean": -2,
+   "label": "Left",
+   "fact": "Mostly",
+   "count": 10
+  },
+  {
+   "name": "The Atlantic",
+   "lean": -1,
+   "label": "Lean Left",
+   "fact": "High",
+   "count": 12
+  },
+  {
+   "name": "Time",
+   "lean": -1,
+   "label": "Lean Left",
+   "fact": "High",
+   "count": 12
+  },
+  {
+   "name": "BBC News",
+   "lean": 0,
+   "label": "Center",
+   "fact": "High",
+   "count": 12
+  },
+  {
+   "name": "The Hill",
+   "lean": 0,
+   "label": "Center",
+   "fact": "High",
+   "count": 12
+  },
+  {
+   "name": "CNBC",
+   "lean": 0,
+   "label": "Center",
+   "fact": "High",
+   "count": 12
+  },
+  {
+   "name": "Axios",
+   "lean": 0,
+   "label": "Center",
+   "fact": "High",
+   "count": 12
+  },
+  {
+   "name": "Al Jazeera",
+   "lean": 0,
+   "label": "Center",
+   "fact": "Mostly",
+   "count": 12
+  },
+  {
+   "name": "The Christian Science Monitor",
+   "lean": 0,
+   "label": "Center",
+   "fact": "High",
+   "count": 10
+  },
+  {
+   "name": "Newsweek",
+   "lean": 0,
+   "label": "Center",
+   "fact": "Mixed",
+   "count": 12
+  },
+  {
+   "name": "Reason",
+   "lean": 1,
+   "label": "Lean Right",
+   "fact": "Mostly",
+   "count": 12
+  },
   {
    "name": "New York Post",
    "lean": 1,
    "label": "Lean Right",
    "fact": "Mixed",
    "count": 12
-  },
-  {
-   "name": "Washington Examiner",
-   "lean": 1,
-   "label": "Lean Right",
-   "fact": "Mostly",
-   "count": 10
-  },
-  {
-   "name": "National Review",
-   "lean": 1,
-   "label": "Lean Right",
-   "fact": "Mostly",
-   "count": 12
-  },
-  {
-   "name": "Washington Times",
-   "lean": 1,
-   "label": "Lean Right",
-   "fact": "Mostly",
-   "count": 12
-  },
-  {
-   "name": "Fox News",
-   "lean": 2,
-   "label": "Right",
-   "fact": "Mixed",
-   "count": 12
-  },
-  {
-   "name": "The Daily Wire",
-   "lean": 2,
-   "label": "Right",
-   "fact": "Mixed",
-   "count": 12
-  },
-  {
-   "name": "The Federalist",
-   "lean": 2,
-   "label": "Right",
-   "fact": "Mixed",
-   "count": 12
-  },
-  {
-   "name": "Newsmax",
-   "lean": 2,
-   "label": "Right",
-   "fact": "Mixed",
-   "count": 12
-  },
-  {
-   "name": "Daily Caller",
-   "lean": 2,
-   "label": "Right",
-   "fact": "Mixed",
-   "count": 12
   }
  ],
- "n_articles": 103,
- "n_videos": 140,
+ "n_articles": 242,
+ "n_videos": 0,
  "trending": [
   {
    "term": "trump",
+   "n": 15
+  },
+  {
+   "term": "holiday",
+   "n": 10
+  },
+  {
+   "term": "ukraine",
+   "n": 8
+  },
+  {
+   "term": "public",
    "n": 6
   },
   {
-   "term": "democrats",
+   "term": "judge",
    "n": 6
-  },
-  {
-   "term": "killing",
-   "n": 6
-  },
-  {
-   "term": "iran",
-   "n": 5
-  },
-  {
-   "term": "liang",
-   "n": 5
-  },
-  {
-   "term": "jacky",
-   "n": 4
-  },
-  {
-   "term": "talarico",
-   "n": 4
-  },
-  {
-   "term": "kids",
-   "n": 3
-  },
-  {
-   "term": "education",
-   "n": 3
-  },
-  {
-   "term": "christmas",
-   "n": 3
   },
   {
    "term": "russia",
-   "n": 3
+   "n": 6
   },
   {
-   "term": "commandments",
-   "n": 3
+   "term": "white",
+   "n": 5
   },
   {
-   "term": "defense",
-   "n": 3
+   "term": "china",
+   "n": 5
   },
   {
-   "term": "jesus",
-   "n": 3
+   "term": "subway",
+   "n": 5
   },
   {
-   "term": "claims",
-   "n": 3
+   "term": "court",
+   "n": 5
   },
   {
-   "term": "national",
-   "n": 3
+   "term": "putin",
+   "n": 5
+  },
+  {
+   "term": "christmas",
+   "n": 5
+  },
+  {
+   "term": "2026",
+   "n": 5
+  },
+  {
+   "term": "life",
+   "n": 5
+  },
+  {
+   "term": "vance",
+   "n": 5
+  },
+  {
+   "term": "israel",
+   "n": 4
   }
  ],
- "videos": [
-  {
-   "videoId": "cyTSoTBFZSw",
-   "title": "China’s Xi knocks tariffs while sitting next to Trump",
-   "thumb": "https://i.ytimg.com/vi/cyTSoTBFZSw/hqdefault.jpg",
-   "channel": "CNN",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "ktKBPFdk5s4",
-   "title": "Chief of Defence Staff highlights threat from Russia",
-   "thumb": "https://i.ytimg.com/vi/ktKBPFdk5s4/hqdefault.jpg",
-   "channel": "Sky News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "nsW5oNDh8ao",
-   "title": "Canadian pilot who dropped leaflets in Cuba arrested on unrelated charges",
-   "thumb": "https://i.ytimg.com/vi/nsW5oNDh8ao/hqdefault.jpg",
-   "channel": "CBS News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "AE2rkzD3_YE",
-   "title": "LIVE: UK's defense chief Knighton gives annual lecture",
-   "thumb": "https://i.ytimg.com/vi/AE2rkzD3_YE/hqdefault.jpg",
-   "channel": "Reuters",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "EHZKkP8k11o",
-   "title": "Good Morning America Full Broadcast — Monday, December 14, 2026",
-   "thumb": "https://i.ytimg.com/vi/EHZKkP8k11o/hqdefault.jpg",
-   "channel": "ABC News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "sMB6lYSaEPw",
-   "title": "Karoline Leavitt blasts Talarico's 'DISGUSTING' claim",
-   "thumb": "https://i.ytimg.com/vi/sMB6lYSaEPw/hqdefault.jpg",
-   "channel": "Fox News",
-   "lean": 2,
-   "label": "Right"
-  },
-  {
-   "videoId": "AvJgl7hmY5A",
-   "title": "Putin ERUPTS with nuclear war warning as G20 kicks off",
-   "thumb": "https://i.ytimg.com/vi/AvJgl7hmY5A/hqdefault.jpg",
-   "channel": "Fox News",
-   "lean": 2,
-   "label": "Right"
-  },
-  {
-   "videoId": "h2hjG09ykPU",
-   "title": "President Trump to meet new Israeli Prime Minister Gadi Eisenkot next week",
-   "thumb": "https://i.ytimg.com/vi/h2hjG09ykPU/hqdefault.jpg",
-   "channel": "ABC News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "SBrYMGhlWK4",
-   "title": "G20 summit: Trump faces divisions over Ukraine, Russia and global trade",
-   "thumb": "https://i.ytimg.com/vi/SBrYMGhlWK4/hqdefault.jpg",
-   "channel": "Al Jazeera",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "Qpk-zIwupYA",
-   "title": "Current with Christine Romans – Dec. 14 | NBC News NOW",
-   "thumb": "https://i.ytimg.com/vi/Qpk-zIwupYA/hqdefault.jpg",
-   "channel": "NBC News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "uDDuwGU7YAg",
-   "title": "17-year-old charged in NYC subway beating death pleads not guilty",
-   "thumb": "https://i.ytimg.com/vi/uDDuwGU7YAg/hqdefault.jpg",
-   "channel": "ABC News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "m_zvHfFQNkE",
-   "title": "17-year-old suspect in Jacky Liang's death pleads not guilty, will be tried as an adult, judge says",
-   "thumb": "https://i.ytimg.com/vi/m_zvHfFQNkE/hqdefault.jpg",
-   "channel": "CBS News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "o-UKLtYSm1g",
-   "title": "Trump touts U.S. economic success during G20 opening remarks",
-   "thumb": "https://i.ytimg.com/vi/o-UKLtYSm1g/hqdefault.jpg",
-   "channel": "CBS News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "wAitC9ncZEc",
-   "title": "Suspect pleads not guilty in subway killing of chef Jie Cai 'Jacky' Liang",
-   "thumb": "https://i.ytimg.com/vi/wAitC9ncZEc/hqdefault.jpg",
-   "channel": "ABC News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "sJZErbBuzo8",
-   "title": "World leaders arrive for G20 summit in Florida",
-   "thumb": "https://i.ytimg.com/vi/sJZErbBuzo8/hqdefault.jpg",
-   "channel": "Reuters",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "R3m0-TtMkJc",
-   "title": "Alysa Liu is named the AP Female Athlete of the Year | interview",
-   "thumb": "https://i.ytimg.com/vi/R3m0-TtMkJc/hqdefault.jpg",
-   "channel": "AP",
-   "lean": 0,
-   "label": "Center"
-  }
- ],
+ "videos": [],
  "stories": [
   {
-   "title": "Melania Trump announces nuclear science education initiative at G20 summit",
-   "summary": "First lady Melania Trump announced on Monday the launch of a three-year program aimed at providing students around the globe access to nuclear science educational resources and technologies. The so-called “Atoms for the Next Generation” initiative will be stood up in partnership ",
+   "title": "Trump Hosts G20 Summit in Florida: Who’s Invited and Who’s Not",
+   "summary": "President Donald Trump is hosting this year’s gathering of leaders from the world’s largest economies at his own properties in South Florida. Included in the G20 summit is Xi Jinping amid questions over China’s role in the Nvidia scandal, and Russian President Vladimir Putin who ",
+   "category": "World",
+   "leans": [
+    -1,
+    0,
+    1
+   ],
+   "span": 2,
+   "n_sources": 8,
+   "balance": {
+    "l": 4,
+    "c": 3,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+     "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing"
+    },
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump's Florida G20 summit begins Monday with some notable absences",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit"
+    },
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump Hosts G20 Summit in Florida: Who’s Invited and Who’s Not",
+     "url": "https://www.today.com/video/trump-hosts-g20-summit-in-florida-who-s-invited-and-who-s-not-275222597605"
+    },
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "What we know about Trump and Xi's agenda at the G20 summit",
+     "url": "https://www.cbsnews.com/video/what-we-know-about-trump-and-xis-agenda-at-the-g20-summit/"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "White House says there is no active criminal investigation of Federal Reserve governor Lisa Cook",
+     "url": "https://www.pbs.org/newshour/politics/white-house-says-there-is-no-active-criminal-investigation-of-federal-reserve-governor-lisa-cook"
+    },
+    {
+     "name": "CNBC",
+     "lean": 0,
+     "label": "Center",
+     "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+     "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html"
+    },
+    {
+     "name": "Axios",
+     "lean": 0,
+     "label": "Center",
+     "title": "Fed governor Cook's lawyer calls White House hearing \"an ambush\"",
+     "url": "https://www.axios.com/2026/12/14/lisa-cook-hearing-ambush-mortgage-fraud"
+    },
+    {
+     "name": "The Christian Science Monitor",
+     "lean": 0,
+     "label": "Center",
+     "title": "As Trump hosts G20 in Miami, his guests will be navigating a shifting US",
+     "url": "https://www.csmonitor.com/USA/Foreign-Policy/2026/1213/As-Trump-hosts-G20-in-Miami-his-guests-will-be-navigating-a-shifting-US?icid=rss"
+    },
+    {
+     "name": "Reason",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Trump Hosts G20",
+     "url": "https://reason.com/2026/12/14/trump-hosts-g20/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Is Trump’s “Holiday Ceasefire” for real?",
+   "summary": "This story appeared in The Logoff, a daily newsletter that helps you stay informed about the Trump administration without letting political news take over your life. Subscribe here. Welcome to The Logoff: Donald Trump is promising a “Holiday Ceasefire” in Ukraine. It might not ha",
+   "category": "World",
+   "leans": [
+    -2,
+    -1,
+    0
+   ],
+   "span": 2,
+   "n_sources": 7,
+   "balance": {
+    "l": 4,
+    "c": 3,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "Vox",
+     "lean": -2,
+     "label": "Left",
+     "title": "Is Trump’s “Holiday Ceasefire” for real?",
+     "url": "https://www.vox.com/the-logoff-newsletter-trump/514217/is-trumps-holiday-ceasefire-for-real"
+    },
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Russian confirms Ukraine ceasefire over Christmas, New Year holidays",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-war-ceasefire-christmas-new-year-holidays/"
+    },
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Russia confirms 3 holiday ceasefires in Ukraine",
+     "url": "https://www.cbsnews.com/video/russia-confirms-3-holiday-ceasefires-in-ukraine/"
+    },
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "At G20, Trump announces Christmas ceasefire between Russia, Ukraine",
+     "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Russia announces 3 holiday ceasefires in Ukraine, urges Kyiv to reciprocate",
+     "url": "https://www.pbs.org/newshour/world/russia-announces-3-holiday-ceasefires-in-ukraine-urges-kyiv-to-reciprocate"
+    },
+    {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+     "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Axios",
+     "lean": 0,
+     "label": "Center",
+     "title": "Trump: Putin agrees to extend holiday ceasefire with Ukraine",
+     "url": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump"
+    },
+    {
+     "name": "Al Jazeera",
+     "lean": 0,
+     "label": "Center",
+     "title": "Russia agrees additional holiday pause in hostilities against Ukraine",
+     "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Teen defendant in deadly New York subway beating to be tried as an adult",
+   "summary": "A Brooklyn judge has decided that the oldest suspect in Jackie Liang's fatal beating will be tried as an adult. The 17-year-old entered a not guilty plea. NBC News' Steven Romo reports on the courtroom scene.",
+   "category": "General",
+   "leans": [
+    -1,
+    0
+   ],
+   "span": 1,
+   "n_sources": 5,
+   "balance": {
+    "l": 4,
+    "c": 1,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Teen defendant in deadly New York subway beating to be tried as an adult",
+     "url": "https://www.nbcnews.com/now/video/teen-defendant-in-deadly-new-york-subway-beating-to-be-tried-as-an-adult-275238981613"
+    },
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "17-year-old will be tried as an adult in Liang ‘Jacky’ Jie Cai’s killing, judge rules as tears flow in court",
+     "url": "https://www.nbcnews.com/news/us-news/judge-rules-teen-will-tried-adult-jacky-liang-killing-rcna614099"
+    },
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "17-year-old suspect in Jacky Liang's death pleads not guilty, will be tried as an adult, judge says",
+     "url": "https://www.cbsnews.com/video/17-year-old-suspect-in-jacky-liangs-death-pleads-not-guilty-will-be-tried-as-an-adult-judge-says/"
+    },
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "17-year-old suspect pleads not guilty in subway beating of chef Jie Cai 'Jacky' Liang",
+     "url": "https://abcnews.com/US/teen-suspects-brooklyn-chef-subway-killing-due-back/story?id=138873399"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Judge rules 17-year-old charged in NYC subway killing should be tried in adult court",
+     "url": "https://www.pbs.org/newshour/nation/judge-rules-17-year-old-charged-in-nyc-subway-killing-should-be-tried-in-adult-court"
+    },
+    {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
+     "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+   "summary": "Dozens trapped under rubble after 5.4-magnitude quake in Gansu province A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least 62 people and trapping dozens more under rubble in freezing temperatures. Footage from the state ",
+   "category": "World",
+   "leans": [
+    -1,
+    0
+   ],
+   "span": 1,
+   "n_sources": 4,
+   "balance": {
+    "l": 3,
+    "c": 1,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+    },
+    {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+     "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
+    },
+    {
+     "name": "Time",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "What to Know About the Deadly Earthquake in China",
+     "url": "https://time.com/article/2026/12/14/earthquake-china-magnitude-death-toll-how-to-help/"
+    },
+    {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+     "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "Race to find survivors as dozens feared trapped in India coal mine",
+     "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Supreme Court lets Louisiana, Texas mandate Ten Commandments in public schools",
+   "summary": "Laws requiring schools to display the Ten Commandments in Louisiana and Texas will stand after the Supreme Court declined to hear challenges to the mandates Monday. Why it matters: The move signals the Supreme Court is willing to let states defy its longstanding precedent on the ",
    "category": "Politics",
    "leans": [
-    1,
-    2
+    -1,
+    0
    ],
    "span": 1,
-   "n_sources": 2,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 2
-   },
-   "blindspot": "left",
-   "sources": [
-    {
-     "name": "Washington Examiner",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Melania Trump announces nuclear science education initiative at G20 summit",
-     "url": "https://www.washingtonexaminer.com/news/white-house/4833589/melania-trump-announces-nuclear-science-education-initiative-at-g20-use-technology-morally/"
-    },
-    {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "FIRST ON FOX: Melania Trump unveils global nuclear education initiative with goal of reaching 1M students",
-     "url": "https://www.foxnews.com/politics/melania-trump-unveils-global-nuclear-education-initiative-goal-reaching-1m-students"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Billionaire Warren Buffett's will sets aside money for all the longtime employees at his HQ",
-   "summary": "Warren Buffett's will spells out that his wife will receive $100 million and his three kids will each get $20 million, but the billionaire also set aside money for all the longtime employees at Berkshire Hathaway headquarters.",
-   "category": "World",
-   "leans": [
-    1,
-    2
-   ],
-   "span": 1,
-   "n_sources": 2,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 2
-   },
-   "blindspot": "left",
-   "sources": [
-    {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Billionaire Warren Buffett's will sets aside money for all the longtime employees at his HQ",
-     "url": "https://www.washingtontimes.com/news/2026/dec/14/billionaire-warren-buffetts-sets-aside-money-longtime-employees/"
-    },
-    {
-     "name": "Newsmax",
-     "lean": 2,
-     "label": "Right",
-     "title": "Warren Buffett's Will Sets Aside Money for Longtime Employees",
-     "url": "https://www.newsmax.com/newsfront/warren-buffett-will-employees/2026/12/14/id/1279478"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Teen Thug Enters Plea In Brutal Killing Of Jacky Liang",
-   "summary": "Naizaya Gaddist, the 17-year-old accused in the brutal killing of immigrant chef Jacky Liang, pleaded not guilty to murder charges in Kings County Supreme Court in Brooklyn on Monday. Gaddist was charged as an adult and faces first-degree manslaughter and assault charges in addit",
-   "category": "World",
-   "leans": [
-    2
-   ],
-   "span": 0,
    "n_sources": 3,
    "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 3
+    "l": 2,
+    "c": 1,
+    "r": 0
    },
-   "blindspot": "left",
+   "blindspot": null,
    "sources": [
     {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "Is an Asian inflection point finally here after Jacky Liang's killing?",
-     "url": "https://www.foxnews.com/opinion/asian-inflection-point-finally-here-after-jacky-liang-killing"
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Supreme Court rebuffs challenge to laws requiring Ten Commandments in public schools",
+     "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-texas-louisiana-laws-ten-commandments-public-schools-rcna614509"
     },
     {
-     "name": "The Daily Wire",
-     "lean": 2,
-     "label": "Right",
-     "title": "Teen Thug Enters Plea In Brutal Killing Of Jacky Liang",
-     "url": "https://www.dailywire.com/news/teen-thug-enters-plea-in-brutal-killing-of-jacky-liang"
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Supreme Court allows laws in 2 states requiring Ten Commandments in public schools",
+     "url": "https://www.pbs.org/newshour/nation/supreme-court-allows-laws-in-2-states-requiring-ten-commandments-in-public-schools"
     },
     {
-     "name": "The Federalist",
-     "lean": 2,
-     "label": "Right",
-     "title": "Hey, Democrats. You Voted For The Senseless Killing Of Jacky Liang",
-     "url": "https://thefederalist.com/2026/12/11/hey-democrats-you-voted-for-the-senseless-killing-of-jacky-liang/?utm_source=rss&utm_medium=rss&utm_campaign=hey-democrats-you-voted-for-the-senseless-killing-of-jacky-liang"
+     "name": "Axios",
+     "lean": 0,
+     "label": "Center",
+     "title": "Supreme Court lets Louisiana, Texas mandate Ten Commandments in public schools",
+     "url": "https://www.axios.com/local/new-orleans/2026/12/14/supreme-court-ten-commandments-schools-texas-louisiana"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "Trump floats veto of annual defense act over Democratic guardrails on Iran war",
-   "summary": "President Donald Trump hinted that he may veto the National Defense Authorization Act if the final bill limits his capabilities in the Iran war. Democrats have pushed to curb the Trump administration’s ability to go on offense against Iran as part of their end-of-year defense fun",
+   "title": "Putin defends invasion of Ukraine in video message to G20",
+   "summary": "Russian President Vladimir Putin defended his invasion of Ukraine in a video message to the Group of 20 (G20) summit on Monday, addressing more than a dozen of the world’s leading economies, which have imposed economic pressure on Moscow over the course of the nearly five-year wa",
    "category": "World",
    "leans": [
-    1
+    -1,
+    0
+   ],
+   "span": 1,
+   "n_sources": 3,
+   "balance": {
+    "l": 1,
+    "c": 2,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "Time",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Putin Criticizes Sanctions Against Russia, Denies Ukraine Invasion in Virtual G20 Remarks",
+     "url": "https://time.com/article/2026/12/14/g20-summit-miami-trump-putin-appearance-zelensky-russia-tensions/"
+    },
+    {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+     "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "Putin defends invasion of Ukraine in video message to G20",
+     "url": "https://thehill.com/policy/international/6279292-putin-defends-ukraine-invasion-g20/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Milwaukee Mosque Shooting Follows a Year of Islamophobia by Public Officials",
+   "summary": "On Friday, a white 19-year-old wearing ballistic armor with a swastika on his chest opened fire outside the Islamic Dawah Center, north of Milwaukee, Wisconsin. As 150 people sheltered inside, he began firing his weapon, livestreaming all the while. He shot and killed 21-year-old",
+   "category": "General",
+   "leans": [
+    -2,
+    -1
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 2,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": "right",
+   "sources": [
+    {
+     "name": "Mother Jones",
+     "lean": -2,
+     "label": "Left",
+     "title": "Milwaukee Mosque Shooting Follows a Year of Islamophobia by Public Officials",
+     "url": "https://www.motherjones.com/politics/2026/12/milwaukee-islamic-dawah-center-mosque-shooting-islamophobia-trump-cruz-reitz-loomer-lang-dangerous-rhetoric/"
+    },
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Father remembers son killed in Milwaukee mosque shooting",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6077427/father-remembers-son-killed-in-milwaukee-mosque-shooting"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Judge Sends Trump’s DC Golf Plans Out of Bounds",
+   "summary": "Last month, President Donald Trump’s administration attempted to close DC’s beloved 330-acre East Potomac Park indefinitely to make way for Trump’s championship golf course construction. It also shut down the municipal golf course that had operated on the site for more than a cen",
+   "category": "Politics",
+   "leans": [
+    -2,
+    -1
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 2,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": "right",
+   "sources": [
+    {
+     "name": "Mother Jones",
+     "lean": -2,
+     "label": "Left",
+     "title": "Judge Sends Trump’s DC Golf Plans Out of Bounds",
+     "url": "https://www.motherjones.com/politics/2026/12/judge-sends-trumps-dc-golf-plans-out-of-bounds/"
+    },
+    {
+     "name": "Time",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Judge Blocks Trump’s Plans for D.C. Golf Course, Orders Its Operations Restored",
+     "url": "https://time.com/article/2026/12/13/judge-blocks-trump-s-plans-for-d-c-golf-course-orders-operations-restored/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Democrats pick Philadelphia to host the party's 2028 national convention",
+   "summary": "Republicans had previously announced their party's 2028 national convention will be in Houston.",
+   "category": "Politics",
+   "leans": [
+    -1
    ],
    "span": 0,
    "n_sources": 2,
    "balance": {
-    "l": 0,
+    "l": 2,
     "c": 0,
-    "r": 2
+    "r": 0
    },
-   "blindspot": "left",
+   "blindspot": "right",
    "sources": [
     {
-     "name": "Washington Examiner",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Trump floats veto of annual defense act over Democratic guardrails on Iran war",
-     "url": "https://www.washingtonexaminer.com/policy/defense/4833391/trump-floats-veto-ndaa-guardrails-iran-war/"
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Democrats pick Philadelphia to host the party's 2028 national convention",
+     "url": "https://www.pbs.org/newshour/politics/democrats-pick-philadelphia-to-host-the-partys-2028-national-convention"
     },
     {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Trump threatens to veto defense bill if it restricts offensive operations against Iran",
-     "url": "https://www.washingtontimes.com/news/2026/dec/14/trump-threatens-veto-defense-bill-restricts-offensive-operations-iran/"
+     "name": "Politico",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "DNC picks Philadelphia for 2028 convention",
+     "url": "https://www.politico.com/news/2026/12/13/democratic-2028-convention-philadelphia-dnc-01209114"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "James Talarico Claims ICE Would Lock Up Baby Jesus And Adds To His Greatest Hits On God",
-   "summary": "Sen.-elect James Talarico (D-TX) invoked the birth of Jesus to attack the Trump administration’s immigration enforcement policies, claiming that federal agents would arrest Joseph, detain Mary, and lock the infant Jesus in a Texas detention center if the Holy Family arrived in Am",
-   "category": "Politics",
-   "leans": [
-    2
-   ],
-   "span": 0,
-   "n_sources": 2,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 2
-   },
-   "blindspot": "left",
-   "sources": [
-    {
-     "name": "The Daily Wire",
-     "lean": 2,
-     "label": "Right",
-     "title": "James Talarico Claims ICE Would Lock Up Baby Jesus And Adds To His Greatest Hits On God",
-     "url": "https://www.dailywire.com/news/james-talarico-claims-ice-would-lock-up-baby-jesus-and-adds-to-his-greatest-hits-on-god"
-    },
-    {
-     "name": "Newsmax",
-     "lean": 2,
-     "label": "Right",
-     "title": "Talarico Ripped Over Jesus, ICE Detention Claims",
-     "url": "https://www.newsmax.com/newsfront/james-talarico-jesus-holy-family/2026/12/14/id/1279474"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Hochul borrows Trump’s crime playbook — because it works",
-   "summary": "“You can’t keep the Democrats out of the White House forever. And when they get in, I’m back on the streets, with all my criminal buddies.” This line, given by The Simpsons‘ Sideshow Bob in 1992, is representative of the current state of the United States. Now, as both New York C",
-   "category": "Politics",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Washington Examiner",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Hochul borrows Trump’s crime playbook — because it works",
-     "url": "https://www.washingtonexaminer.com/in_focus/4831706/hochul-borrows-trumps-crime-playbook-because-it-works/"
-    }
-   ],
-   "factchecks": [
-    {
-     "org": "FactCheck.org",
-     "title": "Former Trump Administration Health Adviser Misleads About mRNA Flu Vaccine",
-     "link": "https://www.factcheck.org/2026/11/former-trump-administration-health-adviser-misleads-about-mrna-flu-vaccine/"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "title": "Newly elected official stabbed 30 times in home days after clash at town board meeting: daughter",
-   "summary": "A newly elected small-town Tennessee alderman was stabbed about 30 times inside her home just four days after clashing with fellow officials during a heated board meeting,.",
+   "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+   "summary": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy.",
    "category": "General",
    "leans": [
-    1
+    -1
    ],
    "span": 0,
    "n_sources": 1,
    "balance": {
-    "l": 0,
+    "l": 1,
     "c": 0,
-    "r": 1
+    "r": 0
    },
    "blindspot": null,
    "sources": [
     {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Newly elected official stabbed 30 times in home days after clash at town board meeting: daughter",
-     "url": "https://nypost.com/2026/12/14/us-news/newly-elected-official-stabbed-30-times-in-home-days-after-clash-at-town-board-meeting-daughter/"
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "UCLA’s Mick Cronin among hoops figures paying tribute to Dinos Trigonis",
-   "summary": "Tributes poured in after the passing of grassroots basketball organizer Dinos Trigonis.",
+   "title": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
+   "summary": "This emerging technology can measure soil moisture — a tremendous benefit when it comes to recovery from wildfires and raising crops in a drought.",
+   "category": "Tech",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+   "summary": "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures.",
+   "category": "World",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Meat grown from animal cells is showing up on menus. What is it?",
+   "summary": "Cultivated meat — which is grown in the lab with no live animals — is entering some restaurants for consumption but also being met with questions and in some cases opposition.",
    "category": "General",
    "leans": [
-    1
+    -1
    ],
    "span": 0,
    "n_sources": 1,
    "balance": {
-    "l": 0,
+    "l": 1,
     "c": 0,
-    "r": 1
+    "r": 0
    },
    "blindspot": null,
    "sources": [
     {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "UCLA’s Mick Cronin among hoops figures paying tribute to Dinos Trigonis",
-     "url": "https://nypost.com/2026/12/14/sports/uclas-mick-cronin-pays-tribute-to-dinos-trigonis-with-message/"
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Meat grown from animal cells is showing up on menus. What is it?",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "Ultra-processed foods may not be so bad after all — but there’s a catch, study finds",
-   "summary": "Research has long said that ultra-processed foods come with health risks, but a new study says otherwise.",
+   "title": "Morning News Brief",
+   "summary": "Trump hosts G20 leaders in Florida, How will Republicans use the last week on the legislative calendar, White House holds an unusual \"hearing\" to weigh charges against a sitting Fed governor.",
+   "category": "Politics",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Morning News Brief",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6071913/morning-news-brief"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+   "summary": "The tiger killed two people before being brought to the wildlife rescue center, according to Indian officials.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+     "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+   "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairob",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+     "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+   "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier. After a ceremony at Aden Abdu",
+   "category": "World",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+     "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+   "summary": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels The EU was urged to press for human rights reforms in the Gulf as European ministers met counterparts from that region to discuss security. The EU’s foreign policy",
+   "category": "World",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+     "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+   "summary": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country. Yemane Meskel, Eritrea’s information minister, told Agence France-Presse on F",
+   "category": "World",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+   "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers Tell us: are you affected by UK’s ban on entries from Eritrea? All Eritreans have been banned from visiting the UK in an unprecedented move by the UK government, prompting concer",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
+   "summary": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government At least 19 people have been killed in Colombia in an eruption of violence as guerrilla groups retaliated against the attempt by the rightwing president, Abelardo de la Espri",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
+     "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+   "summary": "Martin was driving force behind creation of international leaders’ summit and Canada’s Liberal prime minister from 2003-06 The former Canadian prime minister Paul Martin, one of the key figures in the creation of the G20, has died at the age of 88. Martin, who was a member of the",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+     "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+   "summary": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of the country’s oil revenu",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+     "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+   "summary": "Deadly strike comes a day after De la Espriella survived what he said was an attempted drone attack on his helicopter Colombian president Abelardo de la Espriella said a “devastating” government airstrike has killed 20 Farc dissidents who were working with the country’s largest d",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+     "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
+   "summary": "‘I know what I’m buying,’ says owner of Museo de la Moda, a fashion museum in Santiago, Chile, that acquired garment The buyer of the $5.8m (£4.4m) “ revenge dress ” worn by Diana, Princess of Wales, has been revealed as a fashion museum in Santiago, Chile. The Museo de la Moda c",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Japan sentences remote ringleader of tokuryū crime gang to death",
+   "summary": "Yuki Watanabe hired ‘pawns’ on social media to carry out a series of violent robberies in which one person was killed A Japanese court has sentenced the ringleader of a criminal gang to death for remotely orchestrating a series of violent robberies in which one person was killed,",
+   "category": "Tech",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Japan sentences remote ringleader of tokuryū crime gang to death",
+     "url": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Mamdani on Jacky Liang: Violence against Asian Americans is ‘conversation that is far overdue’",
+   "summary": "In an exclusive interview with Meet the Press, New York City Mayor Zohran Mamdani (D) discusses the outrage and fallout from the killing of Chinese chef Jacky Liang, saying he hasn’t seen evidence that the attack was driven by “hate animus” at this time.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Mamdani on Jacky Liang: Violence against Asian Americans is ‘conversation that is far overdue’",
+     "url": "https://www.nbcnews.com/meet-the-press/video/mamdani-on-jacky-liang-violence-against-asian-americans-is-conversation-that-is-far-overdue-275189829682"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Deen Castronovo, drummer for Journey, dies at 62",
+   "summary": "Deen Castronovo, the longtime drummer and sometime singer for Journey, died in an Arizona hospital just days after he announced he was leaving the classic rock group to “focus on myself and my family,” the band has confirmed.",
    "category": "Health",
    "leans": [
-    1
+    -1
    ],
    "span": 0,
    "n_sources": 1,
    "balance": {
-    "l": 0,
+    "l": 1,
     "c": 0,
-    "r": 1
+    "r": 0
    },
    "blindspot": null,
    "sources": [
     {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Ultra-processed foods may not be so bad after all — but there’s a catch, study finds",
-     "url": "https://nypost.com/2026/12/14/health/ultra-processed-foods-may-not-be-so-bad-after-all-study/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Michael Douglas shares brutal reaction to his kids reading his bombshell memoir: ‘They’re in the midst of it’",
-   "summary": "The actor released his memoir, \"One Helluva Ride,\" in October.",
-   "category": "General",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Michael Douglas shares brutal reaction to his kids reading his bombshell memoir: ‘They’re in the midst of it’",
-     "url": "https://pagesix.com/2026/12/14/celebrity-news/michael-douglas-shares-brutal-reaction-to-his-kids-reading-his-bombshell-memoir/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "AFC West foes to put coal in Raiders stocking after awakening Charger giant",
-   "summary": "Did the Raiders do the rest of the AFC West a tremendous disservice Sunday by waking up a sleeping giant? Oh, it’s way too late for the 2-11 Chargers to make anything of this season. But if you’re the Broncos or Chiefs or, for that matter, the Raiders, how comfortable are you wit",
-   "category": "Economy",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "AFC West foes to put coal in Raiders stocking after awakening Charger giant",
-     "url": "https://nypost.com/2026/12/14/sports/justin-herberts-resurgence-gives-chargers-new-hope-for-2027/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Europe’s birds are featured on redesigned euro banknotes as officials reject Beethoven, Cervantes",
-   "summary": "The decision continues the practice of avoiding using images of people or symbols that could give the impression of national bias.",
-   "category": "World",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Europe’s birds are featured on redesigned euro banknotes as officials reject Beethoven, Cervantes",
-     "url": "https://nypost.com/2026/12/14/business/europes-birds-are-featured-on-redesigned-euro-banknotes-as-officials-reject-beethoven-cervantes/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "The NYC doormen raking in eye-watering holiday tips — as backlash against gratuity culture ramps up",
-   "summary": "Forget Santa. In New York, the real holiday jackpot goes to the doormen.",
-   "category": "General",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "The NYC doormen raking in eye-watering holiday tips — as backlash against gratuity culture ramps up",
-     "url": "https://nypost.com/2026/12/14/lifestyle/nyc-doormen-raking-in-eye-watering-holiday-tips/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "’90s bombshell Tiffani Thiessen sends the internet into meltdown with wildly provocative video: ‘Still has us in a chokehold’",
-   "summary": "The \"Saved by the Bell\" star's video prompted a flurry of admiring comments.",
-   "category": "General",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "’90s bombshell Tiffani Thiessen sends the internet into meltdown with wildly provocative video: ‘Still has us in a chokehold’",
-     "url": "https://pagesix.com/2026/12/14/entertainment/tiffani-thiessen-sends-the-internet-into-meltdown-with-provocative-video/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "‘Bridgerton’ star Nicola Coughlan makes rare comment on age-gap romance with boyfriend 13 years her junior",
-   "summary": "The couple made their red carpet debut in April 2025 after nearly a year of dating.",
-   "category": "General",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "‘Bridgerton’ star Nicola Coughlan makes rare comment on age-gap romance with boyfriend 13 years her junior",
-     "url": "https://pagesix.com/2026/12/14/celebrity-news/bridgerton-star-nicola-coughlan-makes-rare-comment-on-age-gap-romance-with-boyfriend-13-years-her-junior/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Trump, Eisenkot, and the missing endgame in Iran",
-   "summary": "Israel’s new prime minister, Gadi Eisenkot, is scheduled to meet with President Donald Trump this week. Yet the unfinished business of Israel and the United States, the overthrow of the regime in Tehran, remains. One hopes that the two countries will articulate a joint, coherent,",
-   "category": "World",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Washington Examiner",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Trump, Eisenkot, and the missing endgame in Iran",
-     "url": "https://www.washingtonexaminer.com/op-eds/4833519/iran-regime-change-trump-eisenkot/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Trump announces expansion of Russia-Ukraine ceasefire to Christmas",
-   "summary": "President Donald Trump announced that a ceasefire between Russia and Ukraine would take place on Christmas Eve, Christmas Day, and the day after, as celebrated in the Gregorian calendar. Previous negotiations had settled on two ceasefires — one around New Year’s Day celebrations,",
-   "category": "World",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Washington Examiner",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Trump announces expansion of Russia-Ukraine ceasefire to Christmas",
-     "url": "https://www.washingtonexaminer.com/news/world/4833443/trump-announces-expansion-russia-ukraine-ceasefire-christmas/"
-    }
-   ],
-   "factchecks": [],
-   "videos": [
-    {
-     "videoId": "81s4MosgM5A",
-     "title": "Trump announces new holiday ceasefire in Russia-Ukraine war",
-     "thumb": "https://i.ytimg.com/vi/81s4MosgM5A/hqdefault.jpg",
-     "channel": "NBC News",
+     "name": "NBC News",
      "lean": -1,
-     "label": "Lean Left"
-    }
-   ]
-  },
-  {
-   "title": "The death of Jacky Liang: The racial dimension",
-   "summary": "Much has been written about the death of a 42-year-old Asian chef, Jacky Liang, in the New York City subway, after a brutal beating by three black teenagers. While murders in NYC are at an historically low level, assaults have increased steadily over the last six years, with the ",
-   "category": "General",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Washington Examiner",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "The death of Jacky Liang: The racial dimension",
-     "url": "https://www.washingtonexaminer.com/op-eds/4833582/nyc-subway-crime-prison-vs-diversion-youth-personal-discipline-programs/"
+     "label": "Lean Left",
+     "title": "Deen Castronovo, drummer for Journey, dies at 62",
+     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/deen-castronovo-drummer-journey-dies-62-rcna614505"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "Vietnam approves Trump Tower in Hanoi before signing US trade deal",
-   "summary": "Vietnam granted investment approval to a new Trump Tower location in its capital city before President Donald Trump and Vietnamese President To Lam sign a trade deal at the Group of 20 Leaders’ Summit in Florida on Monday. The decision came on Friday, two days after Vietnam annou",
-   "category": "Politics",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Washington Examiner",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Vietnam approves Trump Tower in Hanoi before signing US trade deal",
-     "url": "https://www.washingtonexaminer.com/news/world/4833396/vietnam-approves-trump-tower-hanoi-us-trade-deal/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Safety prioritized, at last, at Centennial Airport",
-   "summary": "Pilots and passengers using Arapahoe County’s busy Centennial Airport will be safer following a recent directive by the Federal Aviation Administration that will ease runway congestion — and avert disaster. Everyone on the ground around the heavily trafficked airport, the state’s",
-   "category": "Economy",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Washington Examiner",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Safety prioritized, at last, at Centennial Airport",
-     "url": "https://www.washingtonexaminer.com/op-eds/4833517/faa-centennial-airport-parallel-takeoffs-safety/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Mikie Sherrill’s bigoted and heterophobic remark about ‘straight white men’",
-   "summary": "Gov. Mikie Sherrill (D-NJ) continued the Democrats’ disgraceful streak of bigotry and prejudice against white people in the United States. First, sports journalist and talk show host Stephen A. Smith expressed shock that white basketball players for the Los Angeles Lakers were go",
-   "category": "Politics",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Washington Examiner",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Mikie Sherrill’s bigoted and heterophobic remark about ‘straight white men’",
-     "url": "https://www.washingtonexaminer.com/opinion/4833064/mikie-sherrill-straight-white-men-2028-elections/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Supreme Court declines to hear challenges to Ten Commandments laws in Louisiana and Texas",
-   "summary": "The Supreme Court declined on Monday to take up a trio of challenges to laws in Texas and Louisiana mandating the display of the Ten Commandments in public schools, allowing the two laws to remain in effect for now. The high court denied three petitions for review regarding the t",
-   "category": "Politics",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Washington Examiner",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Supreme Court declines to hear challenges to Ten Commandments laws in Louisiana and Texas",
-     "url": "https://www.washingtonexaminer.com/news/supreme-court/4833278/supreme-court-declines-to-hear-challenges-to-ten-commandments-laws-in-louisiana-and-texas/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "The Perverse Wish Fathering the Democrats’ Hope for a ‘Multipolar World’",
-   "summary": "Democrats insist the post-American world is upon us because that’s what they want.",
-   "category": "Politics",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "National Review",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "The Perverse Wish Fathering the Democrats’ Hope for a ‘Multipolar World’",
-     "url": "https://www.nationalreview.com/article/the-perverse-wish-fathering-the-democrats-hope-for-a-multipolar-world"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "There Is No Jesus Without the Jewish People",
-   "summary": "Christians owe our elder brothers.",
-   "category": "General",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "National Review",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "There Is No Jesus Without the Jewish People",
-     "url": "https://www.nationalreview.com/article/there-is-no-jesus-without-the-jewish-people"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Good Riddance to the ABA’s Monopoly over Legal Education",
-   "summary": "An ideological organization should not have federal backing to dictate how law students can be taught.",
-   "category": "Economy",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "National Review",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Good Riddance to the ABA’s Monopoly over Legal Education",
-     "url": "https://www.nationalreview.com/article/good-riddance-to-the-aba-s-monopoly-over-legal-education"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "How to Stop Pushing Labor’s Share Down",
-   "summary": "Washington should reverse its tax on hiring and the Fed’s hostility to rising wages.",
-   "category": "Economy",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "National Review",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "How to Stop Pushing Labor’s Share Down",
-     "url": "https://www.nationalreview.com/article/how-to-stop-pushing-labor-s-share-down"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Three Lessons from America’s First 250 Years",
-   "summary": "Freedom, strength, and character are essential ingredients for a bright future for the U.S.",
-   "category": "General",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "National Review",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Three Lessons from America’s First 250 Years",
-     "url": "https://www.nationalreview.com/article/three-lessons-from-america-s-first-250-years"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Disorder Makes a Comeback in Mamdani’s New York",
-   "summary": "His administration’s permissiveness toward homeless encampments is hardly humane.",
+   "title": "Putin’s virtual return to G20 fuels tensions as Trump urges respect and leaves out Zelenskyy",
+   "summary": "The mood in Miami took a frosty turn Monday when Russian President Vladimir Putin dialed in to the G20 summit, making a virtual return to the meeting even as he presses ahead with his war in Ukraine.",
    "category": "World",
    "leans": [
-    1
+    -1
    ],
    "span": 0,
    "n_sources": 1,
    "balance": {
-    "l": 0,
+    "l": 1,
     "c": 0,
-    "r": 1
+    "r": 0
    },
    "blindspot": null,
    "sources": [
     {
-     "name": "National Review",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Disorder Makes a Comeback in Mamdani’s New York",
-     "url": "https://www.nationalreview.com/article/disorder-makes-a-comeback-in-mamdani-s-new-york"
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Putin’s virtual return to G20 fuels tensions as Trump urges respect and leaves out Zelenskyy",
+     "url": "https://www.nbcnews.com/world/russia/putin-g20-summit-video-trump-respect-russian-leader-ukraine-burnham-rcna614467"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "AI Takes Another Step Toward Dystopia",
-   "summary": "AI can now change what people say during live broadcasts. What could possibly go wrong?",
-   "category": "World",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "National Review",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "AI Takes Another Step Toward Dystopia",
-     "url": "https://www.nationalreview.com/article/ai-takes-another-step-toward-dystopia"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Russia Is Climbing the Escalation Ladder",
-   "summary": "Will the West act before the Ukraine war expands beyond the country’s borders?",
-   "category": "World",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "National Review",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Russia Is Climbing the Escalation Ladder",
-     "url": "https://www.nationalreview.com/article/russia-is-climbing-the-escalation-ladder"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "The Incredible Vanishing Moral Crusade",
-   "summary": "It’s interesting how fiercely, indignantly promoted causes collapse the minute something more exciting comes along.",
+   "title": "NFL Week 14 featured the season’s wildest touchdown and another Broncos comeback",
+   "summary": "Fourteen weeks into the NFL season, the first team has punched its playoff ticket.",
    "category": "General",
    "leans": [
-    1
+    -1
    ],
    "span": 0,
    "n_sources": 1,
    "balance": {
-    "l": 0,
+    "l": 1,
     "c": 0,
-    "r": 1
+    "r": 0
    },
    "blindspot": null,
    "sources": [
     {
-     "name": "National Review",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "The Incredible Vanishing Moral Crusade",
-     "url": "https://www.nationalreview.com/article/the-incredible-vanishing-moral-crusade"
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "NFL Week 14 featured the season’s wildest touchdown and another Broncos comeback",
+     "url": "https://www.nbcnews.com/sports/nfl/nfl-week-14-featured-seasons-wildest-touchdown-another-broncos-comebac-rcna614437"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "Notre-Dame’s New Windows Stain the Cathedral",
-   "summary": "From Pentecost to political correctness.",
+   "title": "The 29+ best holiday gifts for sober-curious people",
+   "summary": "Shop gifts for sober-curious people, including nonalcoholic spirits, mocktail kits, cozy sleep upgrades and Swedish candy.",
    "category": "General",
    "leans": [
-    1
+    -1
    ],
    "span": 0,
    "n_sources": 1,
    "balance": {
-    "l": 0,
+    "l": 1,
     "c": 0,
-    "r": 1
+    "r": 0
    },
    "blindspot": null,
    "sources": [
     {
-     "name": "National Review",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Notre-Dame’s New Windows Stain the Cathedral",
-     "url": "https://www.nationalreview.com/article/notre-dame-s-new-windows-stain-the-cathedral"
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "The 29+ best holiday gifts for sober-curious people",
+     "url": "https://www.nbcnews.com/select/shopping/gifts-for-sober-curious-people-rcna610883"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "The World’s Greatest Crooner Returns",
-   "summary": "Frank is gone. So are Dino, Tony, Ella, and Aznavour. But Luis Miguel is still here, and he is coming back.",
-   "category": "General",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "National Review",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "The World’s Greatest Crooner Returns",
-     "url": "https://www.nationalreview.com/article/the-world-s-greatest-crooner-returns"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "The Spanish Mantilla, from Visits with the Pope to <i>RuPaul’s Drag Race</i>",
-   "summary": "New York’s Hispanic Society takes us from Goya to now, by way of the timeless, elegant, lace mantilla.",
-   "category": "General",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "National Review",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "The Spanish Mantilla, from Visits with the Pope to <i>RuPaul’s Drag Race</i>",
-     "url": "https://www.nationalreview.com/article/the-spanish-mantilla-from-visits-with-the-pope-to-rupaul-s-drag-race"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Putin presses G20 leaders to keep AI under control, especially in the military",
-   "summary": "Russian President Vladimir Putin on Monday pressed world leaders at the G20 gathering in Florida to keep \"rigorous control\" over artificial intelligence.",
-   "category": "World",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Putin presses G20 leaders to keep AI under control, especially in the military",
-     "url": "https://www.washingtontimes.com/news/2026/dec/14/putin-presses-g20-leaders-keep-ai-control-especially-military/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Brazil's Lula slams decision to exclude South Africa from G20 leaders' meeting",
-   "summary": "Brazilian President Luiz Inacio Lula da Silva on Monday criticized President Trump's decision to exclude South Africa from the G20 summit in Florida.",
-   "category": "World",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Brazil's Lula slams decision to exclude South Africa from G20 leaders' meeting",
-     "url": "https://www.washingtontimes.com/news/2026/dec/14/brazils-lula-slams-decision-exclude-south-africa-g20-leaders-meeting/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Putin defends Ukraine War at G20: 'Not an invasion'",
-   "summary": "Russian President Vladimir Putin on Monday defended Russia's invasion of Ukraine in a video address to world leaders at the G20 summit in Florida.",
-   "category": "World",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Putin defends Ukraine War at G20: 'Not an invasion'",
-     "url": "https://www.washingtontimes.com/news/2026/dec/14/putin-defends-ukraine-war-g20-not-invasion/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "The Dialogue: New Noah's Ark discovery claims divide biblical experts",
-   "summary": "Ken Ham, CEO of Answers in Genesis and founder of the Ark Encounter, joins Billy Hallowell on The Dialogue to watch and respond to media clips discussing the site, shape, location, measurements, charred wood, and carbon dating.",
-   "category": "General",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "The Dialogue: New Noah's Ark discovery claims divide biblical experts",
-     "url": "https://www.washingtontimes.com/news/2026/dec/14/dialogue-new-noahs-ark-discovery-claims-divide-biblical-experts/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "States with new Democratic governors begin pulling National Guard troops from D.C.",
-   "summary": "States that flipped their governor's mansion from Republican to Democratic have started pulling National Guard troops out of the District as new leadership cools on support for President Trump's crime-fighting mission in the nation's capital.",
-   "category": "Politics",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "States with new Democratic governors begin pulling National Guard troops from D.C.",
-     "url": "https://www.washingtontimes.com/news/2026/dec/14/states-new-democratic-governors-begin-pulling-national-guard-troops/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Nearly half of Waymo robotaxi miles were riderless, California report says",
-   "summary": "Nearly half of the miles that Google's self-driving Waymo robotaxis logged in a single month were riderless, according to a recent report.",
+   "title": "Save up to 50% on gifts from Sony, JBL, Bose and more at Amazon",
+   "summary": "Save up to 50% on tech gifts on Amazon like headphones, e-readers, speakers and more from Sony, JBL, Bose and more.",
    "category": "Tech",
    "leans": [
-    1
+    -1
    ],
    "span": 0,
    "n_sources": 1,
    "balance": {
-    "l": 0,
+    "l": 1,
     "c": 0,
-    "r": 1
+    "r": 0
    },
    "blindspot": null,
    "sources": [
     {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Nearly half of Waymo robotaxi miles were riderless, California report says",
-     "url": "https://www.washingtontimes.com/news/2026/dec/14/nearly-half-waymo-robotaxi-miles-riderless-california-report-says/"
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Save up to 50% on gifts from Sony, JBL, Bose and more at Amazon",
+     "url": "https://www.nbcnews.com/select/shopping/amazon-giftable-tech-sale-of-the-week-2026-rcna614542"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "At the G20: Xi criticizes trade 'protectionism' moments after Trump promotes tariff plan",
-   "summary": "Chinese President Xi Jinping called for \"unfettered trade\" during opening remarks at the G20 summit on Monday, delivering an implicit rebuke of President Trump's tariff-centered trade policy.",
-   "category": "Politics",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "At the G20: Xi criticizes trade 'protectionism' moments after Trump promotes tariff plan",
-     "url": "https://www.washingtontimes.com/news/2026/dec/14/g20-xi-criticizes-trade-protectionism-moments-trump-promotes-tariff/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Royal Cathay tea brand says it's done with New York after Liang subway killing",
-   "summary": "Luxury tea brand Royal Cathay says it's moving its core operations out of New York City in the wake of last month's fatal subway attack on Brooklyn chef Jie Cai \"Jacky\" Liang.",
-   "category": "Tech",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Royal Cathay tea brand says it's done with New York after Liang subway killing",
-     "url": "https://www.washingtontimes.com/news/2026/dec/14/royal-cathay-tea-brand-says-done-new-york-liang-subway-killing/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "'Tax the Rich': House Democrats' $5 trillion plan to pay for Medicaid and housing",
-   "summary": "A coalition of left-wing House Democrats is pushing a \"tax the rich\" agenda that would add a 10% tax on income above $1 million.",
-   "category": "Politics",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "'Tax the Rich': House Democrats' $5 trillion plan to pay for Medicaid and housing",
-     "url": "https://www.washingtontimes.com/news/2026/dec/14/house-democrats-roll-tax-rich-blueprint-upcoming-takeover-congress/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Trump says U.S. is in talks to ship oil to China for refining",
-   "summary": "President Trump said Monday that he hopes to strike an agreement with Chinese President Xi Jinping to ship U.S. oil to China for refining, raising the possibility of expanded energy cooperation between the world's two largest economies despite lingering trade tensions.",
-   "category": "World",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Trump says U.S. is in talks to ship oil to China for refining",
-     "url": "https://www.washingtontimes.com/news/2026/dec/14/trump-says-us-talks-ship-oil-china-refining/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Louvre is moving 'Mona Lisa' to secure area following devastating $102M jewel heist",
-   "summary": "To ease congestion, Louvre director Christophe Leribault says crowd management is what's driving the \"Mona Lisa\" move to a new underground wing by 2032.",
+   "title": "How to wash fleece bedding and clothing the right way, according to an expert",
+   "summary": "I spoke to laundry experts to learn how to properly clean fleece bedding and clothing without ruining them. Plus, I found the best products to help you do it.",
    "category": "General",
    "leans": [
-    2
+    -1
    ],
    "span": 0,
    "n_sources": 1,
    "balance": {
-    "l": 0,
+    "l": 1,
     "c": 0,
-    "r": 1
+    "r": 0
    },
    "blindspot": null,
    "sources": [
     {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "Louvre is moving 'Mona Lisa' to secure area following devastating $102M jewel heist",
-     "url": "https://www.foxnews.com/travel/louvre-moving-mona-lisa-secure-area-following-devastating-102m-jewel-heist"
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "How to wash fleece bedding and clothing the right way, according to an expert",
+     "url": "https://www.nbcnews.com/select/shopping/how-to-clean-fleece-bedding-clothing-rcna614503"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "African refugees in Burlington, Vermont face possible deportation over charges involving girls as young as 12",
-   "summary": "DHS and USCIS are probing how five men accused of sexual assaults on Vermont girls were vetted before entering the United States as refugee children.",
-   "category": "World",
-   "leans": [
-    2
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "African refugees in Burlington, Vermont face possible deportation over charges involving girls as young as 12",
-     "url": "https://www.foxnews.com/us/african-refugees-burlington-vermont-face-possible-deportation-charges-involving-girls-young-12"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "EXCLUSIVE: Inside the push to win Trump’s backing for the next UN chief",
-   "summary": "Sources say Rebeca Grynspan's backers are taking her United Nations secretary-general bid straight to President Donald Trump at his Miami G20 summit.",
-   "category": "World",
-   "leans": [
-    2
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "EXCLUSIVE: Inside the push to win Trump’s backing for the next UN chief",
-     "url": "https://www.foxnews.com/world/exclusive-inside-push-win-trumps-backing-next-un-chief"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Two bucks tear up golf course in what has been labeled the best buck fight of the year",
-   "summary": "The \"Best Buck Fight of 2026\" nominee shows two bucks cracking antlers in a full-blown brawl on a golf course in Buffalo, New York, tearing up the turf.",
+   "title": "Maps and charts show record number of measles cases in U.S. this year",
+   "summary": "CBS News has been tracking a record number of measles cases and outbreaks around the country in 2026. The majority of cases are among those who haven't been vaccinated.",
    "category": "General",
    "leans": [
-    2
+    -1
    ],
    "span": 0,
    "n_sources": 1,
    "balance": {
-    "l": 0,
+    "l": 1,
     "c": 0,
-    "r": 1
+    "r": 0
    },
    "blindspot": null,
    "sources": [
     {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "Two bucks tear up golf course in what has been labeled the best buck fight of the year",
-     "url": "https://www.foxnews.com/outkick-sports/two-bucks-tear-up-golf-course-best-buck-fight-year"
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Maps and charts show record number of measles cases in U.S. this year",
+     "url": "https://www.cbsnews.com/news/measles-outbreak-us-map-2026/"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "Pelosi downplays socialist wing's influence in new Congress, says Democrats 'not beholden to that'",
-   "summary": "Nancy Pelosi says Democrats are not \"beholden\" to the DSA wing, noting 15 members of the group among 260 House Democrats as she prepares to retire.",
-   "category": "Politics",
+   "title": "What the new hemp ban means for THC-infused products",
+   "summary": "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products.",
+   "category": "Economy",
    "leans": [
-    2
+    -1
    ],
    "span": 0,
    "n_sources": 1,
    "balance": {
-    "l": 0,
+    "l": 1,
     "c": 0,
-    "r": 1
+    "r": 0
    },
    "blindspot": null,
    "sources": [
     {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "Pelosi downplays socialist wing's influence in new Congress, says Democrats 'not beholden to that'",
-     "url": "https://www.foxnews.com/media/pelosi-downplays-socialist-wing-influence-new-congress-democrats-not-beholden"
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "What the new hemp ban means for THC-infused products",
+     "url": "https://www.cbsnews.com/news/hemp-ban-thc-products-farm-bill-loophole/"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "DeSantis gives clear answer on possible 2030 campaign",
-   "summary": "Outgoing Florida Gov. Ron DeSantis shut down a 2030 Senate run against Sen. Rick Scott with a Sherman quote, but he's keeping a 2028 White House bid open.",
-   "category": "Politics",
+   "title": "Entire police force resigns after bodycam shows woman's arrest",
+   "summary": "Disturbing body camera footage of a traffic stop in Oklahoma led a rural town's police force to resign after the video showed an officer pepper-spraying and tasering a 70-year-old woman.",
+   "category": "General",
    "leans": [
-    2
+    -1
    ],
    "span": 0,
    "n_sources": 1,
    "balance": {
-    "l": 0,
+    "l": 1,
     "c": 0,
-    "r": 1
+    "r": 0
    },
    "blindspot": null,
    "sources": [
     {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "DeSantis gives clear answer on possible 2030 campaign",
-     "url": "https://www.foxnews.com/politics/desantis-gives-clear-answer-possible-2030-campaign"
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Entire police force resigns after bodycam shows woman's arrest",
+     "url": "https://www.cbsnews.com/news/body-cam-footage-traffic-stop-ends-oklahoma-town-police-force-resigning/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "What to know as G20 summit kicks off at Trump's Doral resort",
+   "summary": "President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a \"fairly unscripted meeting.\"",
+   "category": "Politics",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "What to know as G20 summit kicks off at Trump's Doral resort",
+     "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Canadian pilot who dropped leaflets in Cuba arrested on unrelated charges",
+   "summary": "The Canadian pilot who dropped leaflets in Cuba promoting free speech and free elections was arrested in South Florida on unrelated charges. CBS News' Jared Ochacher has more.",
+   "category": "Politics",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Canadian pilot who dropped leaflets in Cuba arrested on unrelated charges",
+     "url": "https://www.cbsnews.com/video/canadian-pilot-who-dropped-leaflets-in-cuba-arrested/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "SpaceX shares are hitting kids' Trump Accounts. Here's what to know.",
+   "summary": "SpaceX shares gifted by SpaceX executive Gwynne Shotwell are starting to hit kids' Trump Accounts. Here's when the other two shares will arrive.",
+   "category": "Politics",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "SpaceX shares are hitting kids' Trump Accounts. Here's what to know.",
+     "url": "https://www.cbsnews.com/news/spacex-shares-deposited-trump-accounts/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Notable Deaths in 2026",
+   "summary": "A look back at the esteemed personalities who've left us this year, who'd touched us with their innovation, creativity and humanity.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Notable Deaths in 2026",
+     "url": "https://www.cbsnews.com/pictures/notable-deaths-in-2026/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Trump touts U.S. economic success during G20 opening remarks",
+   "summary": "President Trump delivered opening remarks at the G20 summit, where he touted U.S. economic success. This comes as world leaders grapple with Mr. Trump's policies and the impact of several conflicts around the world.",
+   "category": "Politics",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump touts U.S. economic success during G20 opening remarks",
+     "url": "https://www.cbsnews.com/video/trump-touts-us-economic-success-during-g20-opening-remarks/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "LIVE:  ABC News Live",
+   "summary": "24/7 coverage of breaking news and live events",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "LIVE:  ABC News Live",
+     "url": "https://abcnews.com/video/41463246/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Massachusetts court blocks Kalshi from offering sports betting in the state",
+   "summary": "Massachusetts' highest court has blocked Kalshi from offering sports betting in the state, deciding the prediction market is skirting regulations.",
+   "category": "Economy",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Massachusetts court blocks Kalshi from offering sports betting in the state",
+     "url": "https://abcnews.com/US/massachusetts-court-blocks-kalshi-offering-sports-betting-state/story?id=138913306"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "WATCH:  Legal analyst on use of force in Oklahoma traffic stop",
+   "summary": "ABC News legal contributor Bernarda Villalona breaks down the possible charges officers could face in cases of excessive use of force.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "WATCH:  Legal analyst on use of force in Oklahoma traffic stop",
+     "url": "https://abcnews.com/video/138915015/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "WATCH:  Small plane flips over during emergency beach landing",
+   "summary": "Witnesses are speaking out after a small plane made an emergency landing on Flagler Beach in Florida, flipped over and was caught on camera.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "WATCH:  Small plane flips over during emergency beach landing",
+     "url": "https://abcnews.com/video/138901882/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "WATCH:  Teen students build prosthetic limbs for athletes",
+   "summary": "A group of high school students from across the U.S. worked together to give an amazing gift to athletes at the Amputee Football World Cup.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "WATCH:  Teen students build prosthetic limbs for athletes",
+     "url": "https://abcnews.com/video/138900407/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "WATCH:  Teens’ use of energy drinks continues to rise",
+   "summary": "ABC News' Dr. Tara Narula breaks down the findings of a new report and what parents need to know.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "WATCH:  Teens’ use of energy drinks continues to rise",
+     "url": "https://abcnews.com/video/138902267/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "WATCH:  New survey shows more than 50% of Americans find the holiday season stressful",
+   "summary": "ABC News' Bethany Braun-Silva discusses how families can ease the stress and better manage the mental load during the holidays.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "WATCH:  New survey shows more than 50% of Americans find the holiday season stressful",
+     "url": "https://abcnews.com/video/138886516/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "WATCH:  A sweet mall encounter between 2 strangers goes viral",
+   "summary": "ABC News' Will Ganss shares how a chance encounter led a young girl to learn a powerful message about beauty.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "WATCH:  A sweet mall encounter between 2 strangers goes viral",
+     "url": "https://abcnews.com/video/138870017/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "WATCH:  Bringing millennial nostalgia back to life",
+   "summary": "Digital content creator Melissa Kristin has used millennial nostalgia viral comedy sketches to rack up millions of views online.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "WATCH:  Bringing millennial nostalgia back to life",
+     "url": "https://abcnews.com/video/138873830/"
     }
    ],
    "factchecks": [],
@@ -1677,329 +1800,109 @@
  ],
  "blindspots": [
   {
-   "title": "Melania Trump announces nuclear science education initiative at G20 summit",
-   "summary": "First lady Melania Trump announced on Monday the launch of a three-year program aimed at providing students around the globe access to nuclear science educational resources and technologies. The so-called “Atoms for the Next Generation” initiative will be stood up in partnership ",
-   "category": "Politics",
+   "title": "Milwaukee Mosque Shooting Follows a Year of Islamophobia by Public Officials",
+   "summary": "On Friday, a white 19-year-old wearing ballistic armor with a swastika on his chest opened fire outside the Islamic Dawah Center, north of Milwaukee, Wisconsin. As 150 people sheltered inside, he began firing his weapon, livestreaming all the while. He shot and killed 21-year-old",
+   "category": "General",
    "leans": [
-    1,
-    2
+    -2,
+    -1
    ],
    "span": 1,
    "n_sources": 2,
    "balance": {
-    "l": 0,
+    "l": 2,
     "c": 0,
-    "r": 2
+    "r": 0
    },
-   "blindspot": "left",
+   "blindspot": "right",
    "sources": [
     {
-     "name": "Washington Examiner",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Melania Trump announces nuclear science education initiative at G20 summit",
-     "url": "https://www.washingtonexaminer.com/news/white-house/4833589/melania-trump-announces-nuclear-science-education-initiative-at-g20-use-technology-morally/"
+     "name": "Mother Jones",
+     "lean": -2,
+     "label": "Left",
+     "title": "Milwaukee Mosque Shooting Follows a Year of Islamophobia by Public Officials",
+     "url": "https://www.motherjones.com/politics/2026/12/milwaukee-islamic-dawah-center-mosque-shooting-islamophobia-trump-cruz-reitz-loomer-lang-dangerous-rhetoric/"
     },
     {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "FIRST ON FOX: Melania Trump unveils global nuclear education initiative with goal of reaching 1M students",
-     "url": "https://www.foxnews.com/politics/melania-trump-unveils-global-nuclear-education-initiative-goal-reaching-1m-students"
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Father remembers son killed in Milwaukee mosque shooting",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6077427/father-remembers-son-killed-in-milwaukee-mosque-shooting"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "Billionaire Warren Buffett's will sets aside money for all the longtime employees at his HQ",
-   "summary": "Warren Buffett's will spells out that his wife will receive $100 million and his three kids will each get $20 million, but the billionaire also set aside money for all the longtime employees at Berkshire Hathaway headquarters.",
-   "category": "World",
+   "title": "Judge Sends Trump’s DC Golf Plans Out of Bounds",
+   "summary": "Last month, President Donald Trump’s administration attempted to close DC’s beloved 330-acre East Potomac Park indefinitely to make way for Trump’s championship golf course construction. It also shut down the municipal golf course that had operated on the site for more than a cen",
+   "category": "Politics",
    "leans": [
-    1,
-    2
+    -2,
+    -1
    ],
    "span": 1,
    "n_sources": 2,
    "balance": {
-    "l": 0,
+    "l": 2,
     "c": 0,
-    "r": 2
+    "r": 0
    },
-   "blindspot": "left",
+   "blindspot": "right",
    "sources": [
     {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Billionaire Warren Buffett's will sets aside money for all the longtime employees at his HQ",
-     "url": "https://www.washingtontimes.com/news/2026/dec/14/billionaire-warren-buffetts-sets-aside-money-longtime-employees/"
+     "name": "Mother Jones",
+     "lean": -2,
+     "label": "Left",
+     "title": "Judge Sends Trump’s DC Golf Plans Out of Bounds",
+     "url": "https://www.motherjones.com/politics/2026/12/judge-sends-trumps-dc-golf-plans-out-of-bounds/"
     },
     {
-     "name": "Newsmax",
-     "lean": 2,
-     "label": "Right",
-     "title": "Warren Buffett's Will Sets Aside Money for Longtime Employees",
-     "url": "https://www.newsmax.com/newsfront/warren-buffett-will-employees/2026/12/14/id/1279478"
+     "name": "Time",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Judge Blocks Trump’s Plans for D.C. Golf Course, Orders Its Operations Restored",
+     "url": "https://time.com/article/2026/12/13/judge-blocks-trump-s-plans-for-d-c-golf-course-orders-operations-restored/"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "Teen Thug Enters Plea In Brutal Killing Of Jacky Liang",
-   "summary": "Naizaya Gaddist, the 17-year-old accused in the brutal killing of immigrant chef Jacky Liang, pleaded not guilty to murder charges in Kings County Supreme Court in Brooklyn on Monday. Gaddist was charged as an adult and faces first-degree manslaughter and assault charges in addit",
-   "category": "World",
-   "leans": [
-    2
-   ],
-   "span": 0,
-   "n_sources": 3,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 3
-   },
-   "blindspot": "left",
-   "sources": [
-    {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "Is an Asian inflection point finally here after Jacky Liang's killing?",
-     "url": "https://www.foxnews.com/opinion/asian-inflection-point-finally-here-after-jacky-liang-killing"
-    },
-    {
-     "name": "The Daily Wire",
-     "lean": 2,
-     "label": "Right",
-     "title": "Teen Thug Enters Plea In Brutal Killing Of Jacky Liang",
-     "url": "https://www.dailywire.com/news/teen-thug-enters-plea-in-brutal-killing-of-jacky-liang"
-    },
-    {
-     "name": "The Federalist",
-     "lean": 2,
-     "label": "Right",
-     "title": "Hey, Democrats. You Voted For The Senseless Killing Of Jacky Liang",
-     "url": "https://thefederalist.com/2026/12/11/hey-democrats-you-voted-for-the-senseless-killing-of-jacky-liang/?utm_source=rss&utm_medium=rss&utm_campaign=hey-democrats-you-voted-for-the-senseless-killing-of-jacky-liang"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Trump floats veto of annual defense act over Democratic guardrails on Iran war",
-   "summary": "President Donald Trump hinted that he may veto the National Defense Authorization Act if the final bill limits his capabilities in the Iran war. Democrats have pushed to curb the Trump administration’s ability to go on offense against Iran as part of their end-of-year defense fun",
-   "category": "World",
-   "leans": [
-    1
-   ],
-   "span": 0,
-   "n_sources": 2,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 2
-   },
-   "blindspot": "left",
-   "sources": [
-    {
-     "name": "Washington Examiner",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Trump floats veto of annual defense act over Democratic guardrails on Iran war",
-     "url": "https://www.washingtonexaminer.com/policy/defense/4833391/trump-floats-veto-ndaa-guardrails-iran-war/"
-    },
-    {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Trump threatens to veto defense bill if it restricts offensive operations against Iran",
-     "url": "https://www.washingtontimes.com/news/2026/dec/14/trump-threatens-veto-defense-bill-restricts-offensive-operations-iran/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "James Talarico Claims ICE Would Lock Up Baby Jesus And Adds To His Greatest Hits On God",
-   "summary": "Sen.-elect James Talarico (D-TX) invoked the birth of Jesus to attack the Trump administration’s immigration enforcement policies, claiming that federal agents would arrest Joseph, detain Mary, and lock the infant Jesus in a Texas detention center if the Holy Family arrived in Am",
+   "title": "Democrats pick Philadelphia to host the party's 2028 national convention",
+   "summary": "Republicans had previously announced their party's 2028 national convention will be in Houston.",
    "category": "Politics",
    "leans": [
-    2
+    -1
    ],
    "span": 0,
    "n_sources": 2,
    "balance": {
-    "l": 0,
+    "l": 2,
     "c": 0,
-    "r": 2
+    "r": 0
    },
-   "blindspot": "left",
+   "blindspot": "right",
    "sources": [
     {
-     "name": "The Daily Wire",
-     "lean": 2,
-     "label": "Right",
-     "title": "James Talarico Claims ICE Would Lock Up Baby Jesus And Adds To His Greatest Hits On God",
-     "url": "https://www.dailywire.com/news/james-talarico-claims-ice-would-lock-up-baby-jesus-and-adds-to-his-greatest-hits-on-god"
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Democrats pick Philadelphia to host the party's 2028 national convention",
+     "url": "https://www.pbs.org/newshour/politics/democrats-pick-philadelphia-to-host-the-partys-2028-national-convention"
     },
     {
-     "name": "Newsmax",
-     "lean": 2,
-     "label": "Right",
-     "title": "Talarico Ripped Over Jesus, ICE Detention Claims",
-     "url": "https://www.newsmax.com/newsfront/james-talarico-jesus-holy-family/2026/12/14/id/1279474"
+     "name": "Politico",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "DNC picks Philadelphia for 2028 convention",
+     "url": "https://www.politico.com/news/2026/12/13/democratic-2028-convention-philadelphia-dnc-01209114"
     }
    ],
    "factchecks": [],
    "videos": []
   }
  ],
- "factchecks": [
-  {
-   "org": "Snopes",
-   "title": "Does James Lankford have 'bomb' decorated like Christmas tree in Senate office?",
-   "link": "https://www.snopes.com/fact-check/senator-lankford-christmas-bomb/",
-   "summary": "The \"bomb,\" which is actually a replica made of scrap metal, has decorated the Oklahoma Republican's front office since August."
-  },
-  {
-   "org": "Snopes",
-   "title": "Does image show real barbed wire fence around White House? Here's the truth",
-   "link": "https://www.snopes.com/fact-check/white-house-barbed-wire-fence/",
-   "summary": "While visitors to the White House might encounter additional fencing over the next few weeks, this particular image needs a fact check."
-  },
-  {
-   "org": "Snopes",
-   "title": "Gates Foundation backed research on ticks, but not ones that cause meat allergy",
-   "link": "https://www.snopes.com/fact-check/gates-foundation-ticks-research/",
-   "summary": "The Asian blue tick and the lone star tick are different types of tick, and only one spreads alpha-gal syndrome."
-  },
-  {
-   "org": "Snopes",
-   "title": "Are Trump's businesses seeking foreign workers this season? What records show",
-   "link": "https://www.snopes.com/fact-check/trump-foreign-workers/",
-   "summary": "We reviewed two different Department of Labor databases to examine the claim."
-  },
-  {
-   "org": "Snopes",
-   "title": "Did Margot Robbie use 'Barbie' earnings to buy coffee shop, make it free cafe for people in need?",
-   "link": "https://www.snopes.com/fact-check/margot-robbie-coffee-shop-cafe/",
-   "summary": "People claimed the actor spent more than $2 million to keep the venue open."
-  },
-  {
-   "org": "Snopes",
-   "title": "Jeffrey Epstein isn't walking around Tel Aviv, despite purported images",
-   "link": "https://www.snopes.com/fact-check/epstein-tel-aviv-fake/",
-   "summary": "The digitally altered images first circulated on social media in early 2026."
-  },
-  {
-   "org": "Snopes",
-   "title": "Alleged Blue Cross Blue Shield warning about new 'deadly' COVID variant is a hoax",
-   "link": "https://www.snopes.com/fact-check/blue-cross-blue-shield-new-covid-19-variant/",
-   "summary": "Versions of the sham message have been attributed to various health authorities over the years."
-  },
-  {
-   "org": "Snopes",
-   "title": "26 surprisingly real things Trump said or posted in 2026",
-   "link": "https://www.snopes.com/collections/real-trump-quotes-posts-2026/",
-   "summary": "Here are some unexpected things the U.S. president said or posted in 2026, from AI images of himself to quotes about Iran."
-  },
-  {
-   "org": "Snopes",
-   "title": "Can Nature's Own bread work as a sponge? We put claim to the test",
-   "link": "https://www.snopes.com/fact-check/natures-own-bread-sponge/",
-   "summary": "We tried to clean a mug with four types of bread to determine if the rumor was stale or not."
-  },
-  {
-   "org": "Snopes",
-   "title": "5 claims about measles, debunked",
-   "link": "https://www.snopes.com/collections/5-claims-about-measles-debunked/",
-   "summary": "We took a look back at misinformation about the virus, including false claims about measles outbreaks and the contents of the MMR vaccine."
-  },
-  {
-   "org": "Snopes",
-   "title": "Sudafed: How to pick the kind that works",
-   "link": "https://www.snopes.com/fact-check/sudafed-pe-ineffective/",
-   "summary": "The FDA proposed removing the phenylephrine (PE) brand of Sudafed from shelves in 2024 after an agency review found it didn't function as advertised."
-  },
-  {
-   "org": "Snopes",
-   "title": "Mike Johnson Grindr account rumors resurface after apparent phone number leak",
-   "link": "https://www.snopes.com/news/2026/12/11/mike-johnson-grindr-phone/",
-   "summary": "We tried to sign up for Grindr using the number to see if it was already in use."
-  },
-  {
-   "org": "FactCheck.org",
-   "title": "CDC Director Wrongly Suggests Lawsuit Prevents Vaccine Promotion, Website Update",
-   "link": "https://www.factcheck.org/2026/12/cdc-director-wrongly-suggests-lawsuit-prevents-vaccine-promotion-website-update/",
-   "summary": "Centers for Disease Control and Prevention Director Dr. Erica Schwartz has indicated that a lawsuit brought by the American Academy of Pediatrics and other medical groups prevents her from promoting vaccines or updating the agency’s vaccine finder website. Legal experts say that’"
-  },
-  {
-   "org": "FactCheck.org",
-   "title": "Medicaid Work Requirements Are Coming Soon. Here’s What to Know",
-   "link": "https://www.factcheck.org/2026/12/medicaid-work-requirements-are-coming-soon-heres-what-to-know/",
-   "summary": "Starting in 2027, millions of Medicaid enrollees will need to meet new work requirements. Here’s a quick guide to the new requirements, whom they affect and when they take effect. The post Medicaid Work Requirements Are Coming Soon. Here’s What to Know appeared first on FactCheck"
-  },
-  {
-   "org": "FactCheck.org",
-   "title": "Trump Offers No Evidence to Support His Claims of ‘Fake’ GDP Figures",
-   "link": "https://www.factcheck.org/2026/12/trump-offers-no-evidence-to-support-his-claims-of-fake-gdp-figures/",
-   "summary": "In late November, the Bureau of Economic Analysis revised its estimate of annualized economic growth for the third quarter of 2026 from 3.4% to 4.3%. After the revision was announced, President Donald Trump began claiming without evidence that the initial 3.4% estimate published "
-  },
-  {
-   "org": "FactCheck.org",
-   "title": "Trump Incorrectly Claims ‘Extreme’ Climate Science Was ‘Debunked’",
-   "link": "https://www.factcheck.org/2026/12/trump-incorrectly-claims-extreme-climate-science-was-debunked/",
-   "summary": "Following failed climate talks, President Donald Trump falsely said in a social media post that a United Nations climate group had “debunked, withdrawn, and taken down” prior climate science. That did not happen. As he did in May, Trump is most likely distorting an updated set of"
-  },
-  {
-   "org": "FactCheck.org",
-   "title": "With Measles No Longer Eliminated, Politicians Point Fingers",
-   "link": "https://www.factcheck.org/2026/11/with-measles-no-longer-eliminated-politicians-point-fingers/",
-   "summary": "With the U.S. losing its measles elimination status, some Democrats are placing blame on Health and Human Services Secretary Robert F. Kennedy Jr. or the current administration. Federal officials, meanwhile, are pointing to other factors, such as the COVID-19 pandemic. Many exper"
-  },
-  {
-   "org": "FactCheck.org",
-   "title": "Trump Officials Overstate Role in Drug-Death Decline",
-   "link": "https://www.factcheck.org/2026/11/trump-officials-overstate-role-in-drug-death-decline/",
-   "summary": "Trump administration officials, and the president himself, have taken credit for a decline in fatal overdoses, citing a \"sealed\" or \"secure\" border and actions against cartels, including airstrikes on alleged drug boats. But overdose deaths were already falling when Trump took of"
-  },
-  {
-   "org": "FactCheck.org",
-   "title": "FactChecking Trump’s Auto Plants Claims",
-   "link": "https://www.factcheck.org/2026/11/factchecking-trumps-auto-plants-claims/",
-   "summary": "In declaring his high tariffs on imported vehicles a success, President Donald Trump often makes false and unsubstantiated claims about auto manufacturing plants in the United States. The post FactChecking Trump’s Auto Plants Claims appeared first on FactCheck.org ."
-  },
-  {
-   "org": "FactCheck.org",
-   "title": "Trump’s Misguided Claim That ‘They’ Waited to Lower Gas Prices Until After the Midterms",
-   "link": "https://www.factcheck.org/2026/11/trumps-misguided-claim-that-they-waited-to-lower-gas-prices-until-after-the-midterms/",
-   "summary": "Gasoline prices have been trending downward, dropping about 75 cents per gallon since Sept. 24, though prices are still about 69 cents higher than this time a year ago. In a social media post on Nov. 17, President Donald Trump wrongly suggested there was a political motivation be"
-  },
-  {
-   "org": "FactCheck.org",
-   "title": "Former Trump Administration Health Adviser Misleads About mRNA Flu Vaccine",
-   "link": "https://www.factcheck.org/2026/11/former-trump-administration-health-adviser-misleads-about-mrna-flu-vaccine/",
-   "summary": "Former Health and Human Services Department adviser Calley Means has misleadingly suggested that the new mRNA influenza vaccine from Moderna isn’t safe and doesn’t work well. Less is known about it because it is a new vaccine, but trial data suggest it works better than standard "
-  },
-  {
-   "org": "FactCheck.org",
-   "title": "Trump Makes False and Misleading Claims About Funding for HBCUs",
-   "link": "https://www.factcheck.org/2026/11/trump-makes-false-and-misleading-claims-about-funding-for-hbcus/",
-   "summary": "President Donald Trump falsely claimed that former Presidents Barack Obama and Joe Biden “did nothing” in terms of funding for historically Black colleges and universities that Trump said he “saved” from bankruptcy. The post Trump Makes False and Misleading Claims About Funding f"
-  },
-  {
-   "org": "Full Fact",
-   "title": "Clip of refugee saying ‘I’m here for my money and my free house’ has been altered",
-   "link": "https://fullfact.org/immigration/video-refugee-money-free-house-altered/",
-   "summary": "A video of a Sudanese refugee in Tunisia has been edited to make it seem like he is speaking in English about getting money and a free house."
-  },
-  {
-   "org": "Full Fact",
-   "title": "Clip of Syrian refugee winning Pride of Britain award is from 2021",
-   "link": "https://fullfact.org/culture-and-society/clip-syrian-refugee-pride-of-britain-award-miscaptioned/",
-   "summary": "A Facebook video claiming to show an asylum seeker winning a 2026 Pride of Britain award is from 2021."
-  }
- ]
+ "factchecks": []
 }
