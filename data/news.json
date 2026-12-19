@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T22:00:56Z",
- "generated_human": "Dec 19, 2026 · 22:00 UTC",
+ "generated": "2026-12-19T23:00:33Z",
+ "generated_human": "Dec 19, 2026 · 23:00 UTC",
  "sources": [
   {
    "name": "NPR",
@@ -32,6 +32,13 @@
   },
   {
    "name": "ABC News",
+   "lean": -1,
+   "label": "Lean Left",
+   "fact": "High",
+   "count": 12
+  },
+  {
+   "name": "PBS NewsHour",
    "lean": -1,
    "label": "Lean Left",
    "fact": "High",
@@ -199,12 +206,24 @@
    "count": 12
   }
  ],
- "n_articles": 322,
+ "n_articles": 334,
  "n_videos": 140,
  "trending": [
   {
    "term": "trump",
-   "n": 18
+   "n": 20
+  },
+  {
+   "term": "court",
+   "n": 10
+  },
+  {
+   "term": "three",
+   "n": 10
+  },
+  {
+   "term": "christmas",
+   "n": 10
   },
   {
    "term": "time",
@@ -215,59 +234,135 @@
    "n": 9
   },
   {
-   "term": "three",
+   "term": "vance",
    "n": 9
   },
   {
-   "term": "epstein",
+   "term": "supreme",
    "n": 8
+  },
+  {
+   "term": "israel",
+   "n": 8
+  },
+  {
+   "term": "epstein",
+   "n": 7
   },
   {
    "term": "america",
-   "n": 8
+   "n": 7
   },
   {
    "term": "dune",
-   "n": 8
-  },
-  {
-   "term": "christmas",
-   "n": 8
+   "n": 7
   },
   {
    "term": "part",
    "n": 7
   },
   {
-   "term": "vance",
-   "n": 7
-  },
-  {
-   "term": "democrats",
-   "n": 7
-  },
-  {
-   "term": "israel",
-   "n": 7
+   "term": "holiday",
+   "n": 6
   },
   {
    "term": "make",
    "n": 6
   },
   {
-   "term": "court",
-   "n": 6
-  },
-  {
-   "term": "russia",
-   "n": 6
-  },
-  {
-   "term": "senate",
+   "term": "republicans",
    "n": 6
   }
  ],
  "videos": [
+  {
+   "videoId": "XvDA_5r0ny0",
+   "title": "Police cadet rescues dog from icy lake",
+   "thumb": "https://i.ytimg.com/vi/XvDA_5r0ny0/hqdefault.jpg",
+   "channel": "ABC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "woiz8gT5pP4",
+   "title": "Homebuyers face affordability challenges as prices and mortgage rates rise",
+   "thumb": "https://i.ytimg.com/vi/woiz8gT5pP4/hqdefault.jpg",
+   "channel": "ABC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "_XKkozP9oro",
+   "title": "France deploys 70,000 police as protesters rally over education funding and cost of living",
+   "thumb": "https://i.ytimg.com/vi/_XKkozP9oro/hqdefault.jpg",
+   "channel": "Al Jazeera",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "svKa9lec1Vw",
+   "title": "Watch: Mike Waltz talks Trump administration's plans in Cuba",
+   "thumb": "https://i.ytimg.com/vi/svKa9lec1Vw/hqdefault.jpg",
+   "channel": "CBS News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "8SG8wttZY3Y",
+   "title": "JD Vance heckled by attendees during speech at Turning Point USA's 2026 AmericaFest",
+   "thumb": "https://i.ytimg.com/vi/8SG8wttZY3Y/hqdefault.jpg",
+   "channel": "CNN",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "0lcMBS9AtZk",
+   "title": "Two men carry 130-pound cross to Times Square",
+   "thumb": "https://i.ytimg.com/vi/0lcMBS9AtZk/hqdefault.jpg",
+   "channel": "Fox News",
+   "lean": 2,
+   "label": "Right"
+  },
+  {
+   "videoId": "3DJG36VgRjc",
+   "title": "France deploys 70,000 police as cost-of-living protests return | DW News",
+   "thumb": "https://i.ytimg.com/vi/3DJG36VgRjc/hqdefault.jpg",
+   "channel": "DW News",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "1qy36LBKfys",
+   "title": "Sir Ranulph Fiennes's stepson 'elated and validated' after court ruling",
+   "thumb": "https://i.ytimg.com/vi/1qy36LBKfys/hqdefault.jpg",
+   "channel": "Sky News",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "5k4THMIqi5M",
+   "title": "LIVE: ABC News Live - Saturday, December 19",
+   "thumb": "https://i.ytimg.com/vi/5k4THMIqi5M/hqdefault.jpg",
+   "channel": "ABC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "H-fGXWRaxJ8",
+   "title": "Vice president spars with hecklers: ‘Speak for yourself’",
+   "thumb": "https://i.ytimg.com/vi/H-fGXWRaxJ8/hqdefault.jpg",
+   "channel": "Fox News",
+   "lean": 2,
+   "label": "Right"
+  },
+  {
+   "videoId": "mKm-AeMoNEQ",
+   "title": "Protesters heckle Vice President JD Vance during speech at TPUSA’s AmericaFest",
+   "thumb": "https://i.ytimg.com/vi/mKm-AeMoNEQ/hqdefault.jpg",
+   "channel": "Fox News",
+   "lean": 2,
+   "label": "Right"
+  },
   {
    "videoId": "RBBSIoKyqYw",
    "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
@@ -301,100 +396,12 @@
    "label": "Center"
   },
   {
-   "videoId": "THJfHF7hvy8",
-   "title": "Republican Sen. Joni Ernst says GOP ‘got what we deserved’ in midterms",
-   "thumb": "https://i.ytimg.com/vi/THJfHF7hvy8/hqdefault.jpg",
-   "channel": "CNN",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
    "videoId": "ynejeXPWK6U",
    "title": "Trump teases regime change as Pentagon reportedly plans Cuba operation",
    "thumb": "https://i.ytimg.com/vi/ynejeXPWK6U/hqdefault.jpg",
    "channel": "CNN",
    "lean": -1,
    "label": "Lean Left"
-  },
-  {
-   "videoId": "B9ImZR-mPFM",
-   "title": "WATCH: JD Vance speaks at Turning Point USA's AmericaFest in Phoenix",
-   "thumb": "https://i.ytimg.com/vi/B9ImZR-mPFM/hqdefault.jpg",
-   "channel": "Fox News",
-   "lean": 2,
-   "label": "Right"
-  },
-  {
-   "videoId": "jtDgqVUIGII",
-   "title": "WATCH: Vice President JD Vance delivers remarks at TPUSA’s AmericaFest",
-   "thumb": "https://i.ytimg.com/vi/jtDgqVUIGII/hqdefault.jpg",
-   "channel": "Fox News",
-   "lean": 2,
-   "label": "Right"
-  },
-  {
-   "videoId": "9VQ8lviCb9U",
-   "title": "How Diane Rehm wants doctors to view ‘do no harm’",
-   "thumb": "https://i.ytimg.com/vi/9VQ8lviCb9U/hqdefault.jpg",
-   "channel": "PBS NewsHour",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "PI3myfpl4TU",
-   "title": "Luigi Mangione sentenced to prison, rejects portrayal as a hero | DW News",
-   "thumb": "https://i.ytimg.com/vi/PI3myfpl4TU/hqdefault.jpg",
-   "channel": "DW News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "pvhUZx3D_gQ",
-   "title": "How do young conservatives feel about Vance for president?",
-   "thumb": "https://i.ytimg.com/vi/pvhUZx3D_gQ/hqdefault.jpg",
-   "channel": "CNN",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "GihodAH2tNM",
-   "title": "Romania blames Russia for drone attacks | DW News",
-   "thumb": "https://i.ytimg.com/vi/GihodAH2tNM/hqdefault.jpg",
-   "channel": "DW News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "MqG3leKb_kc",
-   "title": "Santa hangs out with alligators in Florida",
-   "thumb": "https://i.ytimg.com/vi/MqG3leKb_kc/hqdefault.jpg",
-   "channel": "ABC News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "uyNQaf6VF30",
-   "title": "Bangladesh protests: Sheikh Hasina's supporters clash with security forces",
-   "thumb": "https://i.ytimg.com/vi/uyNQaf6VF30/hqdefault.jpg",
-   "channel": "Al Jazeera",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "pf6kRjcNMHk",
-   "title": "Israel imposes sweeping movement restrictions across West Bank",
-   "thumb": "https://i.ytimg.com/vi/pf6kRjcNMHk/hqdefault.jpg",
-   "channel": "Al Jazeera",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "Un8KiUeTOpI",
-   "title": "WATCH: Turning Point USA hosts the third day of its annual AmericaFest",
-   "thumb": "https://i.ytimg.com/vi/Un8KiUeTOpI/hqdefault.jpg",
-   "channel": "Fox News",
-   "lean": 2,
-   "label": "Right"
   }
  ],
  "stories": [
@@ -410,10 +417,10 @@
     2
    ],
    "span": 4,
-   "n_sources": 8,
+   "n_sources": 7,
    "balance": {
     "l": 3,
-    "c": 2,
+    "c": 1,
     "r": 3
    },
    "blindspot": null,
@@ -447,13 +454,6 @@
      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
     },
     {
-     "name": "Al Jazeera",
-     "lean": 0,
-     "label": "Center",
-     "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
-     "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss"
-    },
-    {
      "name": "Washington Examiner",
      "lean": 1,
      "label": "Lean Right",
@@ -479,83 +479,115 @@
    "videos": []
   },
   {
-   "title": "Congress Overrides Trump’s Veto of Epstein Files Bill",
-   "summary": "For the first time since 1931, a Republican-controlled Congress has overruled a veto by a Republican president, delivering a remarkable rebuke to Donald Trump and making the Epstein Files Transparency Act II the law of the land. Late Wednesday night, Trump vetoed a bill allowing ",
+   "title": "The Supreme Court is wasting its time on Donald Trump’s personal legal problems",
+   "summary": "On Wednesday, the Supreme Court issued a rare midweek order announcing that they will hear United States v. Carroll — a case arising out of writer E. Jean Carroll’s sexual assault accusation against Donald Trump. The case before the Court is one of two lawsuits Carroll filed agai",
    "category": "Politics",
    "leans": [
     -2,
-    -1,
     0,
-    1,
     2
    ],
    "span": 4,
-   "n_sources": 5,
+   "n_sources": 4,
    "balance": {
-    "l": 2,
+    "l": 1,
     "c": 1,
     "r": 2
    },
    "blindspot": null,
    "sources": [
     {
-     "name": "Mother Jones",
+     "name": "Vox",
      "lean": -2,
      "label": "Left",
-     "title": "Congress Overrides Trump’s Veto of Epstein Files Bill",
-     "url": "https://www.motherjones.com/politics/2026/12/congress-overrides-trumps-veto-of-epstein-files-bill/"
+     "title": "The Supreme Court is wasting its time on Donald Trump’s personal legal problems",
+     "url": "https://www.vox.com/politics/514827/supreme-court-trump-carroll-immunity"
     },
     {
-     "name": "Mother Jones",
-     "lean": -2,
-     "label": "Left",
-     "title": "Trump Announces Last-Minute Veto of Epstein Files Bill",
-     "url": "https://www.motherjones.com/politics/2026/12/trump-announces-last-minute-veto-of-epstein-files-bill/"
-    },
-    {
-     "name": "NPR",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-     "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override"
-    },
-    {
-     "name": "BBC News",
+     "name": "The Hill",
      "lean": 0,
      "label": "Center",
-     "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
-     "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Washington Examiner",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Melania Trump demands Massie apologize for saying Epstein files contain ‘embarrassing’ details about first lady",
-     "url": "https://www.washingtonexaminer.com/news/white-house/4840737/melania-trump-demand-massie-apologize-epstein-files-embarrassing/"
+     "title": "Supreme Court ups ante in battle with DOJ over Dobbs leak: NYT",
+     "url": "https://thehill.com/regulation/court-battles/6292814-supreme-court-doj-dobbs-leak/"
     },
     {
      "name": "Fox News",
      "lean": 2,
      "label": "Right",
-     "title": "Melania demands apology after Massie suggests 'there's something really embarrassing' to her in Epstein files",
-     "url": "https://www.foxnews.com/politics/melania-demands-apology-massie-suggests-something-really-embarrassing-epstein-files"
+     "title": "Supreme Court lawyers up in secret standoff with Trump DOJ over Dobbs leak probe: report",
+     "url": "https://www.foxnews.com/politics/supreme-court-lawyers-secret-standoff-trump-doj-dobbs-leak-probe-report"
+    },
+    {
+     "name": "The Daily Wire",
+     "lean": 2,
+     "label": "Right",
+     "title": "Supreme Court Lawyers Up In Dobbs Leak Standoff With DOJ: Report",
+     "url": "https://www.dailywire.com/news/supreme-court-lawyers-up-in-dobbs-leak-standoff-with-doj-report"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Trump looks to chart post-Bibi course in first meeting with Eisenkot",
+   "summary": "President Trump and his national security team have a wide-ranging agenda for his first meeting with new Israeli Prime Minister Gadi Eisenkot next week — to begin drafting a joint Middle East playbook for the coming months, U.S. and Israeli officials say. Why it matters: Trump's ",
+   "category": "World",
+   "leans": [
+    -1,
+    0,
+    1,
+    2
+   ],
+   "span": 3,
+   "n_sources": 5,
+   "balance": {
+    "l": 1,
+    "c": 1,
+    "r": 3
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+     "url": "https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office"
+    },
+    {
+     "name": "Axios",
+     "lean": 0,
+     "label": "Center",
+     "title": "Trump looks to chart post-Bibi course in first meeting with Eisenkot",
+     "url": "https://www.axios.com/2026/12/19/trump-eisenkot-meeting-agenda"
+    },
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Israel’s new PM Gadi Eisenkot breaks with Netanyahu on Iran regime change ahead of Trump summit",
+     "url": "https://nypost.com/2026/12/19/world-news/gadi-eisenkot-not-seeking-regime-change-in-iran-say-israeli-officials/"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Thousands are expected in Israel's biggest protest yet since Gadi Eisenkot took office",
+     "url": "https://www.washingtontimes.com/news/2026/dec/19/thousands-expected-israels-biggest-protest-yet-since-gadi-eisenkot/"
+    },
+    {
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "Axios: Trump to Gauge Eisenkot on Iran in First Meeting",
+     "url": "https://www.newsmax.com/newsfront/gadi-eisenkot-donald-trump-iran/2026/12/19/id/1280137"
     }
    ],
    "factchecks": [
     {
-     "org": "Snopes",
-     "title": "Will Trump sue Congress over Epstein files bill?",
-     "link": "https://www.snopes.com/news/2026/12/18/trump-sue-congress-epstein-files/"
-    },
-    {
-     "org": "Snopes",
-     "title": "Did Tommy Tuberville tumble down plane stairs after casting lone Senate vote not to override Trump veto?",
-     "link": "https://www.snopes.com/fact-check/tommy-tuberville-fall-down-plane-stairs/"
-    },
-    {
-     "org": "Snopes",
-     "title": "Epstein files: Facts behind 14 true claims",
-     "link": "https://www.snopes.com/collections/epstein-files-trump-veto-true-rumors/"
+     "org": "Full Fact",
+     "title": "Video shows police arresting woman for violent disorder, not post about PM",
+     "link": "https://fullfact.org/crime/video-shows-police-arrest-violent-disorder-not-social-media-post/"
     }
    ],
    "videos": []
@@ -615,6 +647,80 @@
     }
    ],
    "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Congress Overrides Trump’s Veto of Epstein Files Bill",
+   "summary": "For the first time since 1931, a Republican-controlled Congress has overruled a veto by a Republican president, delivering a remarkable rebuke to Donald Trump and making the Epstein Files Transparency Act II the law of the land. Late Wednesday night, Trump vetoed a bill allowing ",
+   "category": "Politics",
+   "leans": [
+    -2,
+    -1,
+    0,
+    1
+   ],
+   "span": 3,
+   "n_sources": 4,
+   "balance": {
+    "l": 2,
+    "c": 1,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "Mother Jones",
+     "lean": -2,
+     "label": "Left",
+     "title": "Congress Overrides Trump’s Veto of Epstein Files Bill",
+     "url": "https://www.motherjones.com/politics/2026/12/congress-overrides-trumps-veto-of-epstein-files-bill/"
+    },
+    {
+     "name": "Mother Jones",
+     "lean": -2,
+     "label": "Left",
+     "title": "Trump Announces Last-Minute Veto of Epstein Files Bill",
+     "url": "https://www.motherjones.com/politics/2026/12/trump-announces-last-minute-veto-of-epstein-files-bill/"
+    },
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+     "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override"
+    },
+    {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+     "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Washington Examiner",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Melania Trump demands Massie apologize for saying Epstein files contain ‘embarrassing’ details about first lady",
+     "url": "https://www.washingtonexaminer.com/news/white-house/4840737/melania-trump-demand-massie-apologize-epstein-files-embarrassing/"
+    }
+   ],
+   "factchecks": [
+    {
+     "org": "Snopes",
+     "title": "Will Trump sue Congress over Epstein files bill?",
+     "link": "https://www.snopes.com/news/2026/12/18/trump-sue-congress-epstein-files/"
+    },
+    {
+     "org": "Snopes",
+     "title": "Did Tommy Tuberville tumble down plane stairs after casting lone Senate vote not to override Trump veto?",
+     "link": "https://www.snopes.com/fact-check/tommy-tuberville-fall-down-plane-stairs/"
+    },
+    {
+     "org": "Snopes",
+     "title": "Epstein files: Facts behind 14 true claims",
+     "link": "https://www.snopes.com/collections/epstein-files-trump-veto-true-rumors/"
+    }
+   ],
    "videos": []
   },
   {
@@ -742,6 +848,41 @@
    ]
   },
   {
+   "title": "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth",
+   "summary": "House Bill 68 bars doctors from prescribing hormone therapy or puberty-blocking drugs to patients under 18 for the purpose of gender transitions. It also prohibits transition surgeries for minors and bars transgender girls and women from competing on girls' and women's sports tea",
+   "category": "Politics",
+   "leans": [
+    -1,
+    2
+   ],
+   "span": 3,
+   "n_sources": 2,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth",
+     "url": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth"
+    },
+    {
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "Ohio High Court Upholds Ban on Puberty Blockers for Minors",
+     "url": "https://www.newsmax.com/newsfront/transgender-affirming-care-ohio/2026/12/19/id/1280155"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
    "title": "The Republicans Breaking From Trump",
    "summary": "Panelists on Washington Week With The Atlantic joined to discuss how the president may be facing a major rebuke from members of his own party.",
    "category": "Politics",
@@ -786,9 +927,9 @@
     1
    ],
    "span": 2,
-   "n_sources": 3,
+   "n_sources": 5,
    "balance": {
-    "l": 1,
+    "l": 3,
     "c": 1,
     "r": 1
    },
@@ -800,6 +941,20 @@
      "label": "Lean Left",
      "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
      "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat"
+    },
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Rubio says Somalis without permanent residence can be deported",
+     "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Somali refugees without permanent residence can be deported, Rubio determines",
+     "url": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines"
     },
     {
      "name": "BBC News",
@@ -817,16 +972,124 @@
     }
    ],
    "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "WATCH: Vance speaks at Turning Point USA's AmericaFest conference in Phoenix",
+   "summary": "The raucous greeting for Vance, which included competing chants from his supporters and frequent interruptions from dissidents, was a sign of the deep divisions on the right as he contemplates running for president with the Republican Party reeling from heavy losses in November's",
+   "category": "Politics",
+   "leans": [
+    -1,
+    0,
+    1
+   ],
+   "span": 2,
+   "n_sources": 4,
+   "balance": {
+    "l": 2,
+    "c": 1,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Republicans divided on Vance at Turning Point USA's AmericaFest",
+     "url": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "WATCH: Vance speaks at Turning Point USA's AmericaFest conference in Phoenix",
+     "url": "https://www.pbs.org/newshour/politics/watch-vance-speaks-at-turning-point-usas-americafest-conference-in-phoenix"
+    },
+    {
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "Vance confronts hecklers at Turning Point USA conference",
+     "url": "https://thehill.com/homenews/administration/6292811-vance-confronts-turning-point-usa-hecklers/"
+    },
+    {
+     "name": "Washington Examiner",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "WATCH LIVE: Vance to speak at TPUSA’s ‘AmericaFest’ amid 2028 speculation",
+     "url": "https://www.washingtonexaminer.com/news/white-house/4840687/watch-live-vance-speak-tpusa-americafest/"
+    }
+   ],
+   "factchecks": [],
    "videos": [
     {
-     "videoId": "eNiblnaMLBg",
-     "title": "Rubio determines Somali refugees without permanent residence can be deported",
-     "thumb": "https://i.ytimg.com/vi/eNiblnaMLBg/hqdefault.jpg",
-     "channel": "ABC News",
+     "videoId": "ebcCmwmmNpk",
+     "title": "WATCH LIVE: Vance speaks at Turning Point USA’s AmericaFest conference in Phoenix",
+     "thumb": "https://i.ytimg.com/vi/ebcCmwmmNpk/hqdefault.jpg",
+     "channel": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left"
+    },
+    {
+     "videoId": "B9ImZR-mPFM",
+     "title": "WATCH: JD Vance speaks at Turning Point USA's AmericaFest in Phoenix",
+     "thumb": "https://i.ytimg.com/vi/B9ImZR-mPFM/hqdefault.jpg",
+     "channel": "Fox News",
+     "lean": 2,
+     "label": "Right"
+    },
+    {
+     "videoId": "8SG8wttZY3Y",
+     "title": "JD Vance heckled by attendees during speech at Turning Point USA's 2026 AmericaFest",
+     "thumb": "https://i.ytimg.com/vi/8SG8wttZY3Y/hqdefault.jpg",
+     "channel": "CNN",
      "lean": -1,
      "label": "Lean Left"
     }
    ]
+  },
+  {
+   "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
+   "summary": "Severe weather is expected to ensnare most of the eastern half of the U.S. in the days leading up to Christmas - with the possibility of snow or heavy rain and gusty winds that could threaten millions of people hoping to travel for the holiday.",
+   "category": "General",
+   "leans": [
+    -1,
+    1
+   ],
+   "span": 2,
+   "n_sources": 3,
+   "balance": {
+    "l": 2,
+    "c": 0,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Potential cross-country storm threatens holiday travel ahead of Christmas",
+     "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
+     "url": "https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
+     "url": "https://www.washingtontimes.com/news/2026/dec/19/massive-storm-threatens-travel-ahead-christmas-holiday-across-eastern/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
   },
   {
    "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
@@ -872,6 +1135,47 @@
    "videos": []
   },
   {
+   "title": "What parents should know about the federal school choice tax credit taking effect in 2027",
+   "summary": "The administration has called the Education Freedom Tax Credit initiative \"America's first nationwide school choice program.\" But state governors are largely split along party lines on the controversial plan, which takes effect on Jan. 1.",
+   "category": "Politics",
+   "leans": [
+    -1,
+    1
+   ],
+   "span": 2,
+   "n_sources": 2,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "What parents should know about the federal school choice tax credit taking effect in 2027",
+     "url": "https://www.pbs.org/newshour/education/what-parents-should-know-about-the-federal-school-choice-tax-credit-taking-effect-in-2027"
+    },
+    {
+     "name": "Reason",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "School Districts Sue To Stop a Federal Tax Credit That Could Cost Them Students",
+     "url": "https://reason.com/2026/12/18/school-districts-sue-to-stop-a-federal-tax-credit-that-could-cost-them-students/"
+    }
+   ],
+   "factchecks": [
+    {
+     "org": "FactCheck.org",
+     "title": "Medicaid Work Requirements Are Coming Soon. Here’s What to Know",
+     "link": "https://www.factcheck.org/2026/12/medicaid-work-requirements-are-coming-soon-heres-what-to-know/"
+    }
+   ],
+   "videos": []
+  },
+  {
    "title": "Vance’s speech at TPUSA AmFest disrupted by boos and heckles",
    "summary": "Vice President JD Vance was disrupted by hecklers as he took to the stage at Turning Point USA’s AmericaFest conference on Saturday. Against a backdrop of uncertainty over the Republican Party’s future beyond President Donald Trump, Vance’s speech was repeatedly interrupted by he",
    "category": "Politics",
@@ -907,8 +1211,8 @@
    "videos": []
   },
   {
-   "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
-   "summary": "Severe weather is expected to ensnare most of the eastern half of the U.S. in the days leading up to Christmas - with the possibility of snow or heavy rain and gusty winds that could threaten millions of people hoping to travel for the holiday.",
+   "title": "Ecuador searches for the missing after heavy rains turbocharged by El Niño unleash deadly flooding",
+   "summary": "At least nine people died on Friday in San Vicente, on the coast in the western province of Manabi, after hours of continuous rainfall, overflowing streams and a flash flood. Three people died in the nearby major port city of Manta, also in Manabi.",
    "category": "General",
    "leans": [
     -1,
@@ -924,18 +1228,18 @@
    "blindspot": null,
    "sources": [
     {
-     "name": "CBS News",
+     "name": "PBS NewsHour",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Potential cross-country storm threatens holiday travel ahead of Christmas",
-     "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
+     "title": "Ecuador searches for the missing after heavy rains turbocharged by El Niño unleash deadly flooding",
+     "url": "https://www.pbs.org/newshour/world/ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-nino-unleash-deadly-flooding"
     },
     {
      "name": "Washington Times",
      "lean": 1,
      "label": "Lean Right",
-     "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
-     "url": "https://www.washingtontimes.com/news/2026/dec/19/massive-storm-threatens-travel-ahead-christmas-holiday-across-eastern/"
+     "title": "Ecuador searches for the missing after heavy rains turbocharged by El Nino",
+     "url": "https://www.washingtontimes.com/news/2026/dec/19/ecuador-searches-missing-heavy-rains-turbocharged-el-nino/"
     }
    ],
    "factchecks": [],
@@ -971,76 +1275,6 @@
      "label": "Lean Right",
      "title": "The GOP’s Looming Trump Problem in 2028",
      "url": "https://www.nationalreview.com/article/the-gop-s-looming-trump-problem-in-2028"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Scott asks Trump departments to preserve records related to Nvidia, Megaspeed",
-   "summary": "Senate Banking Committee Chair Tim Scott (R-S.C.) has issued letters to four departments in the Trump administration asking them to preserve all records related to Nvidia amid mounting scrutiny over a chip smuggling scandal. Scott, on Thursday, issued the preservation letters to ",
-   "category": "Politics",
-   "leans": [
-    0,
-    2
-   ],
-   "span": 2,
-   "n_sources": 2,
-   "balance": {
-    "l": 0,
-    "c": 1,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "The Hill",
-     "lean": 0,
-     "label": "Center",
-     "title": "Scott asks Trump departments to preserve records related to Nvidia, Megaspeed",
-     "url": "https://thehill.com/policy/technology/6292675-tim-scott-nvidia-records/"
-    },
-    {
-     "name": "Newsmax",
-     "lean": 2,
-     "label": "Right",
-     "title": "Scott Demands Agency Records in Nvidia National Security Probe",
-     "url": "https://www.newsmax.com/newsfront/nvidia-ai-tim-scott/2026/12/19/id/1280148"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Trump looks to chart post-Bibi course in first meeting with Eisenkot",
-   "summary": "President Trump and his national security team have a wide-ranging agenda for his first meeting with new Israeli Prime Minister Gadi Eisenkot next week — to begin drafting a joint Middle East playbook for the coming months, U.S. and Israeli officials say. Why it matters: Trump's ",
-   "category": "World",
-   "leans": [
-    0,
-    2
-   ],
-   "span": 2,
-   "n_sources": 2,
-   "balance": {
-    "l": 0,
-    "c": 1,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Axios",
-     "lean": 0,
-     "label": "Center",
-     "title": "Trump looks to chart post-Bibi course in first meeting with Eisenkot",
-     "url": "https://www.axios.com/2026/12/19/trump-eisenkot-meeting-agenda"
-    },
-    {
-     "name": "Newsmax",
-     "lean": 2,
-     "label": "Right",
-     "title": "Axios: Trump to Gauge Eisenkot on Iran in First Meeting",
-     "url": "https://www.newsmax.com/newsfront/gadi-eisenkot-donald-trump-iran/2026/12/19/id/1280137"
     }
    ],
    "factchecks": [],
@@ -1091,35 +1325,42 @@
    ]
   },
   {
-   "title": "Iowa Hawkeyes shock Tennessee Volunteers with win in drama-filled College Football Playoff thriller",
-   "summary": "The Iowa Hawkeyes survived a wild special teams battle with the Tennessee Volunteers in Knoxville, and a Cotton Bowl date with Notre Dame now awaits.",
-   "category": "General",
+   "title": "3 survive US military drug boat strike; transferred to Coast Guard ship",
+   "summary": "Three people survived a U.S. military strike on alleged drug boat in the Pacific Ocean on Friday, according to U.S. officials and another person familiar with the matter. They were transferred to a U.S. Coast Guard ship and are being transported to Colombia. U.S. Southern Command",
+   "category": "Health",
    "leans": [
-    0,
-    2
+    -1,
+    0
    ],
-   "span": 2,
-   "n_sources": 2,
+   "span": 1,
+   "n_sources": 3,
    "balance": {
-    "l": 0,
-    "c": 1,
-    "r": 1
+    "l": 1,
+    "c": 2,
+    "r": 0
    },
    "blindspot": null,
    "sources": [
     {
-     "name": "Newsweek",
-     "lean": 0,
-     "label": "Center",
-     "title": "Urban Meyer Puts This College Football Playoff Coach in ‘Nick Saban Category’",
-     "url": "https://www.newsweek.com/sports/ncaa/urban-meyer-puts-this-college-football-playoff-coach-in-nick-saban-category-12843094"
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
+     "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/"
     },
     {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "Iowa Hawkeyes shock Tennessee Volunteers with win in drama-filled College Football Playoff thriller",
-     "url": "https://www.foxnews.com/outkick-sports/iowa-hawkeyes-shock-tennessee-volunteers-win-drama-filled-college-football-playoff-thriller"
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "3 survive US military drug boat strike; transferred to Coast Guard ship",
+     "url": "https://thehill.com/policy/defense/6292825-southcom-drug-boat-strike-three-rescued/"
+    },
+    {
+     "name": "Al Jazeera",
+     "lean": 0,
+     "label": "Center",
+     "title": "Three survivors rescued after US boat strike in Pacific",
+     "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss"
     }
    ],
    "factchecks": [],
@@ -1196,35 +1437,35 @@
    "videos": []
   },
   {
-   "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
-   "summary": "The strike was the latest by the military since the Trump administration began targeting ships allegedly involved in the South American drug trade.",
+   "title": "Why Trump is racing to approve his DC projects",
+   "summary": "This story appeared in The Logoff, a daily newsletter that helps you stay informed about the Trump administration without letting political news take over your life. Subscribe here. Welcome to The Logoff: The District of Columbia is in a race to stop President Donald Trump’s runa",
    "category": "Politics",
    "leans": [
-    -1,
-    0
+    -2,
+    -1
    ],
    "span": 1,
    "n_sources": 2,
    "balance": {
-    "l": 1,
-    "c": 1,
+    "l": 2,
+    "c": 0,
     "r": 0
    },
-   "blindspot": null,
+   "blindspot": "right",
    "sources": [
     {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
-     "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/"
+     "name": "Vox",
+     "lean": -2,
+     "label": "Left",
+     "title": "Why Trump is racing to approve his DC projects",
+     "url": "https://www.vox.com/the-logoff-newsletter-trump/515136/trump-dc-projects-national-capital-planning-commission"
     },
     {
-     "name": "Al Jazeera",
-     "lean": 0,
-     "label": "Center",
-     "title": "Three survivors rescued after US boat strike in Pacific",
-     "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss"
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Judge dubious of timing of Dec. 31 commission hearing on Trump's D.C. projects",
+     "url": "https://www.pbs.org/newshour/politics/judge-dubious-of-timing-of-dec-31-commission-hearing-on-trumps-d-c-projects"
     }
    ],
    "factchecks": [],
@@ -1301,76 +1542,6 @@
    "videos": []
   },
   {
-   "title": "Brutal drop, coach’s gamble backfiring hands Tennessee agonizing CFP loss to Iowa",
-   "summary": "Tennessee voluntarily took points off the board late in the first half and then suffered an unbelievable dropped pass at the end of regulation, costing them the game in the College Football Playoff.",
-   "category": "General",
-   "leans": [
-    0,
-    1
-   ],
-   "span": 1,
-   "n_sources": 2,
-   "balance": {
-    "l": 0,
-    "c": 1,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Newsweek",
-     "lean": 0,
-     "label": "Center",
-     "title": "Tennessee's Josh Heupel Draws Backlash Over Costly Decision in CFP Loss to Iowa",
-     "url": "https://www.newsweek.com/sports/ncaa/tennessee-josh-heupel-draws-backlash-over-costly-decision-in-loss-to-iowa-12843225"
-    },
-    {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Brutal drop, coach’s gamble backfiring hands Tennessee agonizing CFP loss to Iowa",
-     "url": "https://nypost.com/2026/12/19/sports/tennessee-suffers-cfp-loss-to-iowa-after-brutal-drop-coachs-gamble/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Aaron Glenn can’t afford loss to Cardinals, familiar faces with his Jets future on the line",
-   "summary": "At 4-9, Jets head coach Aaron Glenn faces a must-win game against the Cardinals and rookie QB Kedon Slovis to save his job in New York.",
-   "category": "General",
-   "leans": [
-    0,
-    1
-   ],
-   "span": 1,
-   "n_sources": 2,
-   "balance": {
-    "l": 0,
-    "c": 1,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Newsweek",
-     "lean": 0,
-     "label": "Center",
-     "title": "Jets HC Aaron Glenn Needs to do This to Save His Job: Report",
-     "url": "https://www.newsweek.com/sports/nfl/jets-hc-aaron-glenn-needs-to-do-this-to-save-his-job-report-12843160"
-    },
-    {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Aaron Glenn can’t afford loss to Cardinals, familiar faces with his Jets future on the line",
-     "url": "https://nypost.com/2026/12/19/sports/aaron-glenn-cant-afford-to-lose-to-cardinals-with-his-jets-future-on-the-line/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "Senate Democrats to Probe Trump's Decision on Iran War",
    "summary": "Among the first actions Sen. Chris Coons, D-Del., plans as the new chair of the Senate Foreign Relations Committee is a sharp, hard look at how President Donald Trump got the country into the war with Iran, the Democratic lawmaker told Reuters on Friday.",
    "category": "World",
@@ -1440,6 +1611,65 @@
    "videos": []
   },
   {
+   "title": "Police fire tear gas as anti-government protests sweep France",
+   "summary": "Police fired tear gas and arrested hundreds as anti-government protests swept across France.",
+   "category": "General",
+   "leans": [
+    0
+   ],
+   "span": 0,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 2,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "lean": 0,
+     "label": "Center",
+     "title": "Police fire tear gas as anti-government protests sweep France",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss"
+    },
+    {
+     "name": "The Christian Science Monitor",
+     "lean": 0,
+     "label": "Center",
+     "title": "Small crowds defy bans on cost-of-living protests as France deploys 70,000 police",
+     "url": "https://www.csmonitor.com/World/Europe/2026/1219/france-protests-police-cost-of-living?icid=rss"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "H1inhZ5lBk4",
+     "title": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed",
+     "thumb": "https://i.ytimg.com/vi/H1inhZ5lBk4/hqdefault.jpg",
+     "channel": "AP",
+     "lean": 0,
+     "label": "Center"
+    },
+    {
+     "videoId": "05OztrtNzJg",
+     "title": "Police fire tear gas as anti-government protests sweep France",
+     "thumb": "https://i.ytimg.com/vi/05OztrtNzJg/hqdefault.jpg",
+     "channel": "Al Jazeera",
+     "lean": 0,
+     "label": "Center"
+    },
+    {
+     "videoId": "3DJG36VgRjc",
+     "title": "France deploys 70,000 police as cost-of-living protests return | DW News",
+     "thumb": "https://i.ytimg.com/vi/3DJG36VgRjc/hqdefault.jpg",
+     "channel": "DW News",
+     "lean": 0,
+     "label": "Center"
+    }
+   ]
+  },
+  {
    "title": "Grand jury refuses to indict Comey; judge tells DOJ to 'spend less time on chasing headlines'",
    "summary": "A grand jury failed to indict former FBI Director James Comey on charges of leaking classified information, and the Justice Department blocked that information from reaching the federal district court in Washington, a magistrate judge said in delivering a severe scolding.",
    "category": "Economy",
@@ -1474,9 +1704,9 @@
    "videos": []
   },
   {
-   "title": "Thousands are expected in Israel's biggest protest yet since Gadi Eisenkot took office",
-   "summary": "Thousands of anti-government protesters were expected to gather in Israel on Saturday night for the largest rally yet since new Prime Minister Gadi Eisenkot took office earlier this month, and authorities stepped up their warnings against protest violence targeting Arab citizens.",
-   "category": "World",
+   "title": "Minnesota Legislature removes Easter from calendar, keeps Islamic feast day",
+   "summary": "The Minnesota Legislature has removed Easter from its 2027 calendar and kept a break for the Islamic holiday Eid.",
+   "category": "General",
    "leans": [
     1
    ],
@@ -1493,49 +1723,15 @@
      "name": "New York Post",
      "lean": 1,
      "label": "Lean Right",
-     "title": "Thousands of Netanyahu supporters take to streets across Israel in largest protest since PM’s ouster",
-     "url": "https://nypost.com/2026/12/19/world-news/netanyahu-supporters-stage-protests-across-israel-after-gadi-eisenkot-takes-over-as-pm/"
+     "title": "Minnesota omits the word ‘Easter’ but keeps ‘Eid’ in session break list, sparking backlash: ‘Wake up’",
+     "url": "https://nypost.com/2026/12/19/us-news/minnesota-omits-easter-but-keeps-eid-in-session-break-list/"
     },
     {
      "name": "Washington Times",
      "lean": 1,
      "label": "Lean Right",
-     "title": "Thousands are expected in Israel's biggest protest yet since Gadi Eisenkot took office",
-     "url": "https://www.washingtontimes.com/news/2026/dec/19/thousands-expected-israels-biggest-protest-yet-since-gadi-eisenkot/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "JD Vance Challenges AmericaFest Hecklers To Come Debate Him On Stage",
-   "summary": "Vice President JD Vance appeared prepared for dissent in Phoenix when he took the stage on Saturday afternoon, turning the tables on organized hecklers and challenging them to come up on stage and debate him face to face. The vice president was greeted with chants of “USA! USA! U",
-   "category": "General",
-   "leans": [
-    2
-   ],
-   "span": 0,
-   "n_sources": 2,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 2
-   },
-   "blindspot": "left",
-   "sources": [
-    {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "Vance challenges AmericaFest heckler to take the stage: ‘Get your a-- on up here’",
-     "url": "https://www.foxnews.com/politics/vance-challenges-americafest-heckler-take-stage-get-your-a-up-here"
-    },
-    {
-     "name": "The Daily Wire",
-     "lean": 2,
-     "label": "Right",
-     "title": "JD Vance Challenges AmericaFest Hecklers To Come Debate Him On Stage",
-     "url": "https://www.dailywire.com/news/jd-vance-challenges-americafest-hecklers-to-come-debate-him-on-stage"
+     "title": "Minnesota Legislature removes Easter from calendar, keeps Islamic feast day",
+     "url": "https://www.washingtontimes.com/news/2026/dec/19/minnesota-legislature-removes-easter-calendar-keeps-islamic-feast-day/"
     }
    ],
    "factchecks": [],
@@ -1650,6 +1846,33 @@
    "videos": []
   },
   {
+   "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+   "summary": "Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+     "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
    "title": "As in-laws take their property, these widows have no time to mourn",
    "summary": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
    "category": "Politics",
@@ -1761,33 +1984,6 @@
      "label": "Lean Left",
      "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
      "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
-   "summary": "A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today.",
-   "category": "World",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NPR",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
-     "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk"
     }
    ],
    "factchecks": [],
@@ -2152,63 +2348,44 @@
    ],
    "factchecks": [],
    "videos": []
-  },
-  {
-   "title": "DATELINE WEEKEND MYSTERY PREVIEW: The Ultimate Betrayal",
-   "summary": "Andrea Canning reports Saturday, December 19 at 9/8c on NBC.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "DATELINE WEEKEND MYSTERY PREVIEW: The Ultimate Betrayal",
-     "url": "https://www.nbcnews.com/dateline/video/dateline-weekend-mystery-preview-the-ultimate-betrayal-275130949965"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Are Christmas Lights on Cars Cheerful or Hazardous?",
-   "summary": "Is there a such thing as too much holiday cheer? A new trend that involves wrapping cars in festive string lights is stirring up trouble on the roads and could put drivers on the naughty list. Police departments nationwide now warn too many LED on the streets could impair other m",
-   "category": "World",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Are Christmas Lights on Cars Cheerful or Hazardous?",
-     "url": "https://www.today.com/video/christmas-lights-on-your-car-could-put-you-on-the-naughty-list-275359301991"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
   }
  ],
  "blindspots": [
+  {
+   "title": "Why Trump is racing to approve his DC projects",
+   "summary": "This story appeared in The Logoff, a daily newsletter that helps you stay informed about the Trump administration without letting political news take over your life. Subscribe here. Welcome to The Logoff: The District of Columbia is in a race to stop President Donald Trump’s runa",
+   "category": "Politics",
+   "leans": [
+    -2,
+    -1
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 2,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": "right",
+   "sources": [
+    {
+     "name": "Vox",
+     "lean": -2,
+     "label": "Left",
+     "title": "Why Trump is racing to approve his DC projects",
+     "url": "https://www.vox.com/the-logoff-newsletter-trump/515136/trump-dc-projects-national-capital-planning-commission"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Judge dubious of timing of Dec. 31 commission hearing on Trump's D.C. projects",
+     "url": "https://www.pbs.org/newshour/politics/judge-dubious-of-timing-of-dec-31-commission-hearing-on-trumps-d-c-projects"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
   {
    "title": "The Trump-Russia Deniers Fail Again",
    "summary": "The Trump-Russia deniers are back. For a decade, Donald Trump and his minions have obsessively schemed to wipe out a fundamental fact of the 2016 campaign: Vladimir Putin covertly attacked the election with a hack-and-leak operation and a social media disinformation campaign that",
@@ -2314,9 +2491,9 @@
    "videos": []
   },
   {
-   "title": "Thousands are expected in Israel's biggest protest yet since Gadi Eisenkot took office",
-   "summary": "Thousands of anti-government protesters were expected to gather in Israel on Saturday night for the largest rally yet since new Prime Minister Gadi Eisenkot took office earlier this month, and authorities stepped up their warnings against protest violence targeting Arab citizens.",
-   "category": "World",
+   "title": "Minnesota Legislature removes Easter from calendar, keeps Islamic feast day",
+   "summary": "The Minnesota Legislature has removed Easter from its 2027 calendar and kept a break for the Islamic holiday Eid.",
+   "category": "General",
    "leans": [
     1
    ],
@@ -2333,49 +2510,15 @@
      "name": "New York Post",
      "lean": 1,
      "label": "Lean Right",
-     "title": "Thousands of Netanyahu supporters take to streets across Israel in largest protest since PM’s ouster",
-     "url": "https://nypost.com/2026/12/19/world-news/netanyahu-supporters-stage-protests-across-israel-after-gadi-eisenkot-takes-over-as-pm/"
+     "title": "Minnesota omits the word ‘Easter’ but keeps ‘Eid’ in session break list, sparking backlash: ‘Wake up’",
+     "url": "https://nypost.com/2026/12/19/us-news/minnesota-omits-easter-but-keeps-eid-in-session-break-list/"
     },
     {
      "name": "Washington Times",
      "lean": 1,
      "label": "Lean Right",
-     "title": "Thousands are expected in Israel's biggest protest yet since Gadi Eisenkot took office",
-     "url": "https://www.washingtontimes.com/news/2026/dec/19/thousands-expected-israels-biggest-protest-yet-since-gadi-eisenkot/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "JD Vance Challenges AmericaFest Hecklers To Come Debate Him On Stage",
-   "summary": "Vice President JD Vance appeared prepared for dissent in Phoenix when he took the stage on Saturday afternoon, turning the tables on organized hecklers and challenging them to come up on stage and debate him face to face. The vice president was greeted with chants of “USA! USA! U",
-   "category": "General",
-   "leans": [
-    2
-   ],
-   "span": 0,
-   "n_sources": 2,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 2
-   },
-   "blindspot": "left",
-   "sources": [
-    {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "Vance challenges AmericaFest heckler to take the stage: ‘Get your a-- on up here’",
-     "url": "https://www.foxnews.com/politics/vance-challenges-americafest-heckler-take-stage-get-your-a-up-here"
-    },
-    {
-     "name": "The Daily Wire",
-     "lean": 2,
-     "label": "Right",
-     "title": "JD Vance Challenges AmericaFest Hecklers To Come Debate Him On Stage",
-     "url": "https://www.dailywire.com/news/jd-vance-challenges-americafest-hecklers-to-come-debate-him-on-stage"
+     "title": "Minnesota Legislature removes Easter from calendar, keeps Islamic feast day",
+     "url": "https://www.washingtontimes.com/news/2026/dec/19/minnesota-legislature-removes-easter-calendar-keeps-islamic-feast-day/"
     }
    ],
    "factchecks": [],
