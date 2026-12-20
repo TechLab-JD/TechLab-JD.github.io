@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20T21:41:59Z",
- "generated_human": "Dec 20, 2026 · 21:41 UTC",
+ "generated": "2026-12-20T22:00:37Z",
+ "generated_human": "Dec 20, 2026 · 22:00 UTC",
  "sources": [
   {
    "name": "NPR",
@@ -206,7 +206,7 @@
    "count": 12
   }
  ],
- "n_articles": 332,
+ "n_articles": 333,
  "n_videos": 140,
  "trending": [
   {
@@ -250,10 +250,6 @@
    "n": 7
   },
   {
-   "term": "time",
-   "n": 7
-  },
-  {
    "term": "vance",
    "n": 6
   },
@@ -272,9 +268,21 @@
   {
    "term": "anti",
    "n": 5
+  },
+  {
+   "term": "israel",
+   "n": 5
   }
  ],
  "videos": [
+  {
+   "videoId": "F8m1FUMif38",
+   "title": "JD Vance heckled by conservatives as Republican divisions surface | DW News",
+   "thumb": "https://i.ytimg.com/vi/F8m1FUMif38/hqdefault.jpg",
+   "channel": "DW News",
+   "lean": 0,
+   "label": "Center"
+  },
   {
    "videoId": "Bc2Gkn-siLw",
    "title": "TPUSA Americafest attendees weigh 2028 GOP ticket",
@@ -394,14 +402,6 @@
    "channel": "ABC News",
    "lean": -1,
    "label": "Lean Left"
-  },
-  {
-   "videoId": "1Fh_azse1Tc",
-   "title": "Holiday Lights 2026",
-   "thumb": "https://i.ytimg.com/vi/1Fh_azse1Tc/hqdefault.jpg",
-   "channel": "NBC News",
-   "lean": -1,
-   "label": "Lean Left"
   }
  ],
  "stories": [
@@ -438,6 +438,13 @@
      "label": "Lean Left",
      "title": "Tim Scott says ‘I can only speculate’ on why President Trump vetoed Epstein bill",
      "url": "https://www.nbcnews.com/meet-the-press/video/tim-scott-says-i-can-only-speculate-on-why-president-trump-vetoed-epstein-bill-275611717942"
+    },
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Thomas Massie defends comments that the Epstein files are ‘embarrassing’ for Melania Trump",
+     "url": "https://www.nbcnews.com/meet-the-press/video/thomas-massie-defends-comments-that-the-epstein-files-are-embarrassing-for-melania-trump-275615301691"
     },
     {
      "name": "NBC News",
@@ -525,49 +532,6 @@
      "label": "Lean Left"
     }
    ]
-  },
-  {
-   "title": "It’s Hard to Believe Timothée Chalamet Actually Cares About AI Guardrails",
-   "summary": "Actor Timothée Chalamet called on AI tech leaders to put guardrails on their technology in his closing remarks on Saturday Night Live last night. Chalamet acknowledged he wasn’t an expert and had “no moral high ground” but cited the general concerns of many of “the people who are",
-   "category": "Tech",
-   "leans": [
-    -2,
-    -1,
-    2
-   ],
-   "span": 4,
-   "n_sources": 3,
-   "balance": {
-    "l": 2,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Mother Jones",
-     "lean": -2,
-     "label": "Left",
-     "title": "It’s Hard to Believe Timothée Chalamet Actually Cares About AI Guardrails",
-     "url": "https://www.motherjones.com/politics/2026/12/its-hard-to-believe-timothee-chalamet-actually-cares-about-ai-guardrails/"
-    },
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
-     "url": "https://www.nbcnews.com/news/us-news/timothee-chalamet-calls-ai-guardrails-hosting-snl-rcna615581"
-    },
-    {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "Timothée Chalamet drops F-bomb on 'Saturday Night Live' in unscripted plea for AI guardrails",
-     "url": "https://www.foxnews.com/entertainment/timothee-chalamet-drops-f-bomb-saturday-night-live-unscripted-plea-ai-guardrails"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
   },
   {
    "title": "Senate confirms Trump's pick as surgeon general after nearly two-year vacancy",
@@ -1002,13 +966,6 @@
      "label": "Right",
      "title": "Senate Eyes Lutnick Deputy in Nvidia Chip Scandal",
      "url": "https://www.newsmax.com/newsfront/senate-eyes-lutnick/2026/12/20/id/1280202"
-    },
-    {
-     "name": "Newsmax",
-     "lean": 2,
-     "label": "Right",
-     "title": "US Senate Passes Chip Export Restrictions in Wake of Nvidia Scandal",
-     "url": "https://www.newsmax.com/newsfront/nvidia/2026/12/20/id/1280201"
     }
    ],
    "factchecks": [
@@ -1462,6 +1419,41 @@
    "videos": []
   },
   {
+   "title": "It’s Hard to Believe Timothée Chalamet Actually Cares About AI Guardrails",
+   "summary": "Actor Timothée Chalamet called on AI tech leaders to put guardrails on their technology in his closing remarks on Saturday Night Live last night. Chalamet acknowledged he wasn’t an expert and had “no moral high ground” but cited the general concerns of many of “the people who are",
+   "category": "Tech",
+   "leans": [
+    -2,
+    -1
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 2,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": "right",
+   "sources": [
+    {
+     "name": "Mother Jones",
+     "lean": -2,
+     "label": "Left",
+     "title": "It’s Hard to Believe Timothée Chalamet Actually Cares About AI Guardrails",
+     "url": "https://www.motherjones.com/politics/2026/12/its-hard-to-believe-timothee-chalamet-actually-cares-about-ai-guardrails/"
+    },
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
+     "url": "https://www.nbcnews.com/news/us-news/timothee-chalamet-calls-ai-guardrails-hosting-snl-rcna615581"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
    "title": "Russia hits 3 merchant ships in Romanian waters 1 day after Bucharest details foiled Kremlin plots",
    "summary": "Romanian President Nicusor Dan on Saturday blamed Russia for attacks on Saturday after three commercial ships were struck by drones in the Black Sea the day before, leaving them burning as crews were evacuated.",
    "category": "World",
@@ -1549,48 +1541,39 @@
    ]
   },
   {
-   "title": "WHO chief visits eastern Congo as fighting disrupts efforts to contain Ebola",
-   "summary": "The head of the World Health Organization on Sunday visited eastern Congo's conflict-torn North Kivu province, as fighting between rebels and the army disrupts efforts to contain the spread of the fastest-growing Ebola outbreak on record.",
-   "category": "Health",
+   "title": "Colombian immigrant delivers brutal breadline warning to the new socialist leaders of his beloved California city",
+   "summary": "A Colombian-born Burbank businessman gifted the city’s socialist-majority council a bread basket, warning of future breadlines and blasting Councilman Nolan Southerland’s refusal to stand for the Pledge of Allegiance as a “disgrace.”",
+   "category": "World",
    "leans": [
-    0,
-    1
+    1,
+    2
    ],
    "span": 1,
    "n_sources": 2,
    "balance": {
     "l": 0,
-    "c": 1,
-    "r": 1
+    "c": 0,
+    "r": 2
    },
-   "blindspot": null,
+   "blindspot": "left",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "lean": 0,
-     "label": "Center",
-     "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss"
-    },
-    {
-     "name": "Washington Times",
+     "name": "New York Post",
      "lean": 1,
      "label": "Lean Right",
-     "title": "WHO chief visits eastern Congo as fighting disrupts efforts to contain Ebola",
-     "url": "https://www.washingtontimes.com/news/2026/dec/20/who-chief-visits-eastern-congo-fighting-disrupts-efforts-contain/"
+     "title": "Colombian immigrant delivers brutal breadline warning to the new socialist leaders of his beloved California city",
+     "url": "https://nypost.com/2026/12/20/us-news/burbank-man-warns-dsa-council-of-bread-lines-with-new-policies/"
+    },
+    {
+     "name": "The Federalist",
+     "lean": 2,
+     "label": "Right",
+     "title": "The Socialist Takeover Of An Unexpected California City Is A Warning To The Whole Country",
+     "url": "https://thefederalist.com/2026/12/18/the-socialist-takeover-of-an-unexpected-california-city-is-a-warning-to-the-whole-country/?utm_source=rss&utm_medium=rss&utm_campaign=the-socialist-takeover-of-an-unexpected-california-city-is-a-warning-to-the-whole-country"
     }
    ],
    "factchecks": [],
-   "videos": [
-    {
-     "videoId": "SzPrF1IwONg",
-     "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-     "thumb": "https://i.ytimg.com/vi/SzPrF1IwONg/hqdefault.jpg",
-     "channel": "Al Jazeera",
-     "lean": 0,
-     "label": "Center"
-    }
-   ]
+   "videos": []
   },
   {
    "title": "'Doomsday' Leads a Box-office Bonanza Despite Bad Reviews as 'Dune' Scores with Audiences",
@@ -1801,9 +1784,9 @@
    "videos": []
   },
   {
-   "title": "Wild video shows suspect calmly chugging a beer at the end of a 90 mph police chase",
-   "summary": "“Put the drink down -- hands up now!” one officer screamed.",
-   "category": "General",
+   "title": "Fast Takes: Tighten controls on chip exports, quit funding billionaires’ stadiums, and other commentary",
+   "summary": "Chinese media reports that President Trump and Xi Jinping “agreed to cooperate on semiconductor sales to China” are “all the more reason for Congress to stiffen the Trump Administration’s resolve on chip export controls” and pass the National Defense Authorization Act argues The ",
+   "category": "World",
    "leans": [
     1
    ],
@@ -1820,27 +1803,18 @@
      "name": "New York Post",
      "lean": 1,
      "label": "Lean Right",
-     "title": "Wild video shows suspect calmly chugging a beer at the end of a 90 mph police chase",
-     "url": "https://nypost.com/2026/12/20/us-news/wild-video-shows-suspect-calmly-chugging-a-beer-at-the-end-of-a-90-mph-police-chase/"
+     "title": "Fast Takes: Tighten controls on chip exports, quit funding billionaires’ stadiums, and other commentary",
+     "url": "https://nypost.com/2026/12/20/opinion/fast-takes-tighten-controls-on-chip-exports-quit-funding-billionaires-stadiums-and-other-commentary/"
     }
    ],
    "factchecks": [
     {
-     "org": "Full Fact",
-     "title": "Video shows police arresting woman for violent disorder, not post about PM",
-     "link": "https://fullfact.org/crime/video-shows-police-arrest-violent-disorder-not-social-media-post/"
+     "org": "FactCheck.org",
+     "title": "Lutnick Misleads on Chip Export Controls in Senate Hearing",
+     "link": "https://www.factcheck.org/2026/12/lutnick-misleads-on-chip-export-controls-in-senate-hearing/"
     }
    ],
-   "videos": [
-    {
-     "videoId": "Mxk9HiXk1Ro",
-     "title": "Suspect finishes beer surrounded by police after car chase",
-     "thumb": "https://i.ytimg.com/vi/Mxk9HiXk1Ro/hqdefault.jpg",
-     "channel": "Fox News",
-     "lean": 2,
-     "label": "Right"
-    }
-   ]
+   "videos": []
   },
   {
    "title": "Pennsylvania Lawmakers Target Medicaid Fraud Based On Daily Wire Report",
@@ -1990,33 +1964,6 @@
    "videos": []
   },
   {
-   "title": "4 million Americans have no vote in Congress. Who represents them?",
-   "summary": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
-   "category": "Politics",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NPR",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "4 million Americans have no vote in Congress. Who represents them?",
-     "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "What to know about Trump Accounts — and their $1,000 gift",
    "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
    "category": "Politics",
@@ -2038,6 +1985,33 @@
      "label": "Lean Left",
      "title": "What to know about Trump Accounts — and their $1,000 gift",
      "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "4 million Americans have no vote in Congress. Who represents them?",
+   "summary": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
+   "category": "Politics",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "4 million Americans have no vote in Congress. Who represents them?",
+     "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress"
     }
    ],
    "factchecks": [],
@@ -2395,9 +2369,9 @@
    "videos": []
   },
   {
-   "title": "JD Vance Heckled During Speech With ‘Never Vance’ Chants",
-   "summary": "Vice President JD Vance, a potential candidate for the 2028 presidential nomination, confronted young voters that booed him at a Turning Point USA event in Phoenix on Saturday, acknowledging “there are people who wish we made even more progress over the last couple years.” The di",
-   "category": "Politics",
+   "title": "New York doctor fired after pregnant patients allegedly given drugs without consent as part of research study",
+   "summary": "A doctor has been fired after dozens of pregnant women treated at a New York City hospital were allegedly given drugs as part of a research study without their knowledge or consent over a period of about two years.",
+   "category": "Health",
    "leans": [
     -1
    ],
@@ -2414,8 +2388,8 @@
      "name": "NBC News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "JD Vance Heckled During Speech With ‘Never Vance’ Chants",
-     "url": "https://www.today.com/video/jd-vance-heckled-during-speech-with-never-vance-chants-275611717931"
+     "title": "New York doctor fired after pregnant patients allegedly given drugs without consent as part of research study",
+     "url": "https://www.nbcnews.com/news/us-news/doctor-fired-pregnant-patients-drugs-rcna615613"
     }
    ],
    "factchecks": [],
@@ -2423,6 +2397,76 @@
   }
  ],
  "blindspots": [
+  {
+   "title": "It’s Hard to Believe Timothée Chalamet Actually Cares About AI Guardrails",
+   "summary": "Actor Timothée Chalamet called on AI tech leaders to put guardrails on their technology in his closing remarks on Saturday Night Live last night. Chalamet acknowledged he wasn’t an expert and had “no moral high ground” but cited the general concerns of many of “the people who are",
+   "category": "Tech",
+   "leans": [
+    -2,
+    -1
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 2,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": "right",
+   "sources": [
+    {
+     "name": "Mother Jones",
+     "lean": -2,
+     "label": "Left",
+     "title": "It’s Hard to Believe Timothée Chalamet Actually Cares About AI Guardrails",
+     "url": "https://www.motherjones.com/politics/2026/12/its-hard-to-believe-timothee-chalamet-actually-cares-about-ai-guardrails/"
+    },
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
+     "url": "https://www.nbcnews.com/news/us-news/timothee-chalamet-calls-ai-guardrails-hosting-snl-rcna615581"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Colombian immigrant delivers brutal breadline warning to the new socialist leaders of his beloved California city",
+   "summary": "A Colombian-born Burbank businessman gifted the city’s socialist-majority council a bread basket, warning of future breadlines and blasting Councilman Nolan Southerland’s refusal to stand for the Pledge of Allegiance as a “disgrace.”",
+   "category": "World",
+   "leans": [
+    1,
+    2
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 0,
+    "r": 2
+   },
+   "blindspot": "left",
+   "sources": [
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Colombian immigrant delivers brutal breadline warning to the new socialist leaders of his beloved California city",
+     "url": "https://nypost.com/2026/12/20/us-news/burbank-man-warns-dsa-council-of-bread-lines-with-new-policies/"
+    },
+    {
+     "name": "The Federalist",
+     "lean": 2,
+     "label": "Right",
+     "title": "The Socialist Takeover Of An Unexpected California City Is A Warning To The Whole Country",
+     "url": "https://thefederalist.com/2026/12/18/the-socialist-takeover-of-an-unexpected-california-city-is-a-warning-to-the-whole-country/?utm_source=rss&utm_medium=rss&utm_campaign=the-socialist-takeover-of-an-unexpected-california-city-is-a-warning-to-the-whole-country"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
   {
    "title": "'Doomsday' Leads a Box-office Bonanza Despite Bad Reviews as 'Dune' Scores with Audiences",
    "summary": "Marvel's \"Avengers: Doomsday\" shrugged off poor reviews to notch the highest-grossing opening of all time, collecting $365 million in U.S. and Canadian theaters, and combining with \"Dune: Part Three\" to set a record for weekend moviegoing.\"Doomsday\" just eclipsed the...",
