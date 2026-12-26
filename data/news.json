@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T09:00:40Z",
- "generated_human": "Dec 26, 2026 · 09:00 UTC",
+ "generated": "2026-12-26T10:00:42Z",
+ "generated_human": "Dec 26, 2026 · 10:00 UTC",
  "sources": [
   {
    "name": "NPR",
@@ -215,26 +215,38 @@
   },
   {
    "term": "trump",
-   "n": 18
+   "n": 20
+  },
+  {
+   "term": "russia",
+   "n": 10
   },
   {
    "term": "2026",
-   "n": 9
+   "n": 10
   },
   {
    "term": "cuba",
    "n": 9
   },
   {
-   "term": "russia",
+   "term": "home",
    "n": 8
+  },
+  {
+   "term": "ends",
+   "n": 7
+  },
+  {
+   "term": "kyiv",
+   "n": 7
   },
   {
    "term": "ukraine",
    "n": 7
   },
   {
-   "term": "home",
+   "term": "attack",
    "n": 7
   },
   {
@@ -243,10 +255,6 @@
   },
   {
    "term": "potter",
-   "n": 7
-  },
-  {
-   "term": "kyiv",
    "n": 7
   },
   {
@@ -264,17 +272,41 @@
   {
    "term": "security",
    "n": 6
-  },
-  {
-   "term": "attack",
-   "n": 6
-  },
-  {
-   "term": "democrats",
-   "n": 6
   }
  ],
  "videos": [
+  {
+   "videoId": "0TaEu2Oxlx0",
+   "title": "Explosions inside Ukraine shortly after Christmas ceasefire with Russia ends | BBC News",
+   "thumb": "https://i.ytimg.com/vi/0TaEu2Oxlx0/hqdefault.jpg",
+   "channel": "BBC News",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "75LCsRxur9E",
+   "title": "US warship off Cuba as fears of military strike mount",
+   "thumb": "https://i.ytimg.com/vi/75LCsRxur9E/hqdefault.jpg",
+   "channel": "CNN",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "MI358QwazLk",
+   "title": "Controversy over Germany's new civil service law | DW News",
+   "thumb": "https://i.ytimg.com/vi/MI358QwazLk/hqdefault.jpg",
+   "channel": "DW News",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "I87D7hLcewA",
+   "title": "Dean Cain: It’s nice to see people back at the movie theaters",
+   "thumb": "https://i.ytimg.com/vi/I87D7hLcewA/hqdefault.jpg",
+   "channel": "Fox News",
+   "lean": 2,
+   "label": "Right"
+  },
   {
    "videoId": "JmwjmXTQMrE",
    "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns | AJ #shorts",
@@ -370,41 +402,113 @@
    "channel": "Al Jazeera",
    "lean": 0,
    "label": "Center"
-  },
-  {
-   "videoId": "vuKR_Ix95-I",
-   "title": "AI in 2027: How worried and prepared should we be?",
-   "thumb": "https://i.ytimg.com/vi/vuKR_Ix95-I/hqdefault.jpg",
-   "channel": "Sky News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "aLFLyYYWuA0",
-   "title": "GLOBAL CONCERN: Countries urge citizens to prepare for MAJOR outages",
-   "thumb": "https://i.ytimg.com/vi/aLFLyYYWuA0/hqdefault.jpg",
-   "channel": "Fox News",
-   "lean": 2,
-   "label": "Right"
-  },
-  {
-   "videoId": "yxE-zGGq7cs",
-   "title": "Is your brain creating your reality? | BBC Radical",
-   "thumb": "https://i.ytimg.com/vi/yxE-zGGq7cs/hqdefault.jpg",
-   "channel": "BBC News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "gjrr7LHQ5GM",
-   "title": "Floods kill more than 100 in DR Congo’s capital | DW News",
-   "thumb": "https://i.ytimg.com/vi/gjrr7LHQ5GM/hqdefault.jpg",
-   "channel": "DW News",
-   "lean": 0,
-   "label": "Center"
   }
  ],
  "stories": [
+  {
+   "title": "Will Trump close the year with Cuba?",
+   "summary": "This story appeared in The Logoff, a daily newsletter that helps you stay informed about the Trump administration without letting political news take over your life. Subscribe here. Welcome to The Logoff: Is President Donald Trump reusing his Venezuela playbook to attack Cuba? Wh",
+   "category": "Politics",
+   "leans": [
+    -2,
+    -1,
+    0,
+    1,
+    2
+   ],
+   "span": 4,
+   "n_sources": 9,
+   "balance": {
+    "l": 3,
+    "c": 3,
+    "r": 3
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "Vox",
+     "lean": -2,
+     "label": "Left",
+     "title": "Will Trump close the year with Cuba?",
+     "url": "https://www.vox.com/the-logoff-newsletter-trump/515749/trump-cuba-guantanamo-venezuela-playbook"
+    },
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "US warship spotted headed for Cuba",
+     "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow",
+     "url": "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow"
+    },
+    {
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "US Navy warship spotted off the coast of Cuba",
+     "url": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/"
+    },
+    {
+     "name": "Al Jazeera",
+     "lean": 0,
+     "label": "Center",
+     "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss"
+    },
+    {
+     "name": "Newsweek",
+     "lean": 0,
+     "label": "Center",
+     "title": "US Warship Spotted Off Cuba as Trinidad and Tobago Pulls Diplomats",
+     "url": "https://www.newsweek.com/us-warship-spotted-off-cuba-as-trinidad-and-tobago-pulls-diplomats-12874746"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a U.S. military intervention",
+     "url": "https://www.washingtontimes.com/news/2026/dec/25/trinidad-tobago-pulls-diplomatic-personnel-cuba-amid-fears-us/"
+    },
+    {
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "US Warship Spotted Off Cuba as Strike Fears Grow",
+     "url": "https://www.newsmax.com/newsfront/navy-warship-cuba/2026/12/25/id/1280737"
+    },
+    {
+     "name": "Daily Caller",
+     "lean": 2,
+     "label": "Right",
+     "title": "One Year After Trump’s Christmas Strikes, What Has Actually Changed For Nigeria’s Christians?",
+     "url": "https://dailycaller.com/2026/12/25/nigeria-christian-persecution-continues-one-year-later-donald-trump-strike-christmas-sean-nelson-judd-saul-scott-morgan"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "75LCsRxur9E",
+     "title": "US warship off Cuba as fears of military strike mount",
+     "thumb": "https://i.ytimg.com/vi/75LCsRxur9E/hqdefault.jpg",
+     "channel": "CNN",
+     "lean": -1,
+     "label": "Lean Left"
+    },
+    {
+     "videoId": "DYLYYNKiguo",
+     "title": "US warship spotted near Cuba as military tensions escalate | #AJ shorts",
+     "thumb": "https://i.ytimg.com/vi/DYLYYNKiguo/hqdefault.jpg",
+     "channel": "Al Jazeera",
+     "lean": 0,
+     "label": "Center"
+    }
+   ]
+  },
   {
    "title": "The Jewish roots of your favorite Christmas music",
    "summary": "If you’ve been longing for a white Christmas, listening for silver bells, or even roasting chestnuts on an open fire this holiday season, you might be surprised to learn that all of those Christmas songs have one big thing in common: their Jewish composers. In fact, much of the C",
@@ -441,41 +545,6 @@
    "videos": []
   },
   {
-   "title": "Will Trump close the year with Cuba?",
-   "summary": "This story appeared in The Logoff, a daily newsletter that helps you stay informed about the Trump administration without letting political news take over your life. Subscribe here. Welcome to The Logoff: Is President Donald Trump reusing his Venezuela playbook to attack Cuba? Wh",
-   "category": "Politics",
-   "leans": [
-    -2,
-    2
-   ],
-   "span": 4,
-   "n_sources": 2,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Vox",
-     "lean": -2,
-     "label": "Left",
-     "title": "Will Trump close the year with Cuba?",
-     "url": "https://www.vox.com/the-logoff-newsletter-trump/515749/trump-cuba-guantanamo-venezuela-playbook"
-    },
-    {
-     "name": "Daily Caller",
-     "lean": 2,
-     "label": "Right",
-     "title": "One Year After Trump’s Christmas Strikes, What Has Actually Changed For Nigeria’s Christians?",
-     "url": "https://dailycaller.com/2026/12/25/nigeria-christian-persecution-continues-one-year-later-donald-trump-strike-christmas-sean-nelson-judd-saul-scott-morgan"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "Russia launches strikes on Kyiv shortly after Christmas ceasefire ends",
    "summary": "Russia ended its two-day Christmas ceasefire with Ukraine by bombarding the capital city of Kyiv with ballistic missiles early Saturday morning. The strikes came shortly after the ceasefire ended at 9:01 p.m. local time. Kyiv Mayor Vitali Klitschko announced on social media that ",
    "category": "World",
@@ -486,14 +555,21 @@
     2
    ],
    "span": 3,
-   "n_sources": 9,
+   "n_sources": 10,
    "balance": {
-    "l": 3,
+    "l": 4,
     "c": 2,
     "r": 4
    },
    "blindspot": null,
    "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+     "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+    },
     {
      "name": "NBC News",
      "lean": -1,
@@ -519,7 +595,7 @@
      "name": "BBC News",
      "lean": 0,
      "label": "Center",
-     "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+     "title": "Russia resumes strikes across Ukraine after ceasefire ends",
      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
     },
     {
@@ -561,20 +637,20 @@
    "factchecks": [],
    "videos": [
     {
+     "videoId": "0TaEu2Oxlx0",
+     "title": "Explosions inside Ukraine shortly after Christmas ceasefire with Russia ends | BBC News",
+     "thumb": "https://i.ytimg.com/vi/0TaEu2Oxlx0/hqdefault.jpg",
+     "channel": "BBC News",
+     "lean": 0,
+     "label": "Center"
+    },
+    {
      "videoId": "JTgELnpnPWU",
      "title": "Russia launches new attack on Ukraine as Christmas ceasefire expires",
      "thumb": "https://i.ytimg.com/vi/JTgELnpnPWU/hqdefault.jpg",
      "channel": "NBC News",
      "lean": -1,
      "label": "Lean Left"
-    },
-    {
-     "videoId": "DhPvRqxozkM",
-     "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it | BBC News",
-     "thumb": "https://i.ytimg.com/vi/DhPvRqxozkM/hqdefault.jpg",
-     "channel": "BBC News",
-     "lean": 0,
-     "label": "Center"
     }
    ]
   },
@@ -649,80 +725,6 @@
    ],
    "factchecks": [],
    "videos": []
-  },
-  {
-   "title": "US Navy warship spotted off the coast of Cuba",
-   "summary": "A U.S. Navy warship was spotted off the coast of Cuba Thursday, a social media video showed, raising concerns that an American military operation could commence against the country in the coming days. A social video verified by Reuters was captured by passengers on a cruise ship,",
-   "category": "World",
-   "leans": [
-    -1,
-    0,
-    1,
-    2
-   ],
-   "span": 3,
-   "n_sources": 6,
-   "balance": {
-    "l": 2,
-    "c": 2,
-    "r": 2
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "ABC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "US warship spotted headed for Cuba",
-     "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
-    },
-    {
-     "name": "PBS NewsHour",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow",
-     "url": "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow"
-    },
-    {
-     "name": "The Hill",
-     "lean": 0,
-     "label": "Center",
-     "title": "US Navy warship spotted off the coast of Cuba",
-     "url": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/"
-    },
-    {
-     "name": "Newsweek",
-     "lean": 0,
-     "label": "Center",
-     "title": "US Warship Spotted Off Cuba as Trinidad and Tobago Pulls Diplomats",
-     "url": "https://www.newsweek.com/us-warship-spotted-off-cuba-as-trinidad-and-tobago-pulls-diplomats-12874746"
-    },
-    {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a U.S. military intervention",
-     "url": "https://www.washingtontimes.com/news/2026/dec/25/trinidad-tobago-pulls-diplomatic-personnel-cuba-amid-fears-us/"
-    },
-    {
-     "name": "Newsmax",
-     "lean": 2,
-     "label": "Right",
-     "title": "US Warship Spotted Off Cuba as Strike Fears Grow",
-     "url": "https://www.newsmax.com/newsfront/navy-warship-cuba/2026/12/25/id/1280737"
-    }
-   ],
-   "factchecks": [],
-   "videos": [
-    {
-     "videoId": "DYLYYNKiguo",
-     "title": "US warship spotted near Cuba as military tensions escalate | #AJ shorts",
-     "thumb": "https://i.ytimg.com/vi/DYLYYNKiguo/hqdefault.jpg",
-     "channel": "Al Jazeera",
-     "lean": 0,
-     "label": "Center"
-    }
-   ]
   },
   {
    "title": "LeBron and Bronny James make history as first father-son duo to face each other on Christmas Day",
@@ -1261,6 +1263,48 @@
    "videos": []
   },
   {
+   "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+   "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash. The hea",
+   "category": "General",
+   "leans": [
+    -1,
+    0
+   ],
+   "span": 1,
+   "n_sources": 3,
+   "balance": {
+    "l": 1,
+    "c": 2,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+     "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+    },
+    {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+     "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "lean": 0,
+     "label": "Center",
+     "title": "Chad says 56 soldiers killed in Boko Haram attack",
+     "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
    "title": "At least 14 die in retirement home fire in Brazil",
    "summary": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said ",
    "category": "General",
@@ -1297,41 +1341,6 @@
      "label": "Center",
      "title": "At least 14 people killed in retirement home fire in southern Brazil",
      "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-   "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash. The hea",
-   "category": "General",
-   "leans": [
-    -1,
-    0
-   ],
-   "span": 1,
-   "n_sources": 2,
-   "balance": {
-    "l": 1,
-    "c": 1,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-     "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
-    },
-    {
-     "name": "BBC News",
-     "lean": 0,
-     "label": "Center",
-     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-     "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
     }
    ],
    "factchecks": [],
@@ -1487,9 +1496,9 @@
    ]
   },
   {
-   "title": "Rams’ Sean McVay reveals who’s to blame for game-changing sequence",
-   "summary": "Sean McVay did not hide behind a disputed spot, an unsuccessful quarterback sneak or the players who failed to execute it. The Rams coach pointed directly at himself. Los Angeles Rams head coach Sean McVay reacts during an NFL game. And when he revisited the fourth-quarter sequen",
-   "category": "General",
+   "title": "Clayton: Feds will 'step in' on crime if New York City 'can't deliver safety'",
+   "summary": "Director of National Intelligence Jay Clayton said Friday the federal government would step in to address crime in New York if the city does not bring it under control, a threat of federal intervention after the fatal beating of a man in a subway station sparked national outrage.",
+   "category": "Economy",
    "leans": [
     0,
     1
@@ -1504,18 +1513,18 @@
    "blindspot": null,
    "sources": [
     {
-     "name": "Newsweek",
+     "name": "The Hill",
      "lean": 0,
      "label": "Center",
-     "title": "Sean McVay Assigns Blame After Rams' Loss to Seahawks on Christmas",
-     "url": "https://www.newsweek.com/sports/nfl/sean-mcvay-assigns-blame-after-rams-loss-to-seahawks-on-christmas-12874811"
+     "title": "Clayton: Feds will 'step in' on crime if New York City 'can't deliver safety'",
+     "url": "https://thehill.com/homenews/administration/6302454-clayton-threatens-new-york-intervention/"
     },
     {
      "name": "New York Post",
      "lean": 1,
      "label": "Lean Right",
-     "title": "Rams’ Sean McVay reveals who’s to blame for game-changing sequence",
-     "url": "https://nypost.com/2026/12/25/sports/rams-sean-mcvay-game-changing-sequence-seahawks/"
+     "title": "Trump’s DNI warns feds will ‘step in’ if NYC ‘can’t deliver safety’ on subways",
+     "url": "https://nypost.com/2026/12/26/us-news/trumps-intelligence-chief-jay-clayton-warns-feds-will-step-in-if-nyc-cant-keep-subways-safe/"
     }
    ],
    "factchecks": [],
@@ -1889,33 +1898,6 @@
      "label": "Lean Left",
      "title": "Philadelphia restaurant serves up traditional Pennsylvania Dutch dishes",
      "url": "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Woman recalls how she became an organ donor for a child",
-   "summary": "This Christmas morning, a story about one woman who gave a stranger an extraordinary gift.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NPR",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Woman recalls how she became an organ donor for a child",
-     "url": "https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child"
     }
    ],
    "factchecks": [],
@@ -2316,6 +2298,60 @@
      "label": "Lean Left"
     }
    ]
+  },
+  {
+   "title": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
+   "summary": "The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
+     "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Neighborhood brought together by child's wave celebrates Christmas",
+   "summary": "Last summer, Steve Hartman told the story of a North Carolina boy who brought his community together by waving and saying hi. This week, they celebrated Christmas. Hartman goes \"On the Road\" for an update.",
+   "category": "Economy",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Neighborhood brought together by child's wave celebrates Christmas",
+     "url": "https://www.cbsnews.com/video/neighborhood-brought-together-by-childs-wave-celebrates-christmas/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
   }
  ],
  "blindspots": [
