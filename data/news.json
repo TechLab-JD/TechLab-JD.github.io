@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T05:00:57Z",
- "generated_human": "Dec 27, 2026 · 05:00 UTC",
+ "generated": "2026-12-27T06:00:54Z",
+ "generated_human": "Dec 27, 2026 · 06:00 UTC",
  "sources": [
   {
    "name": "NPR",
@@ -206,7 +206,7 @@
    "count": 12
   }
  ],
- "n_articles": 333,
+ "n_articles": 334,
  "n_videos": 0,
  "trending": [
   {
@@ -231,15 +231,19 @@
   },
   {
    "term": "near",
-   "n": 8
+   "n": 9
   },
   {
    "term": "hezbollah",
-   "n": 8
+   "n": 9
   },
   {
    "term": "congress",
    "n": 8
+  },
+  {
+   "term": "warns",
+   "n": 7
   },
   {
    "term": "home",
@@ -267,10 +271,6 @@
   },
   {
    "term": "2027",
-   "n": 7
-  },
-  {
-   "term": "have",
    "n": 7
   }
  ],
@@ -421,8 +421,8 @@
    "videos": []
   },
   {
-   "title": "Hezbollah confirms its top military commander was assassinated by Israel",
-   "summary": "The Israeli Defense Forces tried to assassinate Hezbollah's top military commander in an air strike on Saturday, two Israeli officials said. Why it matters: The strike is the most significant the IDF has conducted since the new Israeli government, led by Gadi Eisenkot, took offic",
+   "title": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike",
+   "summary": "The Israeli army said that the soldier, who was abducted by Hamas over three years ago, was killed two days later by an airstrike while being held in a building in Gaza. Staff Sgt. Tamir Nimrodi was one of 251 people who were taken hostage in Hamas’ attack on Oct. 7, 2023, which ",
    "category": "World",
    "leans": [
     -1,
@@ -431,10 +431,10 @@
     2
    ],
    "span": 3,
-   "n_sources": 8,
+   "n_sources": 9,
    "balance": {
     "l": 2,
-    "c": 3,
+    "c": 4,
     "r": 3
    },
    "blindspot": null,
@@ -457,8 +457,15 @@
      "name": "BBC News",
      "lean": 0,
      "label": "Center",
-     "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+     "title": "Hezbollah's top military commander killed in Israeli air strike",
      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike",
+     "url": "https://thehill.com/policy/international/6302850-idf-investigation-soldier-killed/"
     },
     {
      "name": "Axios",
@@ -478,7 +485,7 @@
      "name": "Al Jazeera",
      "lean": 0,
      "label": "Center",
-     "title": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
+     "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
      "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss"
     },
     {
@@ -1183,43 +1190,8 @@
    "videos": []
   },
   {
-   "title": "Iraq deploys security forces on highest alert after militia threatens US Embassy",
-   "summary": "Iraq ordered a major security deployment across Baghdad on Saturday after the Iran-backed militia Kataib Hezbollah threatened the U.S. Embassy. Interior Minister Yasser al-Maliki directed security forces to deploy in large numbers throughout the capital shortly after the heavily ",
-   "category": "World",
-   "leans": [
-    0,
-    1
-   ],
-   "span": 1,
-   "n_sources": 2,
-   "balance": {
-    "l": 0,
-    "c": 1,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "lean": 0,
-     "label": "Center",
-     "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
-     "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss"
-    },
-    {
-     "name": "Washington Examiner",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Iraq deploys security forces on highest alert after militia threatens US Embassy",
-     "url": "https://www.washingtonexaminer.com/policy/defense/4844887/iraq-deploy-security-force-highest-alert-militia-threat-us-embassy/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Riley Green has a blunt message for anti-hunting critics leaving nasty comments on his posts",
-   "summary": "Riley Green has a blunt message for anti-hunting critics after his bow hunting elk photo from Utah sparked nasty Instagram comments from strangers.",
+   "title": "Kirk Cousins 'disastrous' fourth-quarter interception sinks Vikings, Commanders keep playoff hopes alive",
+   "summary": "Kirk Cousins' late interception sealed the Minnesota Vikings' fate against the Washington Commanders, marking his eighth straight game with a pick.",
    "category": "General",
    "leans": [
     1,
@@ -1238,15 +1210,15 @@
      "name": "New York Post",
      "lean": 1,
      "label": "Lean Right",
-     "title": "Riley Green hits back at anti-hunting critics after shooting elk in Utah",
-     "url": "https://pagesix.com/2026/12/26/celebrity-news/riley-green-hits-back-at-anti-hunting-critics-after-shooting-elk-in-utah/"
+     "title": "Commanders’ bizarre play call gets them a win — and keeps them alive in playoff hunt",
+     "url": "https://nypost.com/2026/12/26/sports/commanders-bizarre-play-call-gets-them-a-win-over-vikings/"
     },
     {
      "name": "Fox News",
      "lean": 2,
      "label": "Right",
-     "title": "Riley Green has a blunt message for anti-hunting critics leaving nasty comments on his posts",
-     "url": "https://www.foxnews.com/entertainment/riley-green-blunt-message-anti-hunting-critics-nasty-comments-posts"
+     "title": "Kirk Cousins 'disastrous' fourth-quarter interception sinks Vikings, Commanders keep playoff hopes alive",
+     "url": "https://www.foxnews.com/outkick-sports/kirk-cousins-disastrous-fourth-quarter-interception-sinks-vikings-commanders-keep-playoff-hopes-alive"
     }
    ],
    "factchecks": [],
@@ -1421,6 +1393,74 @@
      "label": "Lean Left",
      "title": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
      "url": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+   "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+   "category": "General",
+   "leans": [
+    0
+   ],
+   "span": 0,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 2,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "lean": 0,
+     "label": "Center",
+     "title": "Beirut airport suspends flights as Hezbollah stages longest sit-in yet",
+     "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Iraq deploys security forces on highest alert after militia threatens US Embassy",
+   "summary": "Iraq ordered a major security deployment across Baghdad on Saturday after the Iran-backed militia Kataib Hezbollah threatened the U.S. Embassy. Interior Minister Yasser al-Maliki directed security forces to deploy in large numbers throughout the capital shortly after the heavily ",
+   "category": "World",
+   "leans": [
+    1
+   ],
+   "span": 0,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 0,
+    "r": 2
+   },
+   "blindspot": "left",
+   "sources": [
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Iraq puts forces on highest alert after Kataib Hezbollah warns residents near US Embassy to leave",
+     "url": "https://nypost.com/2026/12/27/world-news/iraq-puts-forces-on-highest-alert-after-militia-warns-residents-near-us-embassy-to-leave/"
+    },
+    {
+     "name": "Washington Examiner",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Iraq deploys security forces on highest alert after militia threatens US Embassy",
+     "url": "https://www.washingtonexaminer.com/policy/defense/4844887/iraq-deploy-security-force-highest-alert-militia-threat-us-embassy/"
     }
    ],
    "factchecks": [],
@@ -1614,33 +1654,6 @@
    "videos": []
   },
   {
-   "title": "How one family went from auto shop owners to environmental campaigners",
-   "summary": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law.",
-   "category": "Politics",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NPR",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "How one family went from auto shop owners to environmental campaigners",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "Ahead of 2028, Vance navigates the VP trap",
    "summary": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
    "category": "Politics",
@@ -1662,6 +1675,33 @@
      "label": "Lean Left",
      "title": "Ahead of 2028, Vance navigates the VP trap",
      "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "How one family went from auto shop owners to environmental campaigners",
+   "summary": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law.",
+   "category": "Politics",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "How one family went from auto shop owners to environmental campaigners",
+     "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate"
     }
    ],
    "factchecks": [],
@@ -2071,39 +2111,12 @@
    ],
    "factchecks": [],
    "videos": []
-  },
-  {
-   "title": "\"48 Hours\" show schedule",
-   "summary": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "\"48 Hours\" show schedule",
-     "url": "https://www.cbsnews.com/48-hours/episode-schedule/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
   }
  ],
  "blindspots": [
   {
-   "title": "Riley Green has a blunt message for anti-hunting critics leaving nasty comments on his posts",
-   "summary": "Riley Green has a blunt message for anti-hunting critics after his bow hunting elk photo from Utah sparked nasty Instagram comments from strangers.",
+   "title": "Kirk Cousins 'disastrous' fourth-quarter interception sinks Vikings, Commanders keep playoff hopes alive",
+   "summary": "Kirk Cousins' late interception sealed the Minnesota Vikings' fate against the Washington Commanders, marking his eighth straight game with a pick.",
    "category": "General",
    "leans": [
     1,
@@ -2122,15 +2135,15 @@
      "name": "New York Post",
      "lean": 1,
      "label": "Lean Right",
-     "title": "Riley Green hits back at anti-hunting critics after shooting elk in Utah",
-     "url": "https://pagesix.com/2026/12/26/celebrity-news/riley-green-hits-back-at-anti-hunting-critics-after-shooting-elk-in-utah/"
+     "title": "Commanders’ bizarre play call gets them a win — and keeps them alive in playoff hunt",
+     "url": "https://nypost.com/2026/12/26/sports/commanders-bizarre-play-call-gets-them-a-win-over-vikings/"
     },
     {
      "name": "Fox News",
      "lean": 2,
      "label": "Right",
-     "title": "Riley Green has a blunt message for anti-hunting critics leaving nasty comments on his posts",
-     "url": "https://www.foxnews.com/entertainment/riley-green-blunt-message-anti-hunting-critics-nasty-comments-posts"
+     "title": "Kirk Cousins 'disastrous' fourth-quarter interception sinks Vikings, Commanders keep playoff hopes alive",
+     "url": "https://www.foxnews.com/outkick-sports/kirk-cousins-disastrous-fourth-quarter-interception-sinks-vikings-commanders-keep-playoff-hopes-alive"
     }
    ],
    "factchecks": [],
@@ -2305,6 +2318,40 @@
      "label": "Lean Left",
      "title": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
      "url": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Iraq deploys security forces on highest alert after militia threatens US Embassy",
+   "summary": "Iraq ordered a major security deployment across Baghdad on Saturday after the Iran-backed militia Kataib Hezbollah threatened the U.S. Embassy. Interior Minister Yasser al-Maliki directed security forces to deploy in large numbers throughout the capital shortly after the heavily ",
+   "category": "World",
+   "leans": [
+    1
+   ],
+   "span": 0,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 0,
+    "r": 2
+   },
+   "blindspot": "left",
+   "sources": [
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Iraq puts forces on highest alert after Kataib Hezbollah warns residents near US Embassy to leave",
+     "url": "https://nypost.com/2026/12/27/world-news/iraq-puts-forces-on-highest-alert-after-militia-warns-residents-near-us-embassy-to-leave/"
+    },
+    {
+     "name": "Washington Examiner",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Iraq deploys security forces on highest alert after militia threatens US Embassy",
+     "url": "https://www.washingtonexaminer.com/policy/defense/4844887/iraq-deploy-security-force-highest-alert-militia-threat-us-embassy/"
     }
    ],
    "factchecks": [],
