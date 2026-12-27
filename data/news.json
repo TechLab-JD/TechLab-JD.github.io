@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T09:05:10Z",
- "generated_human": "Dec 27, 2026 · 09:05 UTC",
+ "generated": "2026-12-27T10:00:31Z",
+ "generated_human": "Dec 27, 2026 · 10:00 UTC",
  "sources": [
   {
    "name": "NPR",
@@ -11,6 +11,13 @@
   },
   {
    "name": "The Guardian",
+   "lean": -1,
+   "label": "Lean Left",
+   "fact": "High",
+   "count": 12
+  },
+  {
+   "name": "NBC News",
    "lean": -1,
    "label": "Lean Left",
    "fact": "High",
@@ -129,6 +136,13 @@
    "count": 12
   },
   {
+   "name": "Reason",
+   "lean": 1,
+   "label": "Lean Right",
+   "fact": "Mostly",
+   "count": 12
+  },
+  {
    "name": "New York Post",
    "lean": 1,
    "label": "Lean Right",
@@ -192,16 +206,16 @@
    "count": 12
   }
  ],
- "n_articles": 313,
+ "n_articles": 334,
  "n_videos": 140,
  "trending": [
   {
    "term": "trump",
-   "n": 15
+   "n": 16
   },
   {
    "term": "christmas",
-   "n": 14
+   "n": 15
   },
   {
    "term": "cuba",
@@ -209,18 +223,22 @@
   },
   {
    "term": "military",
-   "n": 12
+   "n": 13
+  },
+  {
+   "term": "2026",
+   "n": 10
   },
   {
    "term": "hezbollah",
    "n": 10
   },
   {
-   "term": "2026",
+   "term": "near",
    "n": 9
   },
   {
-   "term": "near",
+   "term": "killed",
    "n": 8
   },
   {
@@ -228,11 +246,15 @@
    "n": 8
   },
   {
+   "term": "israeli",
+   "n": 7
+  },
+  {
    "term": "warns",
    "n": 7
   },
   {
-   "term": "israeli",
+   "term": "security",
    "n": 7
   },
   {
@@ -240,11 +262,7 @@
    "n": 7
   },
   {
-   "term": "strike",
-   "n": 7
-  },
-  {
-   "term": "killed",
+   "term": "2027",
    "n": 7
   },
   {
@@ -252,15 +270,67 @@
    "n": 7
   },
   {
-   "term": "presidential",
-   "n": 6
-  },
-  {
-   "term": "2028",
+   "term": "home",
    "n": 6
   }
  ],
  "videos": [
+  {
+   "videoId": "YYVk_M9VQA8",
+   "title": "Dozens killed in Nigeria stampede | DW News",
+   "thumb": "https://i.ytimg.com/vi/YYVk_M9VQA8/hqdefault.jpg",
+   "channel": "DW News",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "Lo4SVqlBj4c",
+   "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police. #Israel #Protest #BBCNews",
+   "thumb": "https://i.ytimg.com/vi/Lo4SVqlBj4c/hqdefault.jpg",
+   "channel": "BBC News",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "vyptBRYnKRY",
+   "title": "CDC director: It’s all about the MISSION",
+   "thumb": "https://i.ytimg.com/vi/vyptBRYnKRY/hqdefault.jpg",
+   "channel": "Fox News",
+   "lean": 2,
+   "label": "Right"
+  },
+  {
+   "videoId": "8-AW2UZfzUE",
+   "title": "Netanyahu-backed protests against Israel's new government turn violent",
+   "thumb": "https://i.ytimg.com/vi/8-AW2UZfzUE/hqdefault.jpg",
+   "channel": "Al Jazeera",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "NcUIuhY4lwg",
+   "title": "Can Europe become a superpower? EU vs. US and China | DW News",
+   "thumb": "https://i.ytimg.com/vi/NcUIuhY4lwg/hqdefault.jpg",
+   "channel": "DW News",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "-HNuwhBNVTo",
+   "title": "Rep Carlos Gimenez: We could be on the precipice of change in Cuba",
+   "thumb": "https://i.ytimg.com/vi/-HNuwhBNVTo/hqdefault.jpg",
+   "channel": "Fox News",
+   "lean": 2,
+   "label": "Right"
+  },
+  {
+   "videoId": "FWoDHm99tpw",
+   "title": "Far-right wave, Ukraine stalemate and wildfires: The three things could define 2027 for Europe",
+   "thumb": "https://i.ytimg.com/vi/FWoDHm99tpw/hqdefault.jpg",
+   "channel": "Sky News",
+   "lean": 0,
+   "label": "Center"
+  },
   {
    "videoId": "Ua8Vvg9xLUY",
    "title": "Crowd crushes at Christmas charity events kill dozens in Nigeria | AJ #shorts",
@@ -332,62 +402,6 @@
    "channel": "Sky News",
    "lean": 0,
    "label": "Center"
-  },
-  {
-   "videoId": "TjntEfmqLes",
-   "title": "Pro-Netanyahu protests turn violent in Israel | DW News",
-   "thumb": "https://i.ytimg.com/vi/TjntEfmqLes/hqdefault.jpg",
-   "channel": "DW News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "m5G9COhOrRI",
-   "title": "Signs of US military buildup near Cuba stoke speculation of attack preparations | DW News",
-   "thumb": "https://i.ytimg.com/vi/m5G9COhOrRI/hqdefault.jpg",
-   "channel": "DW News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "C6y0g_5KJ-4",
-   "title": "Do AI models have a kill switch?",
-   "thumb": "https://i.ytimg.com/vi/C6y0g_5KJ-4/hqdefault.jpg",
-   "channel": "Sky News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "Gow_O3BmY4g",
-   "title": "Are Indonesia's geothermal projects really creating local jobs? | DW News",
-   "thumb": "https://i.ytimg.com/vi/Gow_O3BmY4g/hqdefault.jpg",
-   "channel": "DW News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "KS1UN6l_5bo",
-   "title": "Jimmy Failla: Is this a BAD sign of the economy?",
-   "thumb": "https://i.ytimg.com/vi/KS1UN6l_5bo/hqdefault.jpg",
-   "channel": "Fox News",
-   "lean": 2,
-   "label": "Right"
-  },
-  {
-   "videoId": "Pc2COryWK-M",
-   "title": "Pope Leo’s Christmas message highlights AI DANGERS",
-   "thumb": "https://i.ytimg.com/vi/Pc2COryWK-M/hqdefault.jpg",
-   "channel": "Fox News",
-   "lean": 2,
-   "label": "Right"
-  },
-  {
-   "videoId": "CJaiH54pbUA",
-   "title": "From Russia with love: retracing Agent Putin’s steps in East Germany",
-   "thumb": "https://i.ytimg.com/vi/CJaiH54pbUA/hqdefault.jpg",
-   "channel": "Sky News",
-   "lean": 0,
-   "label": "Center"
   }
  ],
  "stories": [
@@ -403,10 +417,10 @@
     2
    ],
    "span": 4,
-   "n_sources": 7,
+   "n_sources": 10,
    "balance": {
-    "l": 3,
-    "c": 1,
+    "l": 5,
+    "c": 2,
     "r": 3
    },
    "blindspot": null,
@@ -419,11 +433,25 @@
      "url": "https://www.vox.com/the-logoff-newsletter-trump/515749/trump-cuba-guantanamo-venezuela-playbook"
     },
     {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "U.S. warship spotted near Cuba as Trump weighs military action",
+     "url": "https://www.nbcnews.com/nightly-news/video/u-s-warship-spotted-near-cuba-as-trump-weighs-military-action-275915845607"
+    },
+    {
      "name": "CBS News",
      "lean": -1,
      "label": "Lean Left",
      "title": "U.S. lawmakers warn Trump against military action in Cuba",
      "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
+    },
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "US Navy warship spotted near Cuba",
+     "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
     },
     {
      "name": "Time",
@@ -445,6 +473,13 @@
      "label": "Center",
      "title": "Sunday shows preview: lawmakers speak out as Trump weighs Cuba intervention, Congress prepares for changing leadership",
      "url": "https://thehill.com/homenews/sunday-talk-shows/6302783-sunday-shows-cuba-trump-congress/"
+    },
+    {
+     "name": "CNBC",
+     "lean": 0,
+     "label": "Center",
+     "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+     "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
     },
     {
      "name": "Washington Examiner",
@@ -494,14 +529,13 @@
    "category": "General",
    "leans": [
     -2,
-    0,
     2
    ],
    "span": 4,
-   "n_sources": 3,
+   "n_sources": 2,
    "balance": {
     "l": 1,
-    "c": 1,
+    "c": 0,
     "r": 1
    },
    "blindspot": null,
@@ -512,13 +546,6 @@
      "label": "Left",
      "title": "Slate Pears Game 499: Dec. 26, 2026",
      "url": "https://slate.com/life/2026/12/word-game-slate-pears-499-for-december-26-2026.html?via=rss"
-    },
-    {
-     "name": "Newsweek",
-     "lean": 0,
-     "label": "Center",
-     "title": "Is The Colts’ Anthony Richardson Project Effaced After Week 16 Tire Fire?",
-     "url": "https://www.newsweek.com/sports/nfl/is-the-colts-anthony-richardson-project-effaced-after-week-16-tire-fire-12876239"
     },
     {
      "name": "Fox News",
@@ -596,8 +623,8 @@
      "name": "Al Jazeera",
      "lean": 0,
      "label": "Center",
-     "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss"
+     "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss"
     },
     {
      "name": "New York Post",
@@ -721,18 +748,18 @@
      "label": "Center"
     },
     {
-     "videoId": "MVyqL4GBrbs",
-     "title": "Russia pounds Kyiv as Christmas truce ends: What's Putin's strategy? | DW News",
-     "thumb": "https://i.ytimg.com/vi/MVyqL4GBrbs/hqdefault.jpg",
-     "channel": "DW News",
-     "lean": 0,
-     "label": "Center"
-    },
-    {
      "videoId": "64Ag47hIcBQ",
      "title": "Russia bombards Kyiv as Christmas truce ends",
      "thumb": "https://i.ytimg.com/vi/64Ag47hIcBQ/hqdefault.jpg",
      "channel": "CBS News",
+     "lean": -1,
+     "label": "Lean Left"
+    },
+    {
+     "videoId": "QsY5E01vs6k",
+     "title": "Russian missile strikes hit Kyiv after Christmas truce",
+     "thumb": "https://i.ytimg.com/vi/QsY5E01vs6k/hqdefault.jpg",
+     "channel": "PBS NewsHour",
      "lean": -1,
      "label": "Lean Left"
     }
@@ -742,6 +769,56 @@
    "title": "Three Children, One Woman Killed in Florida Mass Stabbing",
    "summary": "Three young children and a woman were found stabbed to death in an apartment on Saturday morning in St. Petersburg, Florida, after a man called 911 ‌emergency to report that he had killed his family, police said.",
    "category": "General",
+   "leans": [
+    -1,
+    0,
+    2
+   ],
+   "span": 3,
+   "n_sources": 4,
+   "balance": {
+    "l": 2,
+    "c": 1,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Four dead after Florida man told 911 he ‘killed his family’ in stabbing, police say",
+     "url": "https://www.nbcnews.com/news/us-news/four-dead-florida-man-told-911-killed-family-stabbing-christmas-weeken-rcna616315"
+    },
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Four killed, including three children, in stabbing in Florida apartment",
+     "url": "https://abcnews.com/US/wireStory/killed-including-children-stabbing-florida-apartment-139188590"
+    },
+    {
+     "name": "Newsweek",
+     "lean": 0,
+     "label": "Center",
+     "title": "Woman and Three Children Stabbed to Death in Florida Apartment",
+     "url": "https://www.newsweek.com/woman-and-three-children-stabbed-to-death-in-florida-apartment-12876552"
+    },
+    {
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "Three Children, One Woman Killed in Florida Mass Stabbing",
+     "url": "https://www.newsmax.com/newsfront/mass-stabbing-deaths-saint-petersburg/2026/12/26/id/1280776"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
+   "summary": "The Justice Department on Saturday asked that a new judge take over a case that will determine whether construction plans from President Donald Trump at several Washington, D.C., locations are approved before Democrats take over a majority in Congress.",
+   "category": "Politics",
    "leans": [
     -1,
     2
@@ -756,18 +833,18 @@
    "blindspot": null,
    "sources": [
     {
-     "name": "ABC News",
+     "name": "NBC News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Four killed, including three children, in stabbing in Florida apartment",
-     "url": "https://abcnews.com/US/wireStory/killed-including-children-stabbing-florida-apartment-139188590"
+     "title": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
+     "url": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530"
     },
     {
      "name": "Newsmax",
      "lean": 2,
      "label": "Right",
-     "title": "Three Children, One Woman Killed in Florida Mass Stabbing",
-     "url": "https://www.newsmax.com/newsfront/mass-stabbing-deaths-saint-petersburg/2026/12/26/id/1280776"
+     "title": "DOJ Accuses DC of 'Judge Shopping' in Suit Over Trump Projects",
+     "url": "https://www.newsmax.com/newsfront/doj-lawsuit-new-years-eve/2026/12/26/id/1280777"
     }
    ],
    "factchecks": [],
@@ -829,14 +906,6 @@
    ],
    "factchecks": [],
    "videos": [
-    {
-     "videoId": "YHIN6Al0zRc",
-     "title": "Boko Haram attack kills dozens of Chad army soldiers | DW News",
-     "thumb": "https://i.ytimg.com/vi/YHIN6Al0zRc/hqdefault.jpg",
-     "channel": "DW News",
-     "lean": 0,
-     "label": "Center"
-    },
     {
      "videoId": "9gT11OLlGaE",
      "title": "Chad's military says 56 soldiers killed in Boko Haram attack in Lake Chad region",
@@ -909,63 +978,12 @@
      "channel": "Al Jazeera",
      "lean": 0,
      "label": "Center"
-    }
-   ]
-  },
-  {
-   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-   "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-   "category": "General",
-   "leans": [
-    0,
-    1,
-    2
-   ],
-   "span": 2,
-   "n_sources": 4,
-   "balance": {
-    "l": 0,
-    "c": 2,
-    "r": 2
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "BBC News",
-     "lean": 0,
-     "label": "Center",
-     "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-     "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "name": "Al Jazeera",
-     "lean": 0,
-     "label": "Center",
-     "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss"
-    },
-    {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Waltz: Cuban regime about to collapse",
-     "url": "https://www.washingtontimes.com/news/2026/dec/26/waltz-cuban-regime-collapse/"
-    },
-    {
-     "name": "Daily Caller",
-     "lean": 2,
-     "label": "Right",
-     "title": "UN Ambassador Mike Waltz Highlights ‘Shaky’ Cuban Regime As US Ratchets Up Military Exercises Near Communist Island",
-     "url": "https://dailycaller.com/2026/12/26/mike-waltz-video-highlights-shaky-cuban-regime-united-states-ratchets-up-military-exercises-near-cuba"
-    }
-   ],
-   "factchecks": [],
-   "videos": [
-    {
-     "videoId": "s4px91-GrC0",
-     "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been | AJ #shorts",
-     "thumb": "https://i.ytimg.com/vi/s4px91-GrC0/hqdefault.jpg",
-     "channel": "Al Jazeera",
+     "videoId": "YYVk_M9VQA8",
+     "title": "Dozens killed in Nigeria stampede | DW News",
+     "thumb": "https://i.ytimg.com/vi/YYVk_M9VQA8/hqdefault.jpg",
+     "channel": "DW News",
      "lean": 0,
      "label": "Center"
     }
@@ -1060,6 +1078,49 @@
      "label": "Lean Right",
      "title": "Vance favored over Rubio for 2028 GOP presidential nomination: Poll",
      "url": "https://www.washingtontimes.com/news/2026/dec/26/vance-favored-rubio-2028-gop-presidential-nomination-poll/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+   "category": "General",
+   "leans": [
+    0,
+    1,
+    2
+   ],
+   "span": 2,
+   "n_sources": 3,
+   "balance": {
+    "l": 0,
+    "c": 1,
+    "r": 2
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+     "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Waltz: Cuban regime about to collapse",
+     "url": "https://www.washingtontimes.com/news/2026/dec/26/waltz-cuban-regime-collapse/"
+    },
+    {
+     "name": "Daily Caller",
+     "lean": 2,
+     "label": "Right",
+     "title": "UN Ambassador Mike Waltz Highlights ‘Shaky’ Cuban Regime As US Ratchets Up Military Exercises Near Communist Island",
+     "url": "https://dailycaller.com/2026/12/26/mike-waltz-video-highlights-shaky-cuban-regime-united-states-ratchets-up-military-exercises-near-cuba"
     }
    ],
    "factchecks": [],
@@ -1220,41 +1281,6 @@
    "videos": []
   },
   {
-   "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-   "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
-   "category": "Politics",
-   "leans": [
-    -1,
-    0
-   ],
-   "span": 1,
-   "n_sources": 2,
-   "balance": {
-    "l": 1,
-    "c": 1,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NPR",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-     "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
-    },
-    {
-     "name": "Al Jazeera",
-     "lean": 0,
-     "label": "Center",
-     "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
-     "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
    "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportati",
    "category": "World",
@@ -1290,8 +1316,8 @@
    "videos": []
   },
   {
-   "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-   "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+   "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+   "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
    "category": "World",
    "leans": [
     -1,
@@ -1307,27 +1333,43 @@
    "blindspot": null,
    "sources": [
     {
-     "name": "ABC News",
+     "name": "NBC News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "US Navy warship spotted near Cuba",
-     "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
+     "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+     "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462"
     },
     {
-     "name": "CNBC",
+     "name": "BBC News",
      "lean": 0,
      "label": "Center",
-     "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-     "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
+     "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
     }
    ],
    "factchecks": [],
    "videos": [
     {
-     "videoId": "XDfwp_rXbRI",
-     "title": "U.S. warship spotted near Cuba as Trump weighs military action",
-     "thumb": "https://i.ytimg.com/vi/XDfwp_rXbRI/hqdefault.jpg",
+     "videoId": "_PcPPu27ee4",
+     "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+     "thumb": "https://i.ytimg.com/vi/_PcPPu27ee4/hqdefault.jpg",
      "channel": "NBC News",
+     "lean": -1,
+     "label": "Lean Left"
+    },
+    {
+     "videoId": "_ijK5UNvxSs",
+     "title": "Russian launches strikes across Ukraine as Christmas ceasefire ends | BBC News",
+     "thumb": "https://i.ytimg.com/vi/_ijK5UNvxSs/hqdefault.jpg",
+     "channel": "BBC News",
+     "lean": 0,
+     "label": "Center"
+    },
+    {
+     "videoId": "n0IjNzoAje8",
+     "title": "Russia strikes Ukraine after Christmas ceasefire expires",
+     "thumb": "https://i.ytimg.com/vi/n0IjNzoAje8/hqdefault.jpg",
+     "channel": "ABC News",
      "lean": -1,
      "label": "Lean Left"
     }
@@ -1439,6 +1481,40 @@
    "videos": []
   },
   {
+   "title": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
+   "summary": "Millions of Americans heading home from Christmas celebrations could face another round of travel headaches as a powerful nor’easter threatens the East Coast and a separate storm brings heavy rain and mountain snow to the West.",
+   "category": "Economy",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 2,
+   "balance": {
+    "l": 2,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": "right",
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+     "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm"
+    },
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
+     "url": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
    "title": "In Memoriam: Notable People Who Died in 2026",
    "summary": "From Hollywood heavyweights to trailblazing activists, here's a look back at some of the prominent figures who died over the past 12 months.",
    "category": "General",
@@ -1492,7 +1568,7 @@
      "name": "BBC News",
      "lean": 0,
      "label": "Center",
-     "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+     "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
     },
     {
@@ -1504,7 +1580,16 @@
     }
    ],
    "factchecks": [],
-   "videos": []
+   "videos": [
+    {
+     "videoId": "Lo4SVqlBj4c",
+     "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police. #Israel #Protest #BBCNews",
+     "thumb": "https://i.ytimg.com/vi/Lo4SVqlBj4c/hqdefault.jpg",
+     "channel": "BBC News",
+     "lean": 0,
+     "label": "Center"
+    }
+   ]
   },
   {
    "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
@@ -1725,9 +1810,9 @@
    "videos": []
   },
   {
-   "title": "Nor'easter could disrupt travel as millions head home after Christmas",
-   "summary": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
-   "category": "General",
+   "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+   "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
+   "category": "Politics",
    "leans": [
     -1
    ],
@@ -1744,8 +1829,8 @@
      "name": "NPR",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Nor'easter could disrupt travel as millions head home after Christmas",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm"
+     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
     }
    ],
    "factchecks": [],
@@ -2157,8 +2242,8 @@
    "videos": []
   },
   {
-   "title": "\"48 Hours\" show schedule",
-   "summary": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense.",
+   "title": "Storms threaten post-holiday rush home",
+   "summary": "Dangerous weather conditions were threatening the post-Christmas rush home on Saturday with two storm systems, including a nor’easter, putting both coasts on alert. NBC News’ Jesse Kirsch reports.",
    "category": "General",
    "leans": [
     -1
@@ -2173,46 +2258,28 @@
    "blindspot": null,
    "sources": [
     {
-     "name": "CBS News",
+     "name": "NBC News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "\"48 Hours\" show schedule",
-     "url": "https://www.cbsnews.com/48-hours/episode-schedule/"
+     "title": "Storms threaten post-holiday rush home",
+     "url": "https://www.nbcnews.com/nightly-news/video/storms-threaten-post-holiday-rush-home-275915333636"
     }
    ],
    "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Teen's sister looks to TikTok to help solve 25-year-old murder mystery",
-   "summary": "With her posts and pleas on TikTok, Molly Bish's sister hopes she will generate new tips that will finally solve her sister's Massachusetts murder case and put an end to a painful decades-old mystery.",
-   "category": "Economy",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
+   "videos": [
     {
-     "name": "CBS News",
+     "videoId": "u2Y-k8HSYHw",
+     "title": "Dangerous storms threaten post-holiday rush home",
+     "thumb": "https://i.ytimg.com/vi/u2Y-k8HSYHw/hqdefault.jpg",
+     "channel": "NBC News",
      "lean": -1,
-     "label": "Lean Left",
-     "title": "Teen's sister looks to TikTok to help solve 25-year-old murder mystery",
-     "url": "https://www.cbsnews.com/news/molly-bish-massachusetts-unsolved-murder-48-hours/"
+     "label": "Lean Left"
     }
-   ],
-   "factchecks": [],
-   "videos": []
+   ]
   },
   {
-   "title": "Help Find Molly Bish's Killer",
-   "summary": "With her sister's murder long unsolved, a woman turns to TikTok pleading for leads. Can you help? \"48 Hours\" correspondent Erin Moriarty reports.",
+   "title": "Florida police: 'One of the most horrific incidents we've had to deal with'",
+   "summary": "Three children and a woman were stabbed to death at an apartment complex in St. Petersburg, Florida, and two other children were wounded, police said",
    "category": "General",
    "leans": [
     -1
@@ -2227,19 +2294,73 @@
    "blindspot": null,
    "sources": [
     {
-     "name": "CBS News",
+     "name": "NBC News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Help Find Molly Bish's Killer",
-     "url": "https://www.cbsnews.com/video/122626-48-hours-help-find-molly-bishs-killer/"
+     "title": "Florida police: 'One of the most horrific incidents we've had to deal with'",
+     "url": "https://www.nbcnews.com/video/florida-man-told-911-he-killed-his-family-over-christmas-weekend-275911237613"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "Keeping the Porch Light on for Kiplyn | Post Mortem | \"48 Hours\" Podcast",
-   "summary": "\"48 Hours\" correspondents Anne-Marie Green and Peter Van Sant discuss the disappearance of 15-year-old Kiplyn Davis, who went missing in Spanish Fork, Utah, more than 30 years ago. They share extended interviews with Kiplyn's family and friends who are still searching for her. Va",
+   "title": "Santa tracker: Follow the sleigh's Christmas Eve journey around the globe",
+   "summary": "Watch live as Santa Claus treks around the globe with Rudolph and crew, courtesy of the North American Aerospace Defense Command (NORAD).",
+   "category": "Science",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Santa tracker: Follow the sleigh's Christmas Eve journey around the globe",
+     "url": "https://www.nbcnews.com/video/santa-tracker-follow-the-sleigh-s-christmas-eve-journey-around-the-globe-275842117932"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "‘Harry Potter’ returns to Hogwarts: Here’s what fans are saying about the HBO show",
+   "summary": "HBO released the first two episodes of its new “Harry Potter” series on Christmas. Here’s how fans reacted.",
+   "category": "World",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "‘Harry Potter’ returns to Hogwarts: Here’s what fans are saying about the HBO show",
+     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/harry-potter-tv-series-hbo-fan-reactions-early-reviews-rcna614626"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Stolen tractor-trailer takes police on a high-speed chase in Tennessee",
+   "summary": "A man is in custody after allegedly stealing a tractor-trailer and leading authorities on a high-speed chase that spanned several Tennessee counties.",
    "category": "General",
    "leans": [
     -1
@@ -2254,65 +2375,11 @@
    "blindspot": null,
    "sources": [
     {
-     "name": "CBS News",
+     "name": "NBC News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Keeping the Porch Light on for Kiplyn | Post Mortem | \"48 Hours\" Podcast",
-     "url": "https://www.cbsnews.com/video/122226-48-hours-post-mortem-episode-10/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "This week on \"Sunday Morning\" (Dec. 27)",
-   "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "This week on \"Sunday Morning\" (Dec. 27)",
-     "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Pending closure of New York City's Plaza Hotel raises questions",
-   "summary": "Starting in January, New York City's famous Plaza Hotel will close its doors to guests for at least four years to conduct exterior repairs.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Pending closure of New York City's Plaza Hotel raises questions",
-     "url": "https://www.cbsnews.com/news/new-york-city-plaza-hotel-pending-closure-repairs/"
+     "title": "Stolen tractor-trailer takes police on a high-speed chase in Tennessee",
+     "url": "https://www.nbcnews.com/news/us-news/stolen-tractor-trailer-high-speed-chase-tennessee-rcna616420"
     }
    ],
    "factchecks": [],
@@ -2385,6 +2452,40 @@
      "label": "Right",
      "title": "Trump Administration Offers Help To Americans As Maldives Christmas Ban Sparks Outcry",
      "url": "https://www.dailywire.com/news/trump-administration-offers-help-to-americans-as-maldives-christmas-ban-sparks-outcry"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
+   "summary": "Millions of Americans heading home from Christmas celebrations could face another round of travel headaches as a powerful nor’easter threatens the East Coast and a separate storm brings heavy rain and mountain snow to the West.",
+   "category": "Economy",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 2,
+   "balance": {
+    "l": 2,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": "right",
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+     "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm"
+    },
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
+     "url": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486"
     }
    ],
    "factchecks": [],
@@ -2625,6 +2726,18 @@
    "title": "Medicaid Work Requirements Are Coming Soon. Here’s What to Know",
    "link": "https://www.factcheck.org/2026/12/medicaid-work-requirements-are-coming-soon-heres-what-to-know/",
    "summary": "Starting in 2027, millions of Medicaid enrollees will need to meet new work requirements. Here’s a quick guide to the new requirements, whom they affect and when they take effect. The post Medicaid Work Requirements Are Coming Soon. Here’s What to Know appeared first on FactCheck"
+  },
+  {
+   "org": "Full Fact",
+   "title": "Suzy Eddie Izzard is not guest editing Woman’s Hour this Christmas",
+   "link": "https://fullfact.org/culture-and-society/suzy-eddie-izzard-womans-hour-false/",
+   "summary": "The BBC said claims the comedian Suzy Eddie Izzard was guest editing or presenting Woman’s Hour this Christmas were false and came from a satirical account."
+  },
+  {
+   "org": "Full Fact",
+   "title": "Still no evidence for viral ‘idiot’ quote attributed to Donald Trump’s mum",
+   "link": "https://fullfact.org/us/no-evidence-donald-trump-mother-called-son-idiot/",
+   "summary": ""
   }
  ]
 }
