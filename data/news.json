@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T06:00:56Z",
- "generated_human": "Dec 28, 2026 · 06:00 UTC",
+ "generated": "2026-12-28T07:00:35Z",
+ "generated_human": "Dec 28, 2026 · 07:00 UTC",
  "sources": [
   {
    "name": "NPR",
@@ -206,28 +206,28 @@
    "count": 12
   }
  ],
- "n_articles": 331,
+ "n_articles": 332,
  "n_videos": 0,
  "trending": [
   {
    "term": "trump",
-   "n": 22
+   "n": 21
   },
   {
    "term": "cuba",
    "n": 14
   },
   {
-   "term": "christmas",
-   "n": 12
+   "term": "2026",
+   "n": 13
   },
   {
    "term": "bill",
    "n": 12
   },
   {
-   "term": "2026",
-   "n": 12
+   "term": "christmas",
+   "n": 11
   },
   {
    "term": "military",
@@ -238,16 +238,28 @@
    "n": 8
   },
   {
-   "term": "2027",
+   "term": "export",
    "n": 8
+  },
+  {
+   "term": "chips",
+   "n": 7
+  },
+  {
+   "term": "megaspeed",
+   "n": 7
+  },
+  {
+   "term": "nvidia",
+   "n": 7
+  },
+  {
+   "term": "2027",
+   "n": 7
   },
   {
    "term": "presidential",
-   "n": 8
-  },
-  {
-   "term": "export",
-   "n": 8
+   "n": 7
   },
   {
    "term": "china",
@@ -260,18 +272,6 @@
   {
    "term": "chip",
    "n": 7
-  },
-  {
-   "term": "israel",
-   "n": 6
-  },
-  {
-   "term": "serbia",
-   "n": 6
-  },
-  {
-   "term": "election",
-   "n": 6
   }
  ],
  "videos": [],
@@ -475,6 +475,70 @@
    "videos": []
   },
   {
+   "title": "A Year in Review",
+   "summary": "Panelists on Washington Week With The Atlantic joined to discuss some of the events of 2026—and what they could mean for the year ahead.",
+   "category": "General",
+   "leans": [
+    -2,
+    -1,
+    0,
+    1
+   ],
+   "span": 3,
+   "n_sources": 5,
+   "balance": {
+    "l": 2,
+    "c": 2,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "Slate",
+     "lean": -2,
+     "label": "Left",
+     "title": "Was 2026 the Year A.I. Paid Off, or Just the Year We Paid for It?",
+     "url": "https://slate.com/podcasts/slate-money/2026/12/stock-market-2026-ai-iran-war-shaped-economy-oil-sam-ro?via=rss"
+    },
+    {
+     "name": "The Atlantic",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "A Year in Review",
+     "url": "https://www.theatlantic.com/national/2026/12/year-in-review-washington-week/689979/?utm_source=feed"
+    },
+    {
+     "name": "CNBC",
+     "lean": 0,
+     "label": "Center",
+     "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+     "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "lean": 0,
+     "label": "Center",
+     "title": "2026 was the year of protest; 2027 can be the year of solutions",
+     "url": "https://www.aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions?traffic_source=rss"
+    },
+    {
+     "name": "National Review",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "2026 in Books: The Year of the Conservative Woman",
+     "url": "https://www.nationalreview.com/article/2026-in-books-the-year-of-the-conservative-woman"
+    }
+   ],
+   "factchecks": [
+    {
+     "org": "FactCheck.org",
+     "title": "The Whoppers of 2026",
+     "link": "https://www.factcheck.org/2026/12/the-whoppers-of-2026/"
+    }
+   ],
+   "videos": []
+  },
+  {
    "title": "Serbia's Student Movement Claims Its Candidate Radomir Saicic Won Presidential Election",
    "summary": "The student movement in Serbia declared a sweeping victory for its candidate Radomir Saicic in the country's presidential election on Sunday, held two months after students toppled former long-ruling strongman Aleksandar Vucic in a seismic political shift.",
    "category": "Politics",
@@ -484,10 +548,10 @@
     2
    ],
    "span": 3,
-   "n_sources": 6,
+   "n_sources": 5,
    "balance": {
     "l": 3,
-    "c": 2,
+    "c": 1,
     "r": 1
    },
    "blindspot": null,
@@ -519,13 +583,6 @@
      "label": "Center",
      "title": "Serbia's student-led movement declares victory in presidential election",
      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "lean": 0,
-     "label": "Center",
-     "title": "Serbia’s Saicic set to win presidential vote",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss"
     },
     {
      "name": "Newsmax",
@@ -590,98 +647,6 @@
      "label": "Right",
      "title": "Six injured in shooting at California Sikh temple, suspect arrested",
      "url": "https://www.foxnews.com/us/3-injured-shooting-california-skih-temple"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "A Year in Review",
-   "summary": "Panelists on Washington Week With The Atlantic joined to discuss some of the events of 2026—and what they could mean for the year ahead.",
-   "category": "General",
-   "leans": [
-    -2,
-    -1,
-    0,
-    1
-   ],
-   "span": 3,
-   "n_sources": 4,
-   "balance": {
-    "l": 2,
-    "c": 1,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Slate",
-     "lean": -2,
-     "label": "Left",
-     "title": "Was 2026 the Year A.I. Paid Off, or Just the Year We Paid for It?",
-     "url": "https://slate.com/podcasts/slate-money/2026/12/stock-market-2026-ai-iran-war-shaped-economy-oil-sam-ro?via=rss"
-    },
-    {
-     "name": "The Atlantic",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "A Year in Review",
-     "url": "https://www.theatlantic.com/national/2026/12/year-in-review-washington-week/689979/?utm_source=feed"
-    },
-    {
-     "name": "CNBC",
-     "lean": 0,
-     "label": "Center",
-     "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
-     "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html"
-    },
-    {
-     "name": "National Review",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "2026 in Books: The Year of the Conservative Woman",
-     "url": "https://www.nationalreview.com/article/2026-in-books-the-year-of-the-conservative-woman"
-    }
-   ],
-   "factchecks": [
-    {
-     "org": "FactCheck.org",
-     "title": "The Whoppers of 2026",
-     "link": "https://www.factcheck.org/2026/12/the-whoppers-of-2026/"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "title": "Times Square's legendary New Year's Eve ball takes on new meaning as countdown to 2027 begins",
-   "summary": "The Times Square New Year's Eve ball debuts new Waterford crystals celebrating \"Infinite Love, Infinite Friendship, and Infinite Adventure\" for 2027.",
-   "category": "General",
-   "leans": [
-    -1,
-    2
-   ],
-   "span": 3,
-   "n_sources": 2,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "ABC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "WATCH:  Countdown to 2027 begins in earnest",
-     "url": "https://abcnews.com/video/139184752/"
-    },
-    {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "Times Square's legendary New Year's Eve ball takes on new meaning as countdown to 2027 begins",
-     "url": "https://www.foxnews.com/lifestyle/times-squares-legendary-new-years-eve-ball-takes-new-meaning-countdown-2027-begins"
     }
    ],
    "factchecks": [],
@@ -796,49 +761,6 @@
      "label": "Lean Right",
      "title": "Israeli airstrike kills top Hezbollah military commander as Eisenkot government takes over",
      "url": "https://www.washingtontimes.com/news/2026/dec/27/israeli-airstrike-kills-top-hezbollah-military-commander-eisenkot/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Mike Tomlin lays out violent playbook Cowboys should follow as NBC colleagues float his name for head coach",
-   "summary": "Mike Tomlin told NBC colleagues to stop saying his name, but his blunt fix for the Dallas Cowboys' soft defense calls for choosing violence in free agency.",
-   "category": "General",
-   "leans": [
-    0,
-    1,
-    2
-   ],
-   "span": 2,
-   "n_sources": 3,
-   "balance": {
-    "l": 0,
-    "c": 1,
-    "r": 2
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Newsweek",
-     "lean": 0,
-     "label": "Center",
-     "title": "Ex-Cowboys Coach Offers Jerry Jones Advice on Next Head Coach",
-     "url": "https://www.newsweek.com/sports/nfl/ex-cowboys-coach-offers-jerry-jones-advice-on-next-head-coach-12878914"
-    },
-    {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Jason Garrett stumps for Mike Tomlin to coach Cowboys as they’re live on NBC — and got priceless response",
-     "url": "https://nypost.com/2026/12/28/sports/jason-garrett-makes-pitch-for-mike-tomlin-to-coach-cowboys/"
-    },
-    {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "Mike Tomlin lays out violent playbook Cowboys should follow as NBC colleagues float his name for head coach",
-     "url": "https://www.foxnews.com/outkick-sports/mike-tomlin-lays-violent-playbook-cowboys-should-follow-nbc-colleagues-float-his-name-head-coach"
     }
    ],
    "factchecks": [],
@@ -1062,28 +984,77 @@
    "videos": []
   },
   {
-   "title": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
-   "summary": "Prosecutors in Singapore brought criminal charges Monday against Megaspeed International, accusing it of conspiring with another company to illegally transfer chips made by American tech giant Nvidia.",
+   "title": "Mike Tomlin lays out violent playbook Cowboys should follow as NBC colleagues float his name for head coach",
+   "summary": "Mike Tomlin told NBC colleagues to stop saying his name, but his blunt fix for the Dallas Cowboys' soft defense calls for choosing violence in free agency.",
+   "category": "General",
+   "leans": [
+    0,
+    2
+   ],
+   "span": 2,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 1,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "Newsweek",
+     "lean": 0,
+     "label": "Center",
+     "title": "Ex-Cowboys Coach Offers Jerry Jones Advice on Next Head Coach",
+     "url": "https://www.newsweek.com/sports/nfl/ex-cowboys-coach-offers-jerry-jones-advice-on-next-head-coach-12878914"
+    },
+    {
+     "name": "Fox News",
+     "lean": 2,
+     "label": "Right",
+     "title": "Mike Tomlin lays out violent playbook Cowboys should follow as NBC colleagues float his name for head coach",
+     "url": "https://www.foxnews.com/outkick-sports/mike-tomlin-lays-violent-playbook-cowboys-should-follow-nbc-colleagues-float-his-name-head-coach"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+   "summary": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
    "category": "Tech",
    "leans": [
     -1,
     0
    ],
    "span": 1,
-   "n_sources": 5,
+   "n_sources": 7,
    "balance": {
-    "l": 1,
+    "l": 3,
     "c": 4,
     "r": 0
    },
    "blindspot": null,
    "sources": [
     {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
+    },
+    {
      "name": "NBC News",
      "lean": -1,
      "label": "Lean Left",
      "title": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
      "url": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693"
+    },
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Megaspeed charged with alleged illegal transfers of Nvidia AI chips",
+     "url": "https://www.cbsnews.com/news/singapore-megapseed-nvidia-charged-ai-chips/"
     },
     {
      "name": "BBC News",
@@ -1629,33 +1600,6 @@
    "videos": []
   },
   {
-   "title": "Nor'easter could disrupt travel as millions head home after Christmas",
-   "summary": "A powerful nor'easter will \"explosively intensify,\" bringing heavy rain and inland snow to parts of the Mid-Atlantic and the Northeast regions, according to the National Weather Service.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NPR",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Nor'easter could disrupt travel as millions head home after Christmas",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
    "summary": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Tyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust. At one point, driver ",
    "category": "World",
@@ -2136,6 +2080,60 @@
      "label": "Lean Left",
      "title": "China racing ahead on EV sales as U.S. tries to pump BYD's brakes",
      "url": "https://www.cbsnews.com/news/china-byd-ev-sales-outpacing-us-60-minutes/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "60 Minutes Transcript: The rise of BYD's Chinese electric cars",
+   "summary": "One of the most popular EVs in the world is unavailable in the United States because of tariffs and restrictions. 60 Minutes headed to China to find out what American drivers are missing.",
+   "category": "World",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "60 Minutes Transcript: The rise of BYD's Chinese electric cars",
+     "url": "https://www.cbsnews.com/news/byd-worlds-top-ev-producer-has-automakers-outside-china-raising-alarms-60-minutes-transcript/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Donations pour in to help Ukraine's stolen children after 60 Minutes report | 60 Minutes",
+   "summary": "Donations poured in after 60 Minutes reported on Yale University's war crime investigation to find the Ukrainian children carried off to Russia. It's enough to fund the team's work for months more.",
+   "category": "World",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Donations pour in to help Ukraine's stolen children after 60 Minutes report | 60 Minutes",
+     "url": "https://www.cbsnews.com/video/donations-helping-ukraine-children-60-minutes-video-2026-12-27/"
     }
    ],
    "factchecks": [],
