@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T15:07:39Z",
- "generated_human": "Dec 31, 2026 · 15:07 UTC",
+ "generated": "2026-12-31T16:05:32Z",
+ "generated_human": "Dec 31, 2026 · 16:05 UTC",
  "sources": [
   {
    "name": "NPR",
@@ -45,6 +45,20 @@
    "count": 12
   },
   {
+   "name": "Politico",
+   "lean": -1,
+   "label": "Lean Left",
+   "fact": "High",
+   "count": 12
+  },
+  {
+   "name": "Vox",
+   "lean": -2,
+   "label": "Left",
+   "fact": "Mostly",
+   "count": 10
+  },
+  {
    "name": "Slate",
    "lean": -2,
    "label": "Left",
@@ -60,13 +74,6 @@
   },
   {
    "name": "The Atlantic",
-   "lean": -1,
-   "label": "Lean Left",
-   "fact": "High",
-   "count": 12
-  },
-  {
-   "name": "Time",
    "lean": -1,
    "label": "Lean Left",
    "fact": "High",
@@ -129,13 +136,6 @@
    "count": 12
   },
   {
-   "name": "New York Post",
-   "lean": 1,
-   "label": "Lean Right",
-   "fact": "Mixed",
-   "count": 12
-  },
-  {
    "name": "Washington Examiner",
    "lean": 1,
    "label": "Lean Right",
@@ -192,20 +192,20 @@
    "count": 12
   }
  ],
- "n_articles": 313,
+ "n_articles": 314,
  "n_videos": 140,
  "trending": [
   {
    "term": "trump",
-   "n": 21
-  },
-  {
-   "term": "2026",
-   "n": 16
+   "n": 24
   },
   {
    "term": "cuba",
    "n": 16
+  },
+  {
+   "term": "2026",
+   "n": 15
   },
   {
    "term": "strikes",
@@ -217,7 +217,7 @@
   },
   {
    "term": "iran",
-   "n": 8
+   "n": 9
   },
   {
    "term": "epstein",
@@ -225,22 +225,6 @@
   },
   {
    "term": "california",
-   "n": 7
-  },
-  {
-   "term": "americans",
-   "n": 7
-  },
-  {
-   "term": "china",
-   "n": 7
-  },
-  {
-   "term": "attack",
-   "n": 7
-  },
-  {
-   "term": "storm",
    "n": 6
   },
   {
@@ -248,7 +232,7 @@
    "n": 6
   },
   {
-   "term": "cuban",
+   "term": "americans",
    "n": 6
   },
   {
@@ -256,144 +240,160 @@
    "n": 6
   },
   {
-   "term": "social",
-   "n": 6
+   "term": "storm",
+   "n": 5
+  },
+  {
+   "term": "least",
+   "n": 5
+  },
+  {
+   "term": "ceasefire",
+   "n": 5
+  },
+  {
+   "term": "ukraine",
+   "n": 5
+  },
+  {
+   "term": "ranch",
+   "n": 5
   }
  ],
  "videos": [
   {
-   "videoId": "-rUTHh6eocg",
-   "title": "The trials that captivated the nation: The Year 2026",
-   "thumb": "https://i.ytimg.com/vi/-rUTHh6eocg/hqdefault.jpg",
-   "channel": "ABC News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "kdE7ZHASTNs",
-   "title": "Jerusalem Daily: Ben-Gvir boasts of 20,000 home demolitions | AJ #shorts",
-   "thumb": "https://i.ytimg.com/vi/kdE7ZHASTNs/hqdefault.jpg",
-   "channel": "Al Jazeera",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "v1cVx2GHNgI",
-   "title": "NYPD heightened plans to keep New Year's celebrations safe",
-   "thumb": "https://i.ytimg.com/vi/v1cVx2GHNgI/hqdefault.jpg",
-   "channel": "ABC News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "RY82EWcXEdo",
-   "title": "Berlin police are on high alert ahead of New Year’s Eve | DW News",
-   "thumb": "https://i.ytimg.com/vi/RY82EWcXEdo/hqdefault.jpg",
-   "channel": "DW News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "MsbR-UkLL04",
-   "title": "Rose Parade CEO on event’s preparations after postponement",
-   "thumb": "https://i.ytimg.com/vi/MsbR-UkLL04/hqdefault.jpg",
-   "channel": "NBC News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "QJbqJOkLds8",
-   "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold | BBC News",
-   "thumb": "https://i.ytimg.com/vi/QJbqJOkLds8/hqdefault.jpg",
-   "channel": "BBC News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "xf2yNTfqI3s",
-   "title": "LIVE: Seoul welcomes 2027 with countdown at Lotte World Tower",
-   "thumb": "https://i.ytimg.com/vi/xf2yNTfqI3s/hqdefault.jpg",
-   "channel": "Reuters",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "wzG6Pzh3O9s",
-   "title": "2026 was a tough year for cruises. Next year, take trains",
-   "thumb": "https://i.ytimg.com/vi/wzG6Pzh3O9s/hqdefault.jpg",
-   "channel": "CNN",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "4EKuZt8mO7g",
-   "title": "At least 65 killed after avalanche buries remote village in Indian-controlled Kashmir",
-   "thumb": "https://i.ytimg.com/vi/4EKuZt8mO7g/hqdefault.jpg",
-   "channel": "AP",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "lCRFVyXUHeI",
-   "title": "Malaysia New Year 2027: LIVE countdown and fireworks in Kuala Lumpur",
-   "thumb": "https://i.ytimg.com/vi/lCRFVyXUHeI/hqdefault.jpg",
-   "channel": "AP",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "Tsxj_11NCF8",
-   "title": "At least 65 DEAD after massive avalanche",
-   "thumb": "https://i.ytimg.com/vi/Tsxj_11NCF8/hqdefault.jpg",
+   "videoId": "8-5ld24greU",
+   "title": "NEW DETAILS: Trump holds HIGH-STAKES meeting on Iran",
+   "thumb": "https://i.ytimg.com/vi/8-5ld24greU/hqdefault.jpg",
    "channel": "Fox News",
    "lean": 2,
    "label": "Right"
   },
   {
-   "videoId": "9HAA9pCK42E",
-   "title": "60 feared dead after avalanche in Indian Kashmir",
-   "thumb": "https://i.ytimg.com/vi/9HAA9pCK42E/hqdefault.jpg",
+   "videoId": "0W3EYTcSkPQ",
+   "title": "Trump sends war powers notification on Cuba to Congress",
+   "thumb": "https://i.ytimg.com/vi/0W3EYTcSkPQ/hqdefault.jpg",
    "channel": "NBC News",
    "lean": -1,
    "label": "Lean Left"
   },
   {
-   "videoId": "6nwd6BAgBoQ",
-   "title": "Feet of snow, blizzard conditions shut slopes at California ski resorts",
-   "thumb": "https://i.ytimg.com/vi/6nwd6BAgBoQ/hqdefault.jpg",
-   "channel": "CNN",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "v_7KU_MO91g",
-   "title": "Buried under snow: Rescuers search for missing in Kashmir avalanche",
-   "thumb": "https://i.ytimg.com/vi/v_7KU_MO91g/hqdefault.jpg",
+   "videoId": "oZIyHNnpFSs",
+   "title": "LIVE: Beijing rings in New Year with bell-ringing and drum ceremony",
+   "thumb": "https://i.ytimg.com/vi/oZIyHNnpFSs/hqdefault.jpg",
    "channel": "Reuters",
    "lean": 0,
    "label": "Center"
   },
   {
-   "videoId": "AMv24ILVSNo",
+   "videoId": "PGnnBnJMGHM",
+   "title": "WATCH LIVE: Los Angeles shares massive winter storm preparation plan, with inches of rain expected",
+   "thumb": "https://i.ytimg.com/vi/PGnnBnJMGHM/hqdefault.jpg",
+   "channel": "PBS NewsHour",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "7flBdWW0m9o",
+   "title": "LIVE: Mayor of LA provides updates on upcoming storm",
+   "thumb": "https://i.ytimg.com/vi/7flBdWW0m9o/hqdefault.jpg",
+   "channel": "Reuters",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "IIz9c_PHpqw",
    "title": "Snapchat's $500 million settlement over claims of being addictive to children",
-   "thumb": "https://i.ytimg.com/vi/AMv24ILVSNo/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/IIz9c_PHpqw/hqdefault.jpg",
    "channel": "ABC News",
    "lean": -1,
    "label": "Lean Left"
   },
   {
-   "videoId": "WYrDIICbcaE",
-   "title": "New Year's Eve Celebrations Around the World 2027",
-   "thumb": "https://i.ytimg.com/vi/WYrDIICbcaE/hqdefault.jpg",
+   "videoId": "baBvLaygI98",
+   "title": "Dhaka protesters rally against alleged Indian interference in Bangladesh",
+   "thumb": "https://i.ytimg.com/vi/baBvLaygI98/hqdefault.jpg",
+   "channel": "AP",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "n3sYyrAJRDA",
+   "title": "Explosion at Texas facility triggers hazmat fire, forces half-mile evacuation zone",
+   "thumb": "https://i.ytimg.com/vi/n3sYyrAJRDA/hqdefault.jpg",
+   "channel": "Fox News",
+   "lean": 2,
+   "label": "Right"
+  },
+  {
+   "videoId": "9dTAQs8cQcs",
+   "title": "What are US President Donald Trump's military options in Cuba? | The Security Brief",
+   "thumb": "https://i.ytimg.com/vi/9dTAQs8cQcs/hqdefault.jpg",
+   "channel": "BBC News",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "NbBQi2efLf8",
+   "title": "Happy New Year from Seoul, South Korea",
+   "thumb": "https://i.ytimg.com/vi/NbBQi2efLf8/hqdefault.jpg",
    "channel": "ABC News",
    "lean": -1,
    "label": "Lean Left"
+  },
+  {
+   "videoId": "rvU_lMPWc-I",
+   "title": "Iran foreign minister: 'Our powerful armed forces are loaded and locked'",
+   "thumb": "https://i.ytimg.com/vi/rvU_lMPWc-I/hqdefault.jpg",
+   "channel": "Sky News",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "Y_qcVfXCEYU",
+   "title": "South Korea New Year 2027: LIVE countdown and fireworks in Seoul",
+   "thumb": "https://i.ytimg.com/vi/Y_qcVfXCEYU/hqdefault.jpg",
+   "channel": "AP",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "vrhts1kuPaM",
+   "title": "Japan New Year 2027: LIVE celebrations in Kyoto",
+   "thumb": "https://i.ytimg.com/vi/vrhts1kuPaM/hqdefault.jpg",
+   "channel": "AP",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "Jd_cU9ohrfI",
+   "title": "Germany's New Year's Eve fireworks spark growing calls for a ban",
+   "thumb": "https://i.ytimg.com/vi/Jd_cU9ohrfI/hqdefault.jpg",
+   "channel": "Al Jazeera",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "ga8TYglBZ5M",
+   "title": "Scores dead after bus accident in northeast Turkey",
+   "thumb": "https://i.ytimg.com/vi/ga8TYglBZ5M/hqdefault.jpg",
+   "channel": "Reuters",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "_uOddTFTVgo",
+   "title": "China New Year 2027: LIVE countdown and celebrations",
+   "thumb": "https://i.ytimg.com/vi/_uOddTFTVgo/hqdefault.jpg",
+   "channel": "AP",
+   "lean": 0,
+   "label": "Center"
   }
  ],
  "stories": [
   {
-   "title": "Americans Oppose Trump’s Cuba Strikes 2 to 1",
-   "summary": "President Donald Trump has repeatedly claimed that Cuba is a threat to national security, but his latest military campaign isn’t sitting well with most Americans, according to a new poll from The Washington Post. In a random sample of over 1,000 US adults, 58 percent opposed the ",
+   "title": "Trump bombed Cuba. What comes next?",
+   "summary": "This story appeared in Today, Explained, a daily newsletter that helps you understand the most compelling news and stories of the day. Subscribe here. I’m struggling to find metaphors that adequately convey the cartoonish military imbalance between the US and Cuba. It’s like Davi",
    "category": "Politics",
    "leans": [
     -2,
@@ -406,11 +406,25 @@
    "n_sources": 17,
    "balance": {
     "l": 7,
-    "c": 6,
-    "r": 4
+    "c": 5,
+    "r": 5
    },
    "blindspot": null,
    "sources": [
+    {
+     "name": "Vox",
+     "lean": -2,
+     "label": "Left",
+     "title": "Trump bombed Cuba. What comes next?",
+     "url": "https://www.vox.com/today-explained-newsletter/515907/cuba-strikes-whats-next"
+    },
+    {
+     "name": "Vox",
+     "lean": -2,
+     "label": "Left",
+     "title": "What Trump’s Cuba strikes are really about",
+     "url": "https://www.vox.com/politics/515957/why-trump-bombed-cuba-war-strikes"
+    },
     {
      "name": "Mother Jones",
      "lean": -2,
@@ -440,13 +454,6 @@
      "url": "https://www.today.com/video/trump-reportedly-weighing-new-strikes-against-iran-276136005819"
     },
     {
-     "name": "ABC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "White House sends war powers notification on Cuba to Congress",
-     "url": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
-    },
-    {
      "name": "PBS NewsHour",
      "lean": -1,
      "label": "Lean Left",
@@ -461,6 +468,27 @@
      "url": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision"
     },
     {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Inside Cuba, reporter describes reaction to U.S. strikes",
+     "url": "https://www.pbs.org/newshour/show/inside-cuba-reporter-describes-reaction-to-u-s-strikes"
+    },
+    {
+     "name": "Politico",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "What’s next after the Cuba strikes",
+     "url": "https://www.politico.com/video/2026/12/29/whats-next-after-the-cuba-strikes-2262478"
+    },
+    {
+     "name": "Politico",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
+     "url": "https://www.politico.com/news/2026/12/28/2028-democrats-seize-trump-cuba-strikes-01228993"
+    },
+    {
      "name": "The Atlantic",
      "lean": -1,
      "label": "Lean Left",
@@ -468,18 +496,18 @@
      "url": "https://www.theatlantic.com/podcasts/2026/12/what-trump-wants-from-cuba/689993/?utm_source=feed"
     },
     {
-     "name": "Time",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Trump’s Cuba Strikes Draw Mixed Responses from Republicans",
-     "url": "https://time.com/article/2026/12/29/trump-cuba-strike-attack-response-republicans/"
-    },
-    {
      "name": "BBC News",
      "lean": 0,
      "label": "Center",
      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "Iran warns US against renewed strikes as oil prices jump",
+     "url": "https://thehill.com/policy/international/6309563-iran-warning-renewed-strikes-retaliation-oil-prices/"
     },
     {
      "name": "The Hill",
@@ -517,20 +545,6 @@
      "url": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss"
     },
     {
-     "name": "Newsweek",
-     "lean": 0,
-     "label": "Center",
-     "title": "Trump’s Cuba Strikes Spark Mortgage Rate Fears: What Homebuyers Should Know",
-     "url": "https://www.newsweek.com/trump-cuba-strikes-spark-mortgage-rate-fears-what-homebuyers-should-know-12902268"
-    },
-    {
-     "name": "Reason",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Trump's Strikes Against Cuba Might Be Even Less Popular Than His War With Iran",
-     "url": "https://reason.com/2026/12/30/trumps-strikes-against-cuba-might-be-even-less-popular-than-his-war-with-iran/"
-    },
-    {
      "name": "Washington Examiner",
      "lean": 1,
      "label": "Lean Right",
@@ -559,6 +573,20 @@
      "url": "https://www.washingtontimes.com/news/2026/dec/30/cuba-answers-trump-ultimatum-dissident-crackdown/"
     },
     {
+     "name": "Fox News",
+     "lean": 2,
+     "label": "Right",
+     "title": "Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes",
+     "url": "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes"
+    },
+    {
+     "name": "The Daily Wire",
+     "lean": 2,
+     "label": "Right",
+     "title": "‘My Responsibility To Protect Americans’: Trump Formally Notifies Congress After Cuba Strikes",
+     "url": "https://www.dailywire.com/news/my-responsibility-to-protect-americans-trump-formally-notifies-congress-after-cuba-strikes"
+    },
+    {
      "name": "Newsmax",
      "lean": 2,
      "label": "Right",
@@ -585,20 +613,28 @@
    ],
    "videos": [
     {
-     "videoId": "h7RumZU_mFg",
-     "title": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
-     "thumb": "https://i.ytimg.com/vi/h7RumZU_mFg/hqdefault.jpg",
-     "channel": "PBS NewsHour",
-     "lean": -1,
-     "label": "Lean Left"
+     "videoId": "rvU_lMPWc-I",
+     "title": "Iran foreign minister: 'Our powerful armed forces are loaded and locked'",
+     "thumb": "https://i.ytimg.com/vi/rvU_lMPWc-I/hqdefault.jpg",
+     "channel": "Sky News",
+     "lean": 0,
+     "label": "Center"
     },
     {
-     "videoId": "Bvc_p25KY4Q",
-     "title": "JUST IN: Trump reportedly weighs MAJOR new Iran strikes",
-     "thumb": "https://i.ytimg.com/vi/Bvc_p25KY4Q/hqdefault.jpg",
-     "channel": "Fox News",
-     "lean": 2,
-     "label": "Right"
+     "videoId": "9dTAQs8cQcs",
+     "title": "What are US President Donald Trump's military options in Cuba? | The Security Brief",
+     "thumb": "https://i.ytimg.com/vi/9dTAQs8cQcs/hqdefault.jpg",
+     "channel": "BBC News",
+     "lean": 0,
+     "label": "Center"
+    },
+    {
+     "videoId": "0W3EYTcSkPQ",
+     "title": "Trump sends war powers notification on Cuba to Congress",
+     "thumb": "https://i.ytimg.com/vi/0W3EYTcSkPQ/hqdefault.jpg",
+     "channel": "NBC News",
+     "lean": -1,
+     "label": "Lean Left"
     }
    ]
   },
@@ -609,6 +645,7 @@
    "leans": [
     -2,
     0,
+    1,
     2
    ],
    "span": 4,
@@ -642,18 +679,11 @@
      "url": "https://thehill.com/homenews/6297826-the-hills-2026-photos-of-the-year/"
     },
     {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "OutKick's winners and losers of 2026: From Sophie Cunningham and US hockey gold to Mike McCarthy",
-     "url": "https://www.foxnews.com/outkick-sports/outkick-winners-losers-2026-sophie-cunningham-us-hockey-gold-mike-mccarthy"
-    },
-    {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "Hollywood stars who died in 2026: PHOTOS",
-     "url": "https://www.foxnews.com/entertainment/hollywood-stars-who-died-2026-photos"
+     "name": "Reason",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "2026 Was a Strange and Extraordinary Year for the Death Penalty in America",
+     "url": "https://reason.com/2026/12/31/2026-was-a-strange-and-extraordinary-year-for-the-death-penalty-in-america/"
     },
     {
      "name": "The Daily Wire",
@@ -702,6 +732,13 @@
      "name": "CBS News",
      "lean": -1,
      "label": "Lean Left",
+     "title": "Ukraine, Russia swap prisoners as New Year's ceasefire takes hold",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/"
+    },
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
      "title": "Russia and Ukraine swap more prisoners as New Year's ceasefire starts",
      "url": "https://www.cbsnews.com/video/russia-and-ukraine-swap-more-prisoners-as-new-years-ceasefire-starts/"
     },
@@ -730,20 +767,20 @@
    "factchecks": [],
    "videos": [
     {
-     "videoId": "GVxPbomsJy4",
-     "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
-     "thumb": "https://i.ytimg.com/vi/GVxPbomsJy4/hqdefault.jpg",
-     "channel": "PBS NewsHour",
-     "lean": -1,
-     "label": "Lean Left"
-    },
-    {
      "videoId": "QJbqJOkLds8",
      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold | BBC News",
      "thumb": "https://i.ytimg.com/vi/QJbqJOkLds8/hqdefault.jpg",
      "channel": "BBC News",
      "lean": 0,
      "label": "Center"
+    },
+    {
+     "videoId": "GVxPbomsJy4",
+     "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
+     "thumb": "https://i.ytimg.com/vi/GVxPbomsJy4/hqdefault.jpg",
+     "channel": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left"
     },
     {
      "videoId": "bFW7p6LJV98",
@@ -813,6 +850,63 @@
    "videos": []
   },
   {
+   "title": "Boebert Rips Trump Over Veto of Colorado Water Bill",
+   "summary": "President Donald Trump vetoed three bills Wednesday, including bipartisan legislation to help bring clean drinking water to communities in southeastern Colorado, drawing criticism from former Rep. Lauren Boebert, R-Colo.",
+   "category": "Politics",
+   "leans": [
+    -1,
+    0,
+    2
+   ],
+   "span": 3,
+   "n_sources": 5,
+   "balance": {
+    "l": 2,
+    "c": 2,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "What's in the chip bill that Trump says he won't sign?",
+     "url": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/"
+    },
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump signs bill banning Chinese autos from US for at least 15 years",
+     "url": "https://abcnews.com/Business/wireStory/trump-signs-bill-banning-chinese-autos-us-15-139280257"
+    },
+    {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "Trump signs legislation to ban Chinese cars from US market",
+     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "CNBC",
+     "lean": 0,
+     "label": "Center",
+     "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+     "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html"
+    },
+    {
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "Boebert Rips Trump Over Veto of Colorado Water Bill",
+     "url": "https://www.newsmax.com/newsfront/donald-trump-veto-colorado/2026/12/30/id/1281215"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
    "title": "The New Year’s Resolution That Could Change Everything This Year",
    "summary": "This post is sponsored by Hallow, our friends here at Upstream. It’s that time of the year when we scroll through our phones like the Pillsbury Doughboy hovering over “annual gym membership” like our lives depend on it. But we’d also like to bring home a little more bacon (and sa",
    "category": "General",
@@ -853,14 +947,13 @@
    "category": "General",
    "leans": [
     -1,
-    0,
     1
    ],
    "span": 2,
-   "n_sources": 5,
+   "n_sources": 4,
    "balance": {
     "l": 3,
-    "c": 1,
+    "c": 0,
     "r": 1
    },
    "blindspot": null,
@@ -887,13 +980,6 @@
      "url": "https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade"
     },
     {
-     "name": "Newsweek",
-     "lean": 0,
-     "label": "Center",
-     "title": "Solar Storm Could Hit Earth on New Year's Day",
-     "url": "https://www.newsweek.com/solar-storm-could-hit-earth-new-years-day-12903431"
-    },
-    {
      "name": "Washington Times",
      "lean": 1,
      "label": "Lean Right",
@@ -905,8 +991,8 @@
    "videos": []
   },
   {
-   "title": "Sydney Sweeney’s most controversial moments of 2026",
-   "summary": "Sydney Sweeney had an impressive 2026 in TV and film, from the third and final season of HBO’s “Euphoria” to the box office success of “The Housemaid.” The sequel “The Housemaid’s Secret,” co-starring Kirsten Dunst, is underway. However, it was Sweeney’s other projects that stirr",
+   "title": "Watch live: NCPC weighs Trump’s DC projects in final meeting of 2026",
+   "summary": "The National Capital Planning Commission (NCPC) will convene Thursday for a special New Year’s Eve meeting to consider several of President Trump’s plans to reshape the nation’s capital. On the agenda are proposals to overhaul East Potomac Park’s public golf courses, redevelop th",
    "category": "Politics",
    "leans": [
     -1,
@@ -926,47 +1012,42 @@
      "name": "NBC News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Midterm surprises, AI backlash and games heard ‘round the world: The 2026-in-review news quiz",
-     "url": "https://www.nbcnews.com/news/news-quiz/midterm-surprises-ai-backlash-games-heard-world-2026-review-news-quiz-rcna616826"
+     "title": "Four of Trump’s D.C. construction projects up for vote at unusual New Year’s Eve planning meeting",
+     "url": "https://www.nbcnews.com/politics/trump-administration/national-capital-planning-commission-east-potomac-park-golf-course-rcna617050"
     },
     {
-     "name": "NBC News",
+     "name": "PBS NewsHour",
      "lean": -1,
      "label": "Lean Left",
-     "title": "What the world watched, celebrated and mourned in 2026",
-     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/year-in-culture-2026-top-moments-rcna611380"
+     "title": "WATCH LIVE: Federal planning commission votes on Trump's embattled D.C. construction projects",
+     "url": "https://www.pbs.org/newshour/politics/watch-live-federal-planning-commission-votes-on-trumps-embattled-d-c-construction-projects"
     },
     {
-     "name": "Time",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "11 News Moments That Shaped 2026",
-     "url": "https://time.com/article/2026/12/30/2026-news-moments-defining/"
-    },
-    {
-     "name": "The Christian Science Monitor",
+     "name": "The Hill",
      "lean": 0,
      "label": "Center",
-     "title": "In 2026, covering the forces driving world news",
-     "url": "https://www.csmonitor.com/World/2026/1228/international-news-coverage-2026-reporters?icid=rss"
+     "title": "Watch live: NCPC weighs Trump’s DC projects in final meeting of 2026",
+     "url": "https://thehill.com/homenews/administration/6309699-watch-live-national-capital-planning-commission-new-years-eve-meeting-donald-trump-dc-projects/"
     },
     {
-     "name": "The Christian Science Monitor",
-     "lean": 0,
-     "label": "Center",
-     "title": "Our World: The week of Dec. 28, 2026",
-     "url": "https://www.csmonitor.com/World/2026/1228/south-korea-gambia-russia-britain?icid=rss"
-    },
-    {
-     "name": "New York Post",
+     "name": "Washington Times",
      "lean": 1,
      "label": "Lean Right",
-     "title": "Sydney Sweeney’s most controversial moments of 2026",
-     "url": "https://pagesix.com/video/sydney-sweeneys-most-controversial-moments-of-2026/"
+     "title": "Judge allows planning commission meeting to move forward to approve Trump-supported projects",
+     "url": "https://www.washingtontimes.com/news/2026/dec/30/planning-commission-meeting-allowed-judge-move-forward-approve-trump/"
     }
    ],
    "factchecks": [],
-   "videos": []
+   "videos": [
+    {
+     "videoId": "PZBnnMFtrXI",
+     "title": "WATCH LIVE: Federal planning commission votes on Trump’s embattled DC construction projects",
+     "thumb": "https://i.ytimg.com/vi/PZBnnMFtrXI/hqdefault.jpg",
+     "channel": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left"
+    }
+   ]
   },
   {
    "title": "Democrats and Republicans are looking to 2027 with surprisingly similar hope",
@@ -978,9 +1059,9 @@
     0
    ],
    "span": 2,
-   "n_sources": 4,
+   "n_sources": 3,
    "balance": {
-    "l": 3,
+    "l": 2,
     "c": 1,
     "r": 0
    },
@@ -1001,13 +1082,6 @@
      "url": "https://abcnews.com/video/139281128/"
     },
     {
-     "name": "Time",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Why 2027 Is a Pivotal Election Year for Europe—and the Races You Need to Watch",
-     "url": "https://time.com/article/2026/12/31/why-2027-is-a-pivotal-election-year-for-europe/"
-    },
-    {
      "name": "Axios",
      "lean": 0,
      "label": "Center",
@@ -1017,158 +1091,6 @@
    ],
    "factchecks": [],
    "videos": []
-  },
-  {
-   "title": "Watch live: NCPC weighs Trump’s DC projects in final meeting of 2026",
-   "summary": "The National Capital Planning Commission (NCPC) will convene Thursday for a special New Year’s Eve meeting to consider several of President Trump’s plans to reshape the nation’s capital. On the agenda are proposals to overhaul East Potomac Park’s public golf courses, redevelop th",
-   "category": "Politics",
-   "leans": [
-    -1,
-    0,
-    1
-   ],
-   "span": 2,
-   "n_sources": 3,
-   "balance": {
-    "l": 1,
-    "c": 1,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Four of Trump’s D.C. construction projects up for vote at unusual New Year’s Eve planning meeting",
-     "url": "https://www.nbcnews.com/politics/trump-administration/national-capital-planning-commission-east-potomac-park-golf-course-rcna617050"
-    },
-    {
-     "name": "The Hill",
-     "lean": 0,
-     "label": "Center",
-     "title": "Watch live: NCPC weighs Trump’s DC projects in final meeting of 2026",
-     "url": "https://thehill.com/homenews/administration/6309699-watch-live-national-capital-planning-commission-new-years-eve-meeting-donald-trump-dc-projects/"
-    },
-    {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Judge allows planning commission meeting to move forward to approve Trump-supported projects",
-     "url": "https://www.washingtontimes.com/news/2026/dec/30/planning-commission-meeting-allowed-judge-move-forward-approve-trump/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Trump shocks markets with new copper tariffs, causing prices to surge",
-   "summary": "Copper prices surged as President Donald Trump rolled out new tariffs, while oil jumped after reports said the president was considering more strikes on Iran.",
-   "category": "World",
-   "leans": [
-    -1,
-    0,
-    1
-   ],
-   "span": 2,
-   "n_sources": 3,
-   "balance": {
-    "l": 1,
-    "c": 1,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Trump shocks markets with new copper tariffs, causing prices to surge",
-     "url": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217"
-    },
-    {
-     "name": "CNBC",
-     "lean": 0,
-     "label": "Center",
-     "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-     "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
-    },
-    {
-     "name": "New York Post",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Trump slaps 15% tariff on copper imports starting New Year’s Day — here’s what could get more expensive",
-     "url": "https://nypost.com/2026/12/31/business/trump-slaps-15-tariff-on-copper-imports-starting-new-years-day-heres-what-could-get-more-expensive/"
-    }
-   ],
-   "factchecks": [],
-   "videos": [
-    {
-     "videoId": "K3Cpi2YQX30",
-     "title": "Trump jolts markets with copper tariffs, Iran discussions | Reuters World News",
-     "thumb": "https://i.ytimg.com/vi/K3Cpi2YQX30/hqdefault.jpg",
-     "channel": "Reuters",
-     "lean": 0,
-     "label": "Center"
-    }
-   ]
-  },
-  {
-   "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
-   "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes ",
-   "category": "Politics",
-   "leans": [
-    -1,
-    0
-   ],
-   "span": 1,
-   "n_sources": 3,
-   "balance": {
-    "l": 2,
-    "c": 1,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
-     "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
-    },
-    {
-     "name": "Time",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Cuban President Vows to ‘Never Surrender’ as U.S. Embassy in Havana Issues Fresh Advisory",
-     "url": "https://time.com/article/2026/12/31/surrender-never-cuban-president-us-embassy-havana-warning/"
-    },
-    {
-     "name": "The Hill",
-     "lean": 0,
-     "label": "Center",
-     "title": "Americans should consider leaving Cuba, US Embassy says",
-     "url": "https://thehill.com/policy/international/6309429-us-cuba-strikes-americans-travel-advisory/"
-    }
-   ],
-   "factchecks": [
-    {
-     "org": "Snopes",
-     "title": "Did Cuban shipyard struck by US make fuel-saving stoves? What we know",
-     "link": "https://www.snopes.com/news/2026/12/30/cuba-shipyard-strikes-stoves/"
-    }
-   ],
-   "videos": [
-    {
-     "videoId": "n-zruLTt9fE",
-     "title": "Cuban president vows no surrender to US pressure | BBC News",
-     "thumb": "https://i.ytimg.com/vi/n-zruLTt9fE/hqdefault.jpg",
-     "channel": "BBC News",
-     "lean": 0,
-     "label": "Center"
-    }
-   ]
   },
   {
    "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
@@ -1228,10 +1150,61 @@
      "label": "Center"
     },
     {
-     "videoId": "2RwYB4-4exs",
-     "title": "At least 60 feared dead in avalanche in Indian-administered Kashmir",
-     "thumb": "https://i.ytimg.com/vi/2RwYB4-4exs/hqdefault.jpg",
+     "videoId": "zRQw3WZYmMs",
+     "title": "At least 65 feared dead in Indian-administered Kashmir avalanche",
+     "thumb": "https://i.ytimg.com/vi/zRQw3WZYmMs/hqdefault.jpg",
      "channel": "Sky News",
+     "lean": 0,
+     "label": "Center"
+    }
+   ]
+  },
+  {
+   "title": "Trump levels 15 percent tariffs on refined copper imports",
+   "summary": "The United States will impose a 15-percent tariff on refined copper imports in 2027, the White House announced Wednesday, adding that these tariffs will increase to 30 percent in 2028. Citing concerns about U.S. reliance on foreign copper refining industries, the White House rele",
+   "category": "Politics",
+   "leans": [
+    -1,
+    0
+   ],
+   "span": 1,
+   "n_sources": 3,
+   "balance": {
+    "l": 1,
+    "c": 2,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump shocks markets with new copper tariffs, causing prices to surge",
+     "url": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217"
+    },
+    {
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "Trump levels 15 percent tariffs on refined copper imports",
+     "url": "https://thehill.com/homenews/administration/6309784-us-imposes-refined-copper-tariffs/"
+    },
+    {
+     "name": "CNBC",
+     "lean": 0,
+     "label": "Center",
+     "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+     "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "K3Cpi2YQX30",
+     "title": "Trump jolts markets with copper tariffs, Iran discussions | Reuters World News",
+     "thumb": "https://i.ytimg.com/vi/K3Cpi2YQX30/hqdefault.jpg",
+     "channel": "Reuters",
      "lean": 0,
      "label": "Center"
     }
@@ -1280,9 +1253,9 @@
    "videos": []
   },
   {
-   "title": "Massive winter storm slams Southern California after bringing blizzard conditions to mountains",
-   "summary": "The wild weather will disrupt New Year's plans across California with several more days of soaking rains and powerful winds.",
-   "category": "General",
+   "title": "What the world watched, celebrated and mourned in 2026",
+   "summary": "Bad Bunny made history (twice), America fell in love with hockey (and fictional hockey romances) and Taylor Swift pulled off the wedding of the year without the public ever getting a glimpse of her dress.",
+   "category": "Economy",
    "leans": [
     -1,
     0
@@ -1295,98 +1268,37 @@
     "r": 0
    },
    "blindspot": null,
-   "sources": [
-    {
-     "name": "ABC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Southern California braces for storm and potentially life-threatening flooding",
-     "url": "https://abcnews.com/US/southern-california-braces-new-years-storm-potentially-life/story?id=139278282"
-    },
-    {
-     "name": "CNBC",
-     "lean": 0,
-     "label": "Center",
-     "title": "Massive winter storm slams Southern California after bringing blizzard conditions to mountains",
-     "url": "https://www.cnbc.com/2026/12/31/winter-storm-slams-southern-california.html"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Snap joins Meta in striking historic social media settlement over child safety",
-   "summary": "Snap Inc. on Wednesday said it struck a settlement with a bipartisan group of 39 state and local attorneys general to resolve a child safety lawsuit . Why it matters : The historic agreement will force the tech platform to make notable changes to its products and features, which ",
-   "category": "Tech",
-   "leans": [
-    -1,
-    0
-   ],
-   "span": 1,
-   "n_sources": 2,
-   "balance": {
-    "l": 1,
-    "c": 1,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "PBS NewsHour",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
-     "url": "https://www.pbs.org/newshour/nation/snap-settles-with-dozens-of-states-as-social-media-faces-growing-pushback-from-parents-and-lawmakers"
-    },
-    {
-     "name": "Axios",
-     "lean": 0,
-     "label": "Center",
-     "title": "Snap joins Meta in striking historic social media settlement over child safety",
-     "url": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Growing Concern for Stranded Americans in Cuba After US Strike",
-   "summary": "Americans stranded in Cuba are now being warned by The State Department to shelter in place after the U.S. strikes on the island on Monday. This comes as President Donald Trump warns the U.S. remains ready to respond if Cuba retaliates. NBC’s Gabe Gutierrez reports for TODAY.",
-   "category": "World",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 2,
-   "balance": {
-    "l": 2,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": "right",
    "sources": [
     {
      "name": "NBC News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Growing Concern for Stranded Americans in Cuba After US Strike",
-     "url": "https://www.today.com/video/growing-concern-for-stranded-americans-in-cuba-after-us-strike-276134981882"
+     "title": "Midterm surprises, AI backlash and games heard ‘round the world: The 2026-in-review news quiz",
+     "url": "https://www.nbcnews.com/news/news-quiz/midterm-surprises-ai-backlash-games-heard-world-2026-review-news-quiz-rcna616826"
     },
     {
-     "name": "Time",
+     "name": "NBC News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Was the U.S. Strike on Cuba Legal? Here’s What Experts Say",
-     "url": "https://time.com/article/2026/12/30/us-strike-cuba-legal-constitution-international-law/"
-    }
-   ],
-   "factchecks": [
+     "title": "What the world watched, celebrated and mourned in 2026",
+     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/year-in-culture-2026-top-moments-rcna611380"
+    },
     {
-     "org": "FactCheck.org",
-     "title": "Did Trump Need Congressional Authorization for Military Strike on Cuba?",
-     "link": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/"
+     "name": "The Christian Science Monitor",
+     "lean": 0,
+     "label": "Center",
+     "title": "In 2026, covering the forces driving world news",
+     "url": "https://www.csmonitor.com/World/2026/1228/international-news-coverage-2026-reporters?icid=rss"
+    },
+    {
+     "name": "The Christian Science Monitor",
+     "lean": 0,
+     "label": "Center",
+     "title": "Our World: The week of Dec. 28, 2026",
+     "url": "https://www.csmonitor.com/World/2026/1228/south-korea-gambia-russia-britain?icid=rss"
     }
    ],
+   "factchecks": [],
    "videos": []
   },
   {
@@ -1422,49 +1334,6 @@
    ],
    "factchecks": [],
    "videos": []
-  },
-  {
-   "title": "Trump signs legislation to ban Chinese cars through at least 2042",
-   "summary": "President Donald Trump signed legislation on Wednesday to ban Chinese cars through at least 2042 after U.S. lawmakers sounded the alarm on national security.",
-   "category": "Politics",
-   "leans": [
-    0
-   ],
-   "span": 0,
-   "n_sources": 2,
-   "balance": {
-    "l": 0,
-    "c": 2,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "BBC News",
-     "lean": 0,
-     "label": "Center",
-     "title": "Trump signs legislation to ban Chinese cars from US market",
-     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "CNBC",
-     "lean": 0,
-     "label": "Center",
-     "title": "Trump signs legislation to ban Chinese cars through at least 2042",
-     "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html"
-    }
-   ],
-   "factchecks": [],
-   "videos": [
-    {
-     "videoId": "b49nURsjNsE",
-     "title": "Trump signs legislation to ban Chinese cars through at least 2042",
-     "thumb": "https://i.ytimg.com/vi/b49nURsjNsE/hqdefault.jpg",
-     "channel": "Reuters",
-     "lean": 0,
-     "label": "Center"
-    }
-   ]
   },
   {
    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
@@ -1510,6 +1379,40 @@
    ]
   },
   {
+   "title": "The new Congress’s job one: Destroying the Supreme Court",
+   "summary": "Defanging, delegitimizing, and ultimately destroying the U.S. Supreme Court ranks high among the new Congress’s goals. If the Democrats succeed, we will be one step closer to a socialist takeover of the United States. This cannot happen. The Supreme Court, the filibuster, the sep",
+   "category": "Politics",
+   "leans": [
+    1
+   ],
+   "span": 0,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 0,
+    "r": 2
+   },
+   "blindspot": "left",
+   "sources": [
+    {
+     "name": "Reason",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Today in Supreme Court History: December 31, 1884",
+     "url": "https://reason.com/volokh/2026/12/31/today-in-supreme-court-history-december-31-1884-8/"
+    },
+    {
+     "name": "Washington Examiner",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "The new Congress’s job one: Destroying the Supreme Court",
+     "url": "https://www.washingtonexaminer.com/op-eds/4848238/supreme-court-packing-term-limits/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
    "title": "Nobody ‘raided’ or stole the Social Security trust fund",
    "summary": "Stop blaming a phantom raid: Social Security lent its surpluses, earned interest, and still faces 2033 cuts. Read why the math is brutal.",
    "category": "General",
@@ -1544,8 +1447,8 @@
    "videos": []
   },
   {
-   "title": "How NYPD is preparing for New Year's Eve celebrations in Times Square",
-   "summary": "At least 1 million people are expected to pack Times Square on Thursday to watch the ball drop. Anna Schecter reports on how NYPD officers are preparing for this year's celebrations and speaks with CBS News law enforcement contributor Rodney Harrison, who spent five years coordin",
+   "title": "NYPD steps up security for Times Square New Year's Eve ball drop",
+   "summary": "The NYPD has bolstered its security measures ahead of New Year's Eve celebrations in Times Square. Sam Vinograd reports.",
    "category": "General",
    "leans": [
     -1
@@ -1563,8 +1466,8 @@
      "name": "CBS News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "How NYPD is preparing for New Year's Eve celebrations in Times Square",
-     "url": "https://www.cbsnews.com/video/how-nypd-is-preparing-for-new-years-eve-celebrations-in-times-square/"
+     "title": "NYPD steps up security for Times Square New Year's Eve ball drop",
+     "url": "https://www.cbsnews.com/video/nypd-steps-up-security-for-times-square-new-years-eve-ball-drop/"
     }
    ],
    "factchecks": [
@@ -1576,9 +1479,9 @@
    ],
    "videos": [
     {
-     "videoId": "9G4XSpdg3l4",
-     "title": "New York City tightens security in Times Square ahead of New Year's Eve celebrations",
-     "thumb": "https://i.ytimg.com/vi/9G4XSpdg3l4/hqdefault.jpg",
+     "videoId": "rfVd0C5JXz4",
+     "title": "Meet the crew running the Times Square NYE ball drop #shorts",
+     "thumb": "https://i.ytimg.com/vi/rfVd0C5JXz4/hqdefault.jpg",
      "channel": "CBS News",
      "lean": -1,
      "label": "Lean Left"
@@ -1614,39 +1517,6 @@
      "org": "FactCheck.org",
      "title": "Trump’s False, Unsupported Claims About  Interest Rates",
      "link": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "title": "10 worst passwords of 2026 revealed. Is yours on the list?",
-   "summary": "NordPass's eighth annual report found \"123456\" topping the world's most common passwords again, with \"admin\" and \"password\" in millions of leaked records.",
-   "category": "General",
-   "leans": [
-    2
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "10 worst passwords of 2026 revealed. Is yours on the list?",
-     "url": "https://www.foxnews.com/tech/10-worst-passwords-2026-revealed-yours-list"
-    }
-   ],
-   "factchecks": [
-    {
-     "org": "FactCheck.org",
-     "title": "The Whoppers of 2026",
-     "link": "https://www.factcheck.org/2026/12/the-whoppers-of-2026/"
     }
    ],
    "videos": []
@@ -1733,7 +1603,7 @@
    "videos": []
   },
   {
-   "title": "California will ring in the New Year with heavy rain and snow",
+   "title": "There's more rain and snow for California as major winter storm peaks",
    "summary": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead.",
    "category": "General",
    "leans": [
@@ -1752,7 +1622,7 @@
      "name": "NPR",
      "lean": -1,
      "label": "Lean Left",
-     "title": "California will ring in the New Year with heavy rain and snow",
+     "title": "There's more rain and snow for California as major winter storm peaks",
      "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather"
     }
    ],
@@ -1949,6 +1819,33 @@
    "videos": []
   },
   {
+   "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
+   "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes ",
+   "category": "Politics",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
+     "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
    "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
    "summary": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack Full report: Cuban president vows never to surrender In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the secretary of state, M",
    "category": "General",
@@ -2084,6 +1981,33 @@
    "videos": []
   },
   {
+   "title": "Growing Concern for Stranded Americans in Cuba After US Strike",
+   "summary": "Americans stranded in Cuba are now being warned by The State Department to shelter in place after the U.S. strikes on the island on Monday. This comes as President Donald Trump warns the U.S. remains ready to respond if Cuba retaliates. NBC’s Gabe Gutierrez reports for TODAY.",
+   "category": "World",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Growing Concern for Stranded Americans in Cuba After US Strike",
+     "url": "https://www.today.com/video/growing-concern-for-stranded-americans-in-cuba-after-us-strike-276134981882"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
    "title": "25 books NBC News staffers couldn’t stop talking about this year",
    "summary": "The most memorable books don’t always deliver in predictable ways.",
    "category": "General",
@@ -2192,6 +2116,141 @@
    "videos": []
   },
   {
+   "title": "What pet owners should know before canceling their pet insurance",
+   "summary": "Thinking about dropping your pet insurance? There are some big financial risks to consider before you do.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "What pet owners should know before canceling their pet insurance",
+     "url": "https://www.cbsnews.com/news/what-to-know-before-canceling-pet-insurance/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Should you sell investments to pay off credit card debt?",
+   "summary": "Selling investments could save you from high-interest debt, but taxes and lost growth may complicate your math.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Should you sell investments to pay off credit card debt?",
+     "url": "https://www.cbsnews.com/news/should-you-sell-investments-to-pay-off-credit-card-debt/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "American Airlines resumes flights over most of Cuban airspace",
+   "summary": "Although American Airlines is again flying over Cuba after U.S. military strikes in Havana, flights to and from the island nation remain suspended until Jan. 2, 2027.",
+   "category": "Science",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "American Airlines resumes flights over most of Cuban airspace",
+     "url": "https://www.cbsnews.com/news/american-airlines-resumes-flights-over-cuban-airspace/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Haley Baylee and Carly Pearce preview \"New Year's Eve Live: Nashville's Big Bash\"",
+   "summary": "Haley Baylee, also known as Haley Kalil, and country music star Carly Pearce join \"CBS Mornings\" to discuss hosting Thursday's \"New Year's Eve Live: Nashville's Big Bash,\" which airs live on CBS and Paramount+.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Haley Baylee and Carly Pearce preview \"New Year's Eve Live: Nashville's Big Bash\"",
+     "url": "https://www.cbsnews.com/video/haley-baylee-and-carly-pearce-preview-new-years-eve-live-nashvilles-big-bash/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Exclusive discounts from CBS Mornings Deals",
+   "summary": "On this edition of CBS Deals, we show you items that could help improve your everyday lifestyle. Visit cbsdeals.com to take advantage of these exclusive deals today. CBS earns commissions on purchases made through cbsdeals.com.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Exclusive discounts from CBS Mornings Deals",
+     "url": "https://www.cbsnews.com/video/cbs-mornings-deals-123126/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
    "title": "Military plane crashes into building in Ecuador, killing 2 airmen",
    "summary": "Security footage shows the plane veering off the runway, crashing through the perimeter wall and striking a business zone.",
    "category": "General",
@@ -2290,8 +2349,8 @@
    "videos": []
   },
   {
-   "title": "CIA assessed Cuban-made drones couldn't reach U.S., officials say",
-   "summary": "The CIA assessed that Cuban-made drones were not capable of reaching the United States, two U.S. officials confirmed to CBS News on Wednesday.",
+   "title": "Southern California braces for storm and potentially life-threatening flooding",
+   "summary": "California was mobilizing \"the full force\" of the government, Gov. Gavin Newsom said.",
    "category": "General",
    "leans": [
     -1
@@ -2306,92 +2365,11 @@
    "blindspot": null,
    "sources": [
     {
-     "name": "CBS News",
+     "name": "ABC News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "CIA assessed Cuban-made drones couldn't reach U.S., officials say",
-     "url": "https://www.cbsnews.com/news/cia-cuba-made-drones-us/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "CIA concluded Cuba's drones weren't capable of reaching the U.S., officials tell CBS News",
-   "summary": "The CIA assessed Cuba's drone capabilities and determined they were not a threat to the U.S., two officials told CBS News, disputing President Trump's claim that they were a direct threat. Ed O'Keefe reports.",
-   "category": "World",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "CIA concluded Cuba's drones weren't capable of reaching the U.S., officials tell CBS News",
-     "url": "https://www.cbsnews.com/video/cia-concluded-cubas-drones-werent-capable-of-reaching-the-us-officials-tell-cbs-news/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Human tower climber says \"if you climb thinking it's going to fall, it's going to fall\"",
-   "summary": "After breaking three ribs in human tower falls, one climber says, \"The question when I arrive to the hospital is, 'When I can do it again?'\" Another says human tower teams don't train for falls.",
-   "category": "Health",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Human tower climber says \"if you climb thinking it's going to fall, it's going to fall\"",
-     "url": "https://www.cbsnews.com/video/human-tower-climber-says-if-you-climb-thinking-its-going-to-fall-its-going-to-fall/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Should you sell investments to pay off credit card debt?",
-   "summary": "Selling investments could save you from high-interest debt, but taxes and lost growth may complicate your math.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Should you sell investments to pay off credit card debt?",
-     "url": "https://www.cbsnews.com/news/should-you-sell-investments-to-pay-off-credit-card-debt/"
+     "title": "Southern California braces for storm and potentially life-threatening flooding",
+     "url": "https://abcnews.com/US/southern-california-braces-new-years-storm-potentially-life/story?id=139278282"
     }
    ],
    "factchecks": [],
@@ -2400,43 +2378,37 @@
  ],
  "blindspots": [
   {
-   "title": "Growing Concern for Stranded Americans in Cuba After US Strike",
-   "summary": "Americans stranded in Cuba are now being warned by The State Department to shelter in place after the U.S. strikes on the island on Monday. This comes as President Donald Trump warns the U.S. remains ready to respond if Cuba retaliates. NBC’s Gabe Gutierrez reports for TODAY.",
-   "category": "World",
+   "title": "The new Congress’s job one: Destroying the Supreme Court",
+   "summary": "Defanging, delegitimizing, and ultimately destroying the U.S. Supreme Court ranks high among the new Congress’s goals. If the Democrats succeed, we will be one step closer to a socialist takeover of the United States. This cannot happen. The Supreme Court, the filibuster, the sep",
+   "category": "Politics",
    "leans": [
-    -1
+    1
    ],
    "span": 0,
    "n_sources": 2,
    "balance": {
-    "l": 2,
+    "l": 0,
     "c": 0,
-    "r": 0
+    "r": 2
    },
-   "blindspot": "right",
+   "blindspot": "left",
    "sources": [
     {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Growing Concern for Stranded Americans in Cuba After US Strike",
-     "url": "https://www.today.com/video/growing-concern-for-stranded-americans-in-cuba-after-us-strike-276134981882"
+     "name": "Reason",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Today in Supreme Court History: December 31, 1884",
+     "url": "https://reason.com/volokh/2026/12/31/today-in-supreme-court-history-december-31-1884-8/"
     },
     {
-     "name": "Time",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Was the U.S. Strike on Cuba Legal? Here’s What Experts Say",
-     "url": "https://time.com/article/2026/12/30/us-strike-cuba-legal-constitution-international-law/"
+     "name": "Washington Examiner",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "The new Congress’s job one: Destroying the Supreme Court",
+     "url": "https://www.washingtonexaminer.com/op-eds/4848238/supreme-court-packing-term-limits/"
     }
    ],
-   "factchecks": [
-    {
-     "org": "FactCheck.org",
-     "title": "Did Trump Need Congressional Authorization for Military Strike on Cuba?",
-     "link": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/"
-    }
-   ],
+   "factchecks": [],
    "videos": []
   },
   {
