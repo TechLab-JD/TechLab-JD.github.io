@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T02:05:56Z",
- "generated_human": "Dec 31, 2026 · 02:05 UTC",
+ "generated": "2026-12-31T03:05:22Z",
+ "generated_human": "Dec 31, 2026 · 03:05 UTC",
  "sources": [
   {
    "name": "NPR",
@@ -38,6 +38,13 @@
    "count": 12
   },
   {
+   "name": "PBS NewsHour",
+   "lean": -1,
+   "label": "Lean Left",
+   "fact": "High",
+   "count": 12
+  },
+  {
    "name": "Politico",
    "lean": -1,
    "label": "Lean Left",
@@ -45,10 +52,31 @@
    "count": 12
   },
   {
+   "name": "Vox",
+   "lean": -2,
+   "label": "Left",
+   "fact": "Mostly",
+   "count": 10
+  },
+  {
    "name": "Slate",
    "lean": -2,
    "label": "Left",
    "fact": "Mostly",
+   "count": 12
+  },
+  {
+   "name": "Mother Jones",
+   "lean": -2,
+   "label": "Left",
+   "fact": "Mostly",
+   "count": 10
+  },
+  {
+   "name": "The Atlantic",
+   "lean": -1,
+   "label": "Lean Left",
+   "fact": "High",
    "count": 12
   },
   {
@@ -169,77 +197,204 @@
    "label": "Right",
    "fact": "Mixed",
    "count": 12
+  },
+  {
+   "name": "Daily Caller",
+   "lean": 2,
+   "label": "Right",
+   "fact": "Mixed",
+   "count": 12
   }
  ],
- "n_articles": 280,
- "n_videos": 130,
+ "n_articles": 337,
+ "n_videos": 110,
  "trending": [
   {
    "term": "cuba",
-   "n": 20
+   "n": 25
   },
   {
    "term": "trump",
-   "n": 19
+   "n": 22
   },
   {
    "term": "strikes",
-   "n": 12
+   "n": 15
   },
   {
    "term": "2026",
-   "n": 10
+   "n": 13
+  },
+  {
+   "term": "congress",
+   "n": 11
   },
   {
    "term": "california",
    "n": 9
   },
   {
-   "term": "meeting",
-   "n": 7
+   "term": "media",
+   "n": 9
   },
   {
    "term": "social",
-   "n": 7
+   "n": 8
   },
   {
-   "term": "iran",
-   "n": 7
-  },
-  {
-   "term": "congress",
-   "n": 7
-  },
-  {
-   "term": "attack",
-   "n": 7
-  },
-  {
-   "term": "rubio",
-   "n": 6
-  },
-  {
-   "term": "china",
-   "n": 6
-  },
-  {
-   "term": "storm",
-   "n": 6
-  },
-  {
-   "term": "democrats",
-   "n": 6
-  },
-  {
-   "term": "media",
-   "n": 6
+   "term": "russia",
+   "n": 8
   },
   {
    "term": "epstein",
-   "n": 5
+   "n": 7
+  },
+  {
+   "term": "storm",
+   "n": 7
+  },
+  {
+   "term": "rose",
+   "n": 7
+  },
+  {
+   "term": "parade",
+   "n": 7
+  },
+  {
+   "term": "judge",
+   "n": 7
+  },
+  {
+   "term": "ukraine",
+   "n": 7
+  },
+  {
+   "term": "calls",
+   "n": 7
   }
  ],
  "videos": [
+  {
+   "videoId": "JDE5L8Cx0uQ",
+   "title": "American couple stuck in Cuba after U.S. strikes",
+   "thumb": "https://i.ytimg.com/vi/JDE5L8Cx0uQ/hqdefault.jpg",
+   "channel": "NBC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "Q-lKFLmTrAI",
+   "title": "NBC Nightly News with Tom Llamas Full Episode - Dec. 30",
+   "thumb": "https://i.ytimg.com/vi/Q-lKFLmTrAI/hqdefault.jpg",
+   "channel": "NBC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "sLzztdEWFcg",
+   "title": "New report sheds light on Jeffrey Epstein’s secluded New Mexico ranch",
+   "thumb": "https://i.ytimg.com/vi/sLzztdEWFcg/hqdefault.jpg",
+   "channel": "NBC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "a2Pn34BmYsc",
+   "title": "Top Story with Tom Llamas - Dec. 30 | NBC News NOW",
+   "thumb": "https://i.ytimg.com/vi/a2Pn34BmYsc/hqdefault.jpg",
+   "channel": "NBC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "YWV-qL9Y074",
+   "title": "New details about China spy probe",
+   "thumb": "https://i.ytimg.com/vi/YWV-qL9Y074/hqdefault.jpg",
+   "channel": "NBC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "H1p6QZWn4rE",
+   "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+   "thumb": "https://i.ytimg.com/vi/H1p6QZWn4rE/hqdefault.jpg",
+   "channel": "Al Jazeera",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "t07FzB1f-6k",
+   "title": "Cuba ‘less willing’ to make deal, Huang tried to protect spy & more | CNN Primetime Roundup",
+   "thumb": "https://i.ytimg.com/vi/t07FzB1f-6k/hqdefault.jpg",
+   "channel": "CNN",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "hw6B4-dKZMc",
+   "title": "‘THE BEST CHANCE’: White House resolute on Trump’s military operation in Cuba",
+   "thumb": "https://i.ytimg.com/vi/hw6B4-dKZMc/hqdefault.jpg",
+   "channel": "Fox News",
+   "lean": 2,
+   "label": "Right"
+  },
+  {
+   "videoId": "DEWUdb5iyi4",
+   "title": "How advanced DNA testing is helping police solve decades-old cold cases",
+   "thumb": "https://i.ytimg.com/vi/DEWUdb5iyi4/hqdefault.jpg",
+   "channel": "NBC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "DVVcUeuDY1A",
+   "title": "Life-threatening storm bearing down on millions in California into the New Year",
+   "thumb": "https://i.ytimg.com/vi/DVVcUeuDY1A/hqdefault.jpg",
+   "channel": "ABC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "6_Ms41laHkQ",
+   "title": "2026: The year Trump’s fake image frenzy intensified",
+   "thumb": "https://i.ytimg.com/vi/6_Ms41laHkQ/hqdefault.jpg",
+   "channel": "CNN",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "OHsE32ZGNXs",
+   "title": "Trump tariff threats leave businesses facing uncertainty into 2027",
+   "thumb": "https://i.ytimg.com/vi/OHsE32ZGNXs/hqdefault.jpg",
+   "channel": "Al Jazeera",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "o6MqhT2KQG8",
+   "title": "Lithium batteries ignite on flights as millions travel for New Year",
+   "thumb": "https://i.ytimg.com/vi/o6MqhT2KQG8/hqdefault.jpg",
+   "channel": "ABC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "fFqQWkpu1OY",
+   "title": "Lithium batteries ignite on flights as millions travel for New Year",
+   "thumb": "https://i.ytimg.com/vi/fFqQWkpu1OY/hqdefault.jpg",
+   "channel": "ABC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "REW4ksMPmCM",
+   "title": "Rio de Janeiro faces scorching heat and power cuts ahead of New Year’s Eve",
+   "thumb": "https://i.ytimg.com/vi/REW4ksMPmCM/hqdefault.jpg",
+   "channel": "AP",
+   "lean": 0,
+   "label": "Center"
+  },
   {
    "videoId": "m8-kKa1EvxI",
    "title": "New report released on Epstein's Zorro Ranch",
@@ -247,148 +402,57 @@
    "channel": "NBC News",
    "lean": -1,
    "label": "Lean Left"
-  },
-  {
-   "videoId": "KySxgQQhFaQ",
-   "title": "Law Roach reveals he hasn’t charged Zendaya for styling in a decade",
-   "thumb": "https://i.ytimg.com/vi/KySxgQQhFaQ/hqdefault.jpg",
-   "channel": "ABC News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "YHEZXDaYnVw",
-   "title": "Ilhan Omar hits back at federal probe: 'ROOTED IN LIES'",
-   "thumb": "https://i.ytimg.com/vi/YHEZXDaYnVw/hqdefault.jpg",
-   "channel": "Fox News",
-   "lean": 2,
-   "label": "Right"
-  },
-  {
-   "videoId": "agqNGqEP0_I",
-   "title": "California hit with record breaking storm, impacting millions",
-   "thumb": "https://i.ytimg.com/vi/agqNGqEP0_I/hqdefault.jpg",
-   "channel": "Al Jazeera",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "c3xta_9DjP8",
-   "title": "New York City prepares for Times Square countdown to 2027",
-   "thumb": "https://i.ytimg.com/vi/c3xta_9DjP8/hqdefault.jpg",
-   "channel": "ABC News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "UgtFAMKtP5Y",
-   "title": "New video shows aftermath of U.S. strike on Cuba as Trump defends attack",
-   "thumb": "https://i.ytimg.com/vi/UgtFAMKtP5Y/hqdefault.jpg",
-   "channel": "ABC News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "jLIN_8Mz_sE",
-   "title": "To bring in good luck, hundreds dance and parade the streets in bear skins",
-   "thumb": "https://i.ytimg.com/vi/jLIN_8Mz_sE/hqdefault.jpg",
-   "channel": "Washington Post",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "k4HQcW-B384",
-   "title": "Trump calls meeting to talk next steps on Iran: Sources",
-   "thumb": "https://i.ytimg.com/vi/k4HQcW-B384/hqdefault.jpg",
-   "channel": "CNN",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "D9dA2FXdMZ8",
-   "title": "Israel strikes bus near Tripoli as Lebanon denies Hezbollah weapons claim",
-   "thumb": "https://i.ytimg.com/vi/D9dA2FXdMZ8/hqdefault.jpg",
-   "channel": "Al Jazeera",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "EluwbtbaPEU",
-   "title": "Family speaks out after fatal police shooting in Oregon parking lot",
-   "thumb": "https://i.ytimg.com/vi/EluwbtbaPEU/hqdefault.jpg",
-   "channel": "ABC News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "A-xZQCchsHg",
-   "title": "Lindsay Clancy back in Massachusetts court ahead of retrial",
-   "thumb": "https://i.ytimg.com/vi/A-xZQCchsHg/hqdefault.jpg",
-   "channel": "ABC News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "RHBM3WKqi90",
-   "title": "Lance Bass shares how NSYNC started",
-   "thumb": "https://i.ytimg.com/vi/RHBM3WKqi90/hqdefault.jpg",
-   "channel": "NBC News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "iiBV26s4zec",
-   "title": "Rose Parade postponed amid severe West Coast weather",
-   "thumb": "https://i.ytimg.com/vi/iiBV26s4zec/hqdefault.jpg",
-   "channel": "NBC News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "lmwOs807rCA",
-   "title": "Annual New Year's Day Rose Parade postponed due to weather",
-   "thumb": "https://i.ytimg.com/vi/lmwOs807rCA/hqdefault.jpg",
-   "channel": "ABC News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "HCNr9YKWH_M",
-   "title": "Meta AI boss apologises for using slur and calling humans 'stupid'. #BBCNews",
-   "thumb": "https://i.ytimg.com/vi/HCNr9YKWH_M/hqdefault.jpg",
-   "channel": "BBC News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "Muj8ntHnUaY",
-   "title": "State Department issues warning to Americans in Cuba",
-   "thumb": "https://i.ytimg.com/vi/Muj8ntHnUaY/hqdefault.jpg",
-   "channel": "NBC News",
-   "lean": -1,
-   "label": "Lean Left"
   }
  ],
  "stories": [
   {
-   "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
-   "summary": "This live blog is now closed. You can read our latest full report here: Cuban president vows never to surrender The Castros who could be key to how Cuba crisis plays out in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. ",
+   "title": "Trump bombed Cuba. What comes next?",
+   "summary": "This story appeared in Today, Explained, a daily newsletter that helps you understand the most compelling news and stories of the day. Subscribe here. I’m struggling to find metaphors that adequately convey the cartoonish military imbalance between the US and Cuba. It’s like Davi",
    "category": "Politics",
    "leans": [
+    -2,
     -1,
     0,
     1,
     2
    ],
-   "span": 3,
-   "n_sources": 16,
+   "span": 4,
+   "n_sources": 21,
    "balance": {
-    "l": 5,
+    "l": 11,
     "c": 4,
-    "r": 7
+    "r": 6
    },
    "blindspot": null,
    "sources": [
+    {
+     "name": "Vox",
+     "lean": -2,
+     "label": "Left",
+     "title": "Trump bombed Cuba. What comes next?",
+     "url": "https://www.vox.com/today-explained-newsletter/515907/cuba-strikes-whats-next"
+    },
+    {
+     "name": "Vox",
+     "lean": -2,
+     "label": "Left",
+     "title": "What Trump’s Cuba strikes are really about",
+     "url": "https://www.vox.com/politics/515957/why-trump-bombed-cuba-war-strikes"
+    },
+    {
+     "name": "Mother Jones",
+     "lean": -2,
+     "label": "Left",
+     "title": "Americans Oppose Trump’s Cuba Strikes 2 to 1",
+     "url": "https://www.motherjones.com/politics/2026/12/americans-oppose-trumps-cuba-strikes-2-to-1/"
+    },
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+     "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting"
+    },
     {
      "name": "NPR",
      "lean": -1,
@@ -404,6 +468,34 @@
      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
     },
     {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
+     "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks"
+    },
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "China hails ‘historic’ year in U.S. ties despite Cuba tensions, as Trump signals possible shift on Taiwan",
+     "url": "https://www.nbcnews.com/world/asia/china-historic-year-us-ties-cuba-attack-trump-taiwan-xi-rcna616874"
+    },
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump sends formal war powers notification on Cuba to Congress",
+     "url": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175"
+    },
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+    },
+    {
      "name": "CBS News",
      "lean": -1,
      "label": "Lean Left",
@@ -411,11 +503,32 @@
      "url": "https://www.cbsnews.com/news/cuba-strikes-2028-potential-presidential-candidates/"
     },
     {
-     "name": "CBS News",
+     "name": "ABC News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Trump meets with advisers on war with Iran's future, days after attacking Cuba",
-     "url": "https://www.cbsnews.com/video/trump-meets-advisers-war-irans-future-days-after-attacking-cuba/"
+     "title": "White House sends war powers notification on Cuba to Congress",
+     "url": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
+     "url": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
+     "url": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Inside Cuba, reporter describes reaction to U.S. strikes",
+     "url": "https://www.pbs.org/newshour/show/inside-cuba-reporter-describes-reaction-to-u-s-strikes"
     },
     {
      "name": "Politico",
@@ -430,6 +543,27 @@
      "label": "Lean Left",
      "title": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
      "url": "https://www.politico.com/news/2026/12/28/2028-democrats-seize-trump-cuba-strikes-01228993"
+    },
+    {
+     "name": "The Atlantic",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Regime Change in Cuba Just Got Harder",
+     "url": "https://www.theatlantic.com/ideas/2026/12/trump-cuba-diplomacy/689994/?utm_source=feed"
+    },
+    {
+     "name": "The Atlantic",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "The Russia-Size Hole in Trump’s Cuba Strategy",
+     "url": "https://www.theatlantic.com/national-security/2026/12/russia-cuba-trump-putin/689991/?utm_source=feed"
+    },
+    {
+     "name": "The Atlantic",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump Promises Regime Change Without the Hard Parts",
+     "url": "https://www.theatlantic.com/ideas/2026/12/the-contradiction-in-trumps-plans-for-cuba/689986/?utm_source=feed"
     },
     {
      "name": "Time",
@@ -470,6 +604,13 @@
      "name": "CNBC",
      "lean": 0,
      "label": "Center",
+     "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+     "url": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html"
+    },
+    {
+     "name": "CNBC",
+     "lean": 0,
+     "label": "Center",
      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html"
     },
@@ -502,18 +643,11 @@
      "url": "https://reason.com/2026/12/30/trumps-strikes-against-cuba-might-be-even-less-popular-than-his-war-with-iran/"
     },
     {
-     "name": "New York Post",
+     "name": "Reason",
      "lean": 1,
      "label": "Lean Right",
-     "title": "Trump holds Cabinet meeting at Mar-a-Lago weighing Iran strike",
-     "url": "https://nypost.com/2026/12/30/us-news/trump-holds-cabinet-meeting-at-mar-a-lago-weighing-iran-strike/"
-    },
-    {
-     "name": "Washington Examiner",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Judge denies DC bid to block New Year’s Eve vote on Trump golf course overhaul",
-     "url": "https://www.washingtonexaminer.com/news/justice/4848465/judge-denies-dc-vote-trump-golf-course-overhaul/"
+     "title": "A War Powers Resolution Won't Stop Trump's War in Cuba. Here's What Might.",
+     "url": "https://reason.com/2026/12/30/a-war-powers-resolution-wont-stop-trumps-war-in-cuba-heres-what-might/"
     },
     {
      "name": "Washington Examiner",
@@ -523,11 +657,25 @@
      "url": "https://www.washingtonexaminer.com/news/white-house/4848234/trump-informs-congress-cuba-strikes/"
     },
     {
+     "name": "National Review",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Taiwan Is Not China",
+     "url": "https://www.nationalreview.com/article/taiwan-is-not-china"
+    },
+    {
      "name": "Washington Times",
      "lean": 1,
      "label": "Lean Right",
-     "title": "Judge allows planning commission meeting to move forward to approve Trump-supported projects",
-     "url": "https://www.washingtontimes.com/news/2026/dec/30/planning-commission-meeting-allowed-judge-move-forward-approve-trump/"
+     "title": "Pentagon: China intensified military preparations for Taiwan takeover last year",
+     "url": "https://www.washingtontimes.com/news/2026/dec/30/pentagon-china-intensified-military-preparations-taiwan-takeover-last/"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Cuba answers Trump ultimatum with dissident crackdown in aftermath of Havana airstrike",
+     "url": "https://www.washingtontimes.com/news/2026/dec/30/cuba-answers-trump-ultimatum-dissident-crackdown/"
     },
     {
      "name": "Washington Times",
@@ -535,13 +683,6 @@
      "label": "Lean Right",
      "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
      "url": "https://www.washingtontimes.com/news/2026/dec/30/donald-trump-formally-notified-congress-cuba-strikes-calls-attack/"
-    },
-    {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "Trump convenes national security meeting at Mar-a-Lago to weigh Iran move",
-     "url": "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago"
     },
     {
      "name": "The Daily Wire",
@@ -556,13 +697,6 @@
      "label": "Right",
      "title": "Report: Trump Weighs Renewed Major Strikes on Iran",
      "url": "https://www.newsmax.com/newsfront/iran-tehran-donald-trump/2026/12/30/id/1281211"
-    },
-    {
-     "name": "Newsmax",
-     "lean": 2,
-     "label": "Right",
-     "title": "Judge Allows Panel Vote on Trump's D.C. Projects",
-     "url": "https://www.newsmax.com/newsfront/trump-dc-projects/2026/12/30/id/1281199"
     }
    ],
    "factchecks": [
@@ -592,20 +726,20 @@
      "label": "Center"
     },
     {
-     "videoId": "k4HQcW-B384",
-     "title": "Trump calls meeting to talk next steps on Iran: Sources",
-     "thumb": "https://i.ytimg.com/vi/k4HQcW-B384/hqdefault.jpg",
-     "channel": "CNN",
-     "lean": -1,
-     "label": "Lean Left"
+     "videoId": "COeFOZJ3H8Y",
+     "title": "Trump wants a 'free Cuba'. Can the US legally force regime change? | DW News",
+     "thumb": "https://i.ytimg.com/vi/COeFOZJ3H8Y/hqdefault.jpg",
+     "channel": "DW News",
+     "lean": 0,
+     "label": "Center"
     },
     {
-     "videoId": "UgtFAMKtP5Y",
-     "title": "New video shows aftermath of U.S. strike on Cuba as Trump defends attack",
-     "thumb": "https://i.ytimg.com/vi/UgtFAMKtP5Y/hqdefault.jpg",
-     "channel": "ABC News",
-     "lean": -1,
-     "label": "Lean Left"
+     "videoId": "hw6B4-dKZMc",
+     "title": "‘THE BEST CHANCE’: White House resolute on Trump’s military operation in Cuba",
+     "thumb": "https://i.ytimg.com/vi/hw6B4-dKZMc/hqdefault.jpg",
+     "channel": "Fox News",
+     "lean": 2,
+     "label": "Right"
     }
    ]
   },
@@ -620,11 +754,11 @@
     2
    ],
    "span": 3,
-   "n_sources": 8,
+   "n_sources": 10,
    "balance": {
-    "l": 2,
+    "l": 3,
     "c": 4,
-    "r": 2
+    "r": 3
    },
    "blindspot": null,
    "sources": [
@@ -634,6 +768,13 @@
      "label": "Lean Left",
      "title": "How the social safety net has shrunk under Trump",
      "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
+     "url": "https://www.pbs.org/newshour/nation/snap-settles-with-dozens-of-states-as-social-media-faces-growing-pushback-from-parents-and-lawmakers"
     },
     {
      "name": "Time",
@@ -683,6 +824,13 @@
      "label": "Right",
      "title": "Social Media Giant Agrees To Pay Up To $500M To Settle Teen Addiction Lawsuits",
      "url": "https://www.dailywire.com/news/social-media-giant-agrees-to-pay-up-to-500m-to-settle-teen-addiction-lawsuits"
+    },
+    {
+     "name": "Daily Caller",
+     "lean": 2,
+     "label": "Right",
+     "title": "Judge Says Trump Media Selling Early Access To President’s Posts Is Likely Unconstitutional",
+     "url": "https://dailycaller.com/2026/12/30/judge-says-selling-early-access-to-trump-posts-is-likely-unconstitutional"
     }
    ],
    "factchecks": [
@@ -715,14 +863,21 @@
     2
    ],
    "span": 3,
-   "n_sources": 5,
+   "n_sources": 7,
    "balance": {
-    "l": 2,
+    "l": 4,
     "c": 1,
     "r": 2
    },
    "blindspot": null,
    "sources": [
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Rose Parade is postponed as giant storm drenches California",
+     "url": "https://www.nbcnews.com/news/us-news/rose-parade-postponed-giant-storm-drenches-california-rcna617128"
+    },
     {
      "name": "CBS News",
      "lean": -1,
@@ -736,6 +891,13 @@
      "label": "Lean Left",
      "title": "Rose Parade postponed as California faces storms bringing life-threatening flooding",
      "url": "https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Powerful California storm forces unprecedented delay of New Year's Day Rose Parade",
+     "url": "https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade"
     },
     {
      "name": "BBC News",
@@ -769,9 +931,17 @@
    "factchecks": [],
    "videos": [
     {
-     "videoId": "lmwOs807rCA",
-     "title": "Annual New Year's Day Rose Parade postponed due to weather",
-     "thumb": "https://i.ytimg.com/vi/lmwOs807rCA/hqdefault.jpg",
+     "videoId": "crLhmfvM8J4",
+     "title": "Rose Parade postponed for first time in 137-year history",
+     "thumb": "https://i.ytimg.com/vi/crLhmfvM8J4/hqdefault.jpg",
+     "channel": "CNN",
+     "lean": -1,
+     "label": "Lean Left"
+    },
+    {
+     "videoId": "DVVcUeuDY1A",
+     "title": "Life-threatening storm bearing down on millions in California into the New Year",
+     "thumb": "https://i.ytimg.com/vi/DVVcUeuDY1A/hqdefault.jpg",
      "channel": "ABC News",
      "lean": -1,
      "label": "Lean Left"
@@ -788,10 +958,10 @@
     2
    ],
    "span": 3,
-   "n_sources": 4,
+   "n_sources": 6,
    "balance": {
-    "l": 2,
-    "c": 1,
+    "l": 3,
+    "c": 2,
     "r": 1
    },
    "blindspot": null,
@@ -811,11 +981,25 @@
      "url": "https://www.cbsnews.com/news/jeffrey-epstein-new-mexico-ranch-state-report/"
     },
     {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
+     "url": "https://www.pbs.org/newshour/nation/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-state-report-says"
+    },
+    {
      "name": "The Hill",
      "lean": 0,
      "label": "Center",
      "title": "New Mexico report reveals missed warning signs at Epstein’s Zorro Ranch",
      "url": "https://thehill.com/homenews/state-watch/6309181-epstein-zorro-ranch-report/"
+    },
+    {
+     "name": "Al Jazeera",
+     "lean": 0,
+     "label": "Center",
+     "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
+     "url": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss"
     },
     {
      "name": "Newsmax",
@@ -828,9 +1012,9 @@
    "factchecks": [],
    "videos": [
     {
-     "videoId": "m8-kKa1EvxI",
-     "title": "New report released on Epstein's Zorro Ranch",
-     "thumb": "https://i.ytimg.com/vi/m8-kKa1EvxI/hqdefault.jpg",
+     "videoId": "sLzztdEWFcg",
+     "title": "New report sheds light on Jeffrey Epstein’s secluded New Mexico ranch",
+     "thumb": "https://i.ytimg.com/vi/sLzztdEWFcg/hqdefault.jpg",
      "channel": "NBC News",
      "lean": -1,
      "label": "Lean Left"
@@ -838,8 +1022,8 @@
    ]
   },
   {
-   "title": "Ukraine, Russia begin New Year ceasefire after deadly strikes",
-   "summary": "A New Year ceasefire took effect hours after the two countries exchanged 1,400 prisoners of war and Russian missile and drone attacks disrupted water and power supplies across parts of Ukraine.",
+   "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
+   "summary": "In our news wrap Wednesday, Ukraine and Russia swapped an additional 350 prisoners each ahead of a second holiday ceasefire, a federal judge says President Trump likely violated the Constitution by selling a subscription service giving early access to his social media posts and G",
    "category": "World",
    "leans": [
     -1,
@@ -847,10 +1031,10 @@
     2
    ],
    "span": 3,
-   "n_sources": 4,
+   "n_sources": 6,
    "balance": {
-    "l": 2,
-    "c": 1,
+    "l": 3,
+    "c": 2,
     "r": 1
    },
    "blindspot": null,
@@ -870,11 +1054,25 @@
      "url": "https://abcnews.com/International/russia-bombards-kyiv-missiles-hours-2nd-holiday-ceasefire/story?id=139255932"
     },
     {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
+     "url": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire"
+    },
+    {
      "name": "BBC News",
      "lean": 0,
      "label": "Center",
      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "lean": 0,
+     "label": "Center",
+     "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss"
     },
     {
      "name": "Newsmax",
@@ -887,22 +1085,72 @@
    "factchecks": [],
    "videos": [
     {
-     "videoId": "GVxPbomsJy4",
-     "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
-     "thumb": "https://i.ytimg.com/vi/GVxPbomsJy4/hqdefault.jpg",
-     "channel": "PBS NewsHour",
-     "lean": -1,
-     "label": "Lean Left"
+     "videoId": "H1p6QZWn4rE",
+     "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+     "thumb": "https://i.ytimg.com/vi/H1p6QZWn4rE/hqdefault.jpg",
+     "channel": "Al Jazeera",
+     "lean": 0,
+     "label": "Center"
     },
     {
-     "videoId": "W8R2ay7dLPI",
-     "title": "Russia-Ukraine New Year ceasefire begins after prisoners of war swap",
-     "thumb": "https://i.ytimg.com/vi/W8R2ay7dLPI/hqdefault.jpg",
-     "channel": "Al Jazeera",
+     "videoId": "biJ2mmAwZNM",
+     "title": "Russia and Ukraine swap 700 prisoners of war | DW News",
+     "thumb": "https://i.ytimg.com/vi/biJ2mmAwZNM/hqdefault.jpg",
+     "channel": "DW News",
      "lean": 0,
      "label": "Center"
     }
    ]
+  },
+  {
+   "title": "Judge denies DC bid to block New Year’s Eve vote on Trump golf course overhaul",
+   "summary": "A federal judge in Washington denied the district government’s attempt to block the National Capital Planning Commission’s Thursday vote on President Donald Trump’s desired East Potomac Golf Links renovation and two other proposed construction projects. U.S. District Judge Ana Re",
+   "category": "Politics",
+   "leans": [
+    -1,
+    1,
+    2
+   ],
+   "span": 3,
+   "n_sources": 4,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 3
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Judge lets Trump admin. move forward with vote on golf course",
+     "url": "https://www.cbsnews.com/news/trump-golf-course-new-years-eve-ruling-dc-lawsuit/"
+    },
+    {
+     "name": "Washington Examiner",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Judge denies DC bid to block New Year’s Eve vote on Trump golf course overhaul",
+     "url": "https://www.washingtonexaminer.com/news/justice/4848465/judge-denies-dc-vote-trump-golf-course-overhaul/"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Judge allows planning commission meeting to move forward to approve Trump-supported projects",
+     "url": "https://www.washingtontimes.com/news/2026/dec/30/planning-commission-meeting-allowed-judge-move-forward-approve-trump/"
+    },
+    {
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "Judge Allows Panel Vote on Trump's D.C. Projects",
+     "url": "https://www.newsmax.com/newsfront/trump-dc-projects/2026/12/30/id/1281199"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
   },
   {
    "title": "Report: Beshear, Khanna to Launch Presidential Bids in January",
@@ -937,64 +1185,6 @@
     }
    ],
    "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Pentagon: China intensified military preparations for Taiwan takeover last year",
-   "summary": "China's military forces continued advancing efforts toward the use of force to annex the democratically ruled island of Taiwan during 2025, according to the Pentagon's latest annual threat assessment of the People's Liberation Army.",
-   "category": "World",
-   "leans": [
-    -1,
-    1
-   ],
-   "span": 2,
-   "n_sources": 3,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 2
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "China hails ‘historic’ year in U.S. ties despite Cuba tensions, as Trump signals possible shift on Taiwan",
-     "url": "https://www.nbcnews.com/world/asia/china-historic-year-us-ties-cuba-attack-trump-taiwan-xi-rcna616874"
-    },
-    {
-     "name": "National Review",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Taiwan Is Not China",
-     "url": "https://www.nationalreview.com/article/taiwan-is-not-china"
-    },
-    {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Pentagon: China intensified military preparations for Taiwan takeover last year",
-     "url": "https://www.washingtontimes.com/news/2026/dec/30/pentagon-china-intensified-military-preparations-taiwan-takeover-last/"
-    }
-   ],
-   "factchecks": [
-    {
-     "org": "Snopes",
-     "title": "Did Cuban shipyard struck by US make fuel-saving stoves? What we know",
-     "link": "https://www.snopes.com/news/2026/12/30/cuba-shipyard-strikes-stoves/"
-    },
-    {
-     "org": "Snopes",
-     "title": "Did Obama drop more than 26K bombs without approval from Congress?",
-     "link": "https://www.snopes.com/news/2026/12/30/obama-bombs-congressional-approval/"
-    },
-    {
-     "org": "Snopes",
-     "title": "Digging into Trump admin's ties to Cuban cobalt mining after US strikes",
-     "link": "https://www.snopes.com/news/2026/12/29/cuba-strikes-trump-cobalt/"
-    }
-   ],
    "videos": []
   },
   {
@@ -1040,8 +1230,8 @@
    "videos": []
   },
   {
-   "title": "Oregon QB Dylan Raiola expected to enter transfer portal, has yet to inform Ducks coaches of his decision",
-   "summary": "Dylan Raiola is expected to enter the transfer portal, per ESPN, after throwing for nearly 2,500 yards and 18 touchdowns while filling in for Dante Moore.",
+   "title": "Cowboys star George Pickens fined $100,000 for violating the league's media policy: reports",
+   "summary": "Dallas Cowboys star wide receiver George Pickens becomes the first player since 2014 to be fined for violating the league's media policy, according to multiple reports.",
    "category": "General",
    "leans": [
     0,
@@ -1060,15 +1250,15 @@
      "name": "Newsweek",
      "lean": 0,
      "label": "Center",
-     "title": "Former 5-Star Quarterback Set to Enter Transfer Portal Again",
-     "url": "https://www.newsweek.com/sports/ncaa/former-5-star-quarterback-set-to-enter-transfer-portal-again-12900378"
+     "title": "George Pickens Punished by NFL After Cowboys WR Ignored Warning",
+     "url": "https://www.newsweek.com/sports/nfl/george-pickens-punished-by-nfl-after-cowboys-wr-ignored-warning-12899839"
     },
     {
      "name": "Fox News",
      "lean": 2,
      "label": "Right",
-     "title": "Oregon QB Dylan Raiola expected to enter transfer portal, has yet to inform Ducks coaches of his decision",
-     "url": "https://www.foxnews.com/outkick-sports/oregon-qb-dylan-raiola-expected-enter-transfer-portal-yet-inform-ducks-coaches-decision"
+     "title": "Cowboys star George Pickens fined $100,000 for violating the league's media policy: reports",
+     "url": "https://www.foxnews.com/outkick-sports/cowboys-star-george-pickens-fined-100000-violating-leagues-media-policy-reports"
     }
    ],
    "factchecks": [],
@@ -1194,6 +1384,41 @@
    "videos": []
   },
   {
+   "title": "Jets quarterback Geno Smith calls out Patriots defender for hit that knocked him out of game",
+   "summary": "New York Jets quarterback Geno Smith called out Milton Williams for the low hit that caused his MCL strain, saying there is no place in the game for that.",
+   "category": "General",
+   "leans": [
+    1,
+    2
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 0,
+    "r": 2
+   },
+   "blindspot": "left",
+   "sources": [
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Geno Smith calls out Patriots for Week 16’s hard hit — and an older one: ‘No place in the game for that’",
+     "url": "https://nypost.com/2026/12/30/sports/jets-geno-smith-calls-out-patriots-for-week-16s-hard-hit/"
+    },
+    {
+     "name": "Fox News",
+     "lean": 2,
+     "label": "Right",
+     "title": "Jets quarterback Geno Smith calls out Patriots defender for hit that knocked him out of game",
+     "url": "https://www.foxnews.com/outkick-sports/jets-quarterback-geno-smith-calls-out-patriots-defender-hit-knocked-him-out-game"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
    "title": "Car Tears Through Entire Hobby Lobby Store, Multiple People Injured",
    "summary": "A vehicle crashed through a Colorado Hobby Lobby store on Monday, injuring three people and leaving a trail of damaged shelves and merchandise behind. According to reports from the Wheat Ridge Police Department, a white SUV crashed through the store located near West 38th Ave. an",
    "category": "General",
@@ -1226,51 +1451,6 @@
     }
    ],
    "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
-   "summary": "However, US president said his patience with Cuba is ‘not unlimited’ as secretary of state refused to divulge details of discussions Donald Trump boasted that Marco Rubio , his secretary of state, is having “extremely good talks” with unnamed officials in Cuba , after the airstri",
-   "category": "Politics",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 2,
-   "balance": {
-    "l": 2,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": "right",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
-     "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks"
-    },
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
-     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
-    }
-   ],
-   "factchecks": [
-    {
-     "org": "Snopes",
-     "title": "Did Cuban shipyard struck by US make fuel-saving stoves? What we know",
-     "link": "https://www.snopes.com/news/2026/12/30/cuba-shipyard-strikes-stoves/"
-    },
-    {
-     "org": "Snopes",
-     "title": "Digging into Trump admin's ties to Cuban cobalt mining after US strikes",
-     "link": "https://www.snopes.com/news/2026/12/29/cuba-strikes-trump-cobalt/"
-    }
-   ],
    "videos": []
   },
   {
@@ -1341,14 +1521,6 @@
    "factchecks": [],
    "videos": [
     {
-     "videoId": "XM5R34j5MX8",
-     "title": "Heated hearing ahead of Lindsay Clancy retrial",
-     "thumb": "https://i.ytimg.com/vi/XM5R34j5MX8/hqdefault.jpg",
-     "channel": "NBC News",
-     "lean": -1,
-     "label": "Lean Left"
-    },
-    {
      "videoId": "A-xZQCchsHg",
      "title": "Lindsay Clancy back in Massachusetts court ahead of retrial",
      "thumb": "https://i.ytimg.com/vi/A-xZQCchsHg/hqdefault.jpg",
@@ -1363,12 +1535,20 @@
      "channel": "Fox News",
      "lean": 2,
      "label": "Right"
+    },
+    {
+     "videoId": "tH33SIn7cG0",
+     "title": "Latest updates as Lindsay Clancy returns to court for pretrial hearing",
+     "thumb": "https://i.ytimg.com/vi/tH33SIn7cG0/hqdefault.jpg",
+     "channel": "CBS News",
+     "lean": -1,
+     "label": "Lean Left"
     }
    ]
   },
   {
-   "title": "The Ripple Effects Of Trump’s Immigration Crackdown Go Far Beyond Deportations",
-   "summary": "It’s been nearly two years into President Donald Trump’s second term, and the country has seen declines in its foreign-born population, immigrant student enrollment, and participation in some public benefits programs during his administration’s immigration crackdown. The presiden",
+   "title": "Democrats Urge Israel to Release Detained American",
+   "summary": "Several Democratic lawmakers want Israeli officials to release an American suspected of belonging to a terrorist group.",
    "category": "World",
    "leans": [
     2
@@ -1383,18 +1563,18 @@
    "blindspot": "left",
    "sources": [
     {
-     "name": "Fox News",
+     "name": "Newsmax",
      "lean": 2,
      "label": "Right",
-     "title": "Trump's immigration crackdown goes beyond the border; legal victories could cement policy legacy",
-     "url": "https://www.foxnews.com/politics/trumps-immigration-crackdown-goes-beyond-border-legal-victories-could-cement-policy-legacy"
+     "title": "Democrats Urge Israel to Release Detained American",
+     "url": "https://www.newsmax.com/newsfront/israel-hatem-hohtaseb-terrorism/2026/12/30/id/1281198"
     },
     {
-     "name": "The Daily Wire",
+     "name": "Daily Caller",
      "lean": 2,
      "label": "Right",
-     "title": "The Ripple Effects Of Trump’s Immigration Crackdown Go Far Beyond Deportations",
-     "url": "https://www.dailywire.com/news/the-ripple-effects-of-trumps-immigration-crackdown-go-far-beyond-deportations"
+     "title": "Members Of Congress And Tens Of Thousands Call For Release Of American Reportedly Detained Without Charge In Israel",
+     "url": "https://dailycaller.com/2026/12/30/hatem-mohtaseb-held-israeli-police-chris-van-hollen-gaza-abdul-el-sayed-palestine"
     }
    ],
    "factchecks": [],
@@ -1543,39 +1723,6 @@
    "videos": []
   },
   {
-   "title": "NYC LGBTQ bar apologizes for airing 'Harry Potter'; staffers get 'death threats' over JK Rowling backlash",
-   "summary": "An NYC LGBTQ bar apologized for airing the new HBO Max \"Harry Potter\" series, saying staff members faced hateful comments and death threats over J.K. Rowling backlash.",
-   "category": "General",
-   "leans": [
-    2
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "NYC LGBTQ bar apologizes for airing 'Harry Potter'; staffers get 'death threats' over JK Rowling backlash",
-     "url": "https://www.foxnews.com/media/nyc-lgbtq-bar-apologizes-airing-harry-potter-staff-death-threats-jk-rowling-backlash"
-    }
-   ],
-   "factchecks": [
-    {
-     "org": "Snopes",
-     "title": "Did JK Rowling joke about running over transgender people in the street?",
-     "link": "https://www.snopes.com/fact-check/jk-rowling-run-over-transgender/"
-    }
-   ],
-   "videos": []
-  },
-  {
    "title": "Experts Raise Security Concerns After Congress Strips Ban On CCP Land Buys From Farm Bill",
    "summary": "China-linked Smithfield and Syngenta have track records of lobbying Congress over issues impacting their operations — including regulations pertaining to foreign ownership of American land.",
    "category": "World",
@@ -1684,33 +1831,6 @@
      "label": "Lean Left",
      "title": "27 ways to change your life in 2027",
      "url": "https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-   "summary": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
-   "category": "Politics",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NPR",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-     "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting"
     }
    ],
    "factchecks": [],
@@ -2038,52 +2158,7 @@
     }
    ],
    "factchecks": [],
-   "videos": [
-    {
-     "videoId": "XERfB6T-JhM",
-     "title": "Tensions high in Cuba with some Americans unsure when they’ll get home",
-     "thumb": "https://i.ytimg.com/vi/XERfB6T-JhM/hqdefault.jpg",
-     "channel": "NBC News",
-     "lean": -1,
-     "label": "Lean Left"
-    }
-   ]
-  },
-  {
-   "title": "Meta’s A.I. chief apologizes after alarming remarks",
-   "summary": "Alexandr Wang, a top Meta artificial intelligence executive is apologizing after using a slur to describe humans at a private retreat this summer according to the New York Times. Wang said that the comments were taken out of context and added that he takes the risks of A.I. serio",
-   "category": "Tech",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Meta’s A.I. chief apologizes after alarming remarks",
-     "url": "https://www.nbcnews.com/nightly-news/video/meta-s-a-i-chief-apologizes-after-alarming-remarks-276116037938"
-    }
-   ],
-   "factchecks": [],
-   "videos": [
-    {
-     "videoId": "6PgahoMab68",
-     "title": "Meta’s A.I. chief apologizes after alarming remarks",
-     "thumb": "https://i.ytimg.com/vi/6PgahoMab68/hqdefault.jpg",
-     "channel": "NBC News",
-     "lean": -1,
-     "label": "Lean Left"
-    }
-   ]
+   "videos": []
   },
   {
    "title": "Air Force veteran wages new battle for healthcare coverage",
@@ -2248,33 +2323,6 @@
    "videos": []
   },
   {
-   "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
-   "summary": "The US National Security Agency on Wednesday publicly identified the cryptographic algorithms it saw as vulnerable to new AI-assisted discoveries.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
-     "url": "https://www.nbcnews.com/politics/national-security/weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-rcna617096"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "Historic rain, treacherous snow hammers the West",
    "summary": "Historic rain and snow hammered the West on Wednesday, along with hurricane-force wind gusts hitting the mountains. The Bay Area was swamped by almost an inch and a half of rain in under an hour, a new record. Carter Evans reports and Rob Marciano has the forecast.",
    "category": "General",
@@ -2354,9 +2402,152 @@
    ],
    "factchecks": [],
    "videos": []
+  },
+  {
+   "title": "LIVE:  ABC News Live",
+   "summary": "24/7 coverage of breaking news and live events",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "LIVE:  ABC News Live",
+     "url": "https://abcnews.com/video/41463246/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "WATCH:  Jump start your 2027 fitness goals with this Pilates routine",
+   "summary": "Celebrity Pilates Instructor, Raven Ross, has tips on maintaining your fitness goals for the new year.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "WATCH:  Jump start your 2027 fitness goals with this Pilates routine",
+     "url": "https://abcnews.com/video/139268164/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "WATCH:  Boy reunites with firefighters who saved him from Brooklyn building collapse",
+   "summary": "Pablo Alvarez, 9, reunited with FDNY firefighters who rescued him and his family from a Brooklyn building collapse on Nov. 11. Alvarez said he dreams of becoming a firefighter.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "WATCH:  Boy reunites with firefighters who saved him from Brooklyn building collapse",
+     "url": "https://abcnews.com/video/139267646/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "WATCH:  Rob Gronkowski shares 'Dick Clark's New Year's Rockin' Eve' preview",
+   "summary": "The former NFL star, known as \"Gronk,\" is co-hosting the New Year's show with dancer and singer Julianne Hough from Las Vegas.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "WATCH:  Rob Gronkowski shares 'Dick Clark's New Year's Rockin' Eve' preview",
+     "url": "https://abcnews.com/video/139258309/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
   }
  ],
  "blindspots": [
+  {
+   "title": "Jets quarterback Geno Smith calls out Patriots defender for hit that knocked him out of game",
+   "summary": "New York Jets quarterback Geno Smith called out Milton Williams for the low hit that caused his MCL strain, saying there is no place in the game for that.",
+   "category": "General",
+   "leans": [
+    1,
+    2
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 0,
+    "r": 2
+   },
+   "blindspot": "left",
+   "sources": [
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Geno Smith calls out Patriots for Week 16’s hard hit — and an older one: ‘No place in the game for that’",
+     "url": "https://nypost.com/2026/12/30/sports/jets-geno-smith-calls-out-patriots-for-week-16s-hard-hit/"
+    },
+    {
+     "name": "Fox News",
+     "lean": 2,
+     "label": "Right",
+     "title": "Jets quarterback Geno Smith calls out Patriots defender for hit that knocked him out of game",
+     "url": "https://www.foxnews.com/outkick-sports/jets-quarterback-geno-smith-calls-out-patriots-defender-hit-knocked-him-out-game"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
   {
    "title": "Car Tears Through Entire Hobby Lobby Store, Multiple People Injured",
    "summary": "A vehicle crashed through a Colorado Hobby Lobby store on Monday, injuring three people and leaving a trail of damaged shelves and merchandise behind. According to reports from the Wheat Ridge Police Department, a white SUV crashed through the store located near West 38th Ave. an",
@@ -2390,51 +2581,6 @@
     }
    ],
    "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
-   "summary": "However, US president said his patience with Cuba is ‘not unlimited’ as secretary of state refused to divulge details of discussions Donald Trump boasted that Marco Rubio , his secretary of state, is having “extremely good talks” with unnamed officials in Cuba , after the airstri",
-   "category": "Politics",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 2,
-   "balance": {
-    "l": 2,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": "right",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
-     "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks"
-    },
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
-     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
-    }
-   ],
-   "factchecks": [
-    {
-     "org": "Snopes",
-     "title": "Did Cuban shipyard struck by US make fuel-saving stoves? What we know",
-     "link": "https://www.snopes.com/news/2026/12/30/cuba-shipyard-strikes-stoves/"
-    },
-    {
-     "org": "Snopes",
-     "title": "Digging into Trump admin's ties to Cuban cobalt mining after US strikes",
-     "link": "https://www.snopes.com/news/2026/12/29/cuba-strikes-trump-cobalt/"
-    }
-   ],
    "videos": []
   },
   {
@@ -2505,14 +2651,6 @@
    "factchecks": [],
    "videos": [
     {
-     "videoId": "XM5R34j5MX8",
-     "title": "Heated hearing ahead of Lindsay Clancy retrial",
-     "thumb": "https://i.ytimg.com/vi/XM5R34j5MX8/hqdefault.jpg",
-     "channel": "NBC News",
-     "lean": -1,
-     "label": "Lean Left"
-    },
-    {
      "videoId": "A-xZQCchsHg",
      "title": "Lindsay Clancy back in Massachusetts court ahead of retrial",
      "thumb": "https://i.ytimg.com/vi/A-xZQCchsHg/hqdefault.jpg",
@@ -2527,12 +2665,20 @@
      "channel": "Fox News",
      "lean": 2,
      "label": "Right"
+    },
+    {
+     "videoId": "tH33SIn7cG0",
+     "title": "Latest updates as Lindsay Clancy returns to court for pretrial hearing",
+     "thumb": "https://i.ytimg.com/vi/tH33SIn7cG0/hqdefault.jpg",
+     "channel": "CBS News",
+     "lean": -1,
+     "label": "Lean Left"
     }
    ]
   },
   {
-   "title": "The Ripple Effects Of Trump’s Immigration Crackdown Go Far Beyond Deportations",
-   "summary": "It’s been nearly two years into President Donald Trump’s second term, and the country has seen declines in its foreign-born population, immigrant student enrollment, and participation in some public benefits programs during his administration’s immigration crackdown. The presiden",
+   "title": "Democrats Urge Israel to Release Detained American",
+   "summary": "Several Democratic lawmakers want Israeli officials to release an American suspected of belonging to a terrorist group.",
    "category": "World",
    "leans": [
     2
@@ -2547,18 +2693,18 @@
    "blindspot": "left",
    "sources": [
     {
-     "name": "Fox News",
+     "name": "Newsmax",
      "lean": 2,
      "label": "Right",
-     "title": "Trump's immigration crackdown goes beyond the border; legal victories could cement policy legacy",
-     "url": "https://www.foxnews.com/politics/trumps-immigration-crackdown-goes-beyond-border-legal-victories-could-cement-policy-legacy"
+     "title": "Democrats Urge Israel to Release Detained American",
+     "url": "https://www.newsmax.com/newsfront/israel-hatem-hohtaseb-terrorism/2026/12/30/id/1281198"
     },
     {
-     "name": "The Daily Wire",
+     "name": "Daily Caller",
      "lean": 2,
      "label": "Right",
-     "title": "The Ripple Effects Of Trump’s Immigration Crackdown Go Far Beyond Deportations",
-     "url": "https://www.dailywire.com/news/the-ripple-effects-of-trumps-immigration-crackdown-go-far-beyond-deportations"
+     "title": "Members Of Congress And Tens Of Thousands Call For Release Of American Reportedly Detained Without Charge In Israel",
+     "url": "https://dailycaller.com/2026/12/30/hatem-mohtaseb-held-israeli-police-chris-van-hollen-gaza-abdul-el-sayed-palestine"
     }
    ],
    "factchecks": [],
