@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T05:04:54Z",
- "generated_human": "Dec 31, 2026 · 05:04 UTC",
+ "generated": "2026-12-31T06:04:37Z",
+ "generated_human": "Dec 31, 2026 · 06:04 UTC",
  "sources": [
   {
    "name": "NPR",
@@ -80,6 +80,13 @@
    "count": 12
   },
   {
+   "name": "Time",
+   "lean": -1,
+   "label": "Lean Left",
+   "fact": "High",
+   "count": 12
+  },
+  {
    "name": "BBC News",
    "lean": 0,
    "label": "Center",
@@ -126,6 +133,13 @@
    "lean": 0,
    "label": "Center",
    "fact": "Mixed",
+   "count": 12
+  },
+  {
+   "name": "Reason",
+   "lean": 1,
+   "label": "Lean Right",
+   "fact": "Mostly",
    "count": 12
   },
   {
@@ -192,51 +206,55 @@
    "count": 12
   }
  ],
- "n_articles": 314,
- "n_videos": 20,
+ "n_articles": 338,
+ "n_videos": 30,
  "trending": [
   {
-   "term": "cuba",
-   "n": 22
+   "term": "trump",
+   "n": 24
   },
   {
-   "term": "trump",
-   "n": 21
+   "term": "cuba",
+   "n": 24
   },
   {
    "term": "strikes",
-   "n": 14
-  },
-  {
-   "term": "california",
-   "n": 11
+   "n": 16
   },
   {
    "term": "2026",
-   "n": 11
+   "n": 13
   },
   {
    "term": "congress",
    "n": 11
   },
   {
-   "term": "rose",
-   "n": 9
+   "term": "california",
+   "n": 10
   },
   {
    "term": "epstein",
    "n": 8
   },
   {
-   "term": "storm",
+   "term": "rose",
    "n": 8
   },
   {
-   "term": "parade",
+   "term": "media",
    "n": 8
+  },
+  {
+   "term": "social",
+   "n": 7
   },
   {
    "term": "rubio",
+   "n": 7
+  },
+  {
+   "term": "parade",
    "n": 7
   },
   {
@@ -244,23 +262,51 @@
    "n": 7
   },
   {
-   "term": "media",
-   "n": 7
+   "term": "mexico",
+   "n": 6
   },
   {
    "term": "ranch",
    "n": 6
   },
   {
-   "term": "mexico",
-   "n": 6
-  },
-  {
-   "term": "record",
+   "term": "2027",
    "n": 6
   }
  ],
  "videos": [
+  {
+   "videoId": "nuCYX2pcnyU",
+   "title": "Why is Palestine uniting football’s fiercest rivals? | #AJ shorts",
+   "thumb": "https://i.ytimg.com/vi/nuCYX2pcnyU/hqdefault.jpg",
+   "channel": "Al Jazeera",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "SwOEE_aaRYI",
+   "title": "Brazilian footballer Diogenes dies in speedboat accident",
+   "thumb": "https://i.ytimg.com/vi/SwOEE_aaRYI/hqdefault.jpg",
+   "channel": "Al Jazeera",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "Kv7H3YSxuFs",
+   "title": "Antonio Guterres bids farewell as the UN Secretary-General",
+   "thumb": "https://i.ytimg.com/vi/Kv7H3YSxuFs/hqdefault.jpg",
+   "channel": "Al Jazeera",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "Fa2nrFqehWQ",
+   "title": "LIVE: ABC News Live - Wednesday, December 30",
+   "thumb": "https://i.ytimg.com/vi/Fa2nrFqehWQ/hqdefault.jpg",
+   "channel": "ABC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
   {
    "videoId": "a1u9ai_ii2M",
    "title": "Cuba 'in limbo' - BBC reports from island after US strikes. #Cuba #BBCNews",
@@ -278,114 +324,82 @@
    "label": "Center"
   },
   {
-   "videoId": "HCNr9YKWH_M",
-   "title": "Meta AI boss apologises for using slur and calling humans 'stupid'. #BBCNews",
-   "thumb": "https://i.ytimg.com/vi/HCNr9YKWH_M/hqdefault.jpg",
-   "channel": "BBC News",
+   "videoId": "0Qb2__EMSzI",
+   "title": "Orcas swim close to shore in New Zealand",
+   "thumb": "https://i.ytimg.com/vi/0Qb2__EMSzI/hqdefault.jpg",
+   "channel": "ABC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "2oJxptK5pkk",
+   "title": "Israeli president condemns racist attacks against Arab minority",
+   "thumb": "https://i.ytimg.com/vi/2oJxptK5pkk/hqdefault.jpg",
+   "channel": "Al Jazeera",
    "lean": 0,
    "label": "Center"
   },
   {
-   "videoId": "bOhO5U7pGQY",
-   "title": "Meet the New Year Honours recipients",
-   "thumb": "https://i.ytimg.com/vi/bOhO5U7pGQY/hqdefault.jpg",
-   "channel": "Sky News",
+   "videoId": "wiZH-LVSH00",
+   "title": "ABC World News Tonight with David Muir Full Broadcast - Dec. 30, 2026",
+   "thumb": "https://i.ytimg.com/vi/wiZH-LVSH00/hqdefault.jpg",
+   "channel": "ABC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "H1p6QZWn4rE",
+   "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+   "thumb": "https://i.ytimg.com/vi/H1p6QZWn4rE/hqdefault.jpg",
+   "channel": "Al Jazeera",
    "lean": 0,
    "label": "Center"
   },
   {
-   "videoId": "I9QN78n1QvU",
-   "title": "What's next for Trump and the Cuba crisis?",
-   "thumb": "https://i.ytimg.com/vi/I9QN78n1QvU/hqdefault.jpg",
-   "channel": "Sky News",
+   "videoId": "DVVcUeuDY1A",
+   "title": "Life-threatening storm bearing down on millions in California into the New Year",
+   "thumb": "https://i.ytimg.com/vi/DVVcUeuDY1A/hqdefault.jpg",
+   "channel": "ABC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "OHsE32ZGNXs",
+   "title": "Trump tariff threats leave businesses facing uncertainty into 2027",
+   "thumb": "https://i.ytimg.com/vi/OHsE32ZGNXs/hqdefault.jpg",
+   "channel": "Al Jazeera",
    "lean": 0,
    "label": "Center"
   },
   {
-   "videoId": "Ghi1nQsWBkU",
-   "title": "The Wrap | Wednesday 30 December 2026",
-   "thumb": "https://i.ytimg.com/vi/Ghi1nQsWBkU/hqdefault.jpg",
-   "channel": "Sky News",
-   "lean": 0,
-   "label": "Center"
+   "videoId": "o6MqhT2KQG8",
+   "title": "Lithium batteries ignite on flights as millions travel for New Year",
+   "thumb": "https://i.ytimg.com/vi/o6MqhT2KQG8/hqdefault.jpg",
+   "channel": "ABC News",
+   "lean": -1,
+   "label": "Lean Left"
   },
   {
-   "videoId": "9VU3uzP9Wl4",
-   "title": "Lando Norris, Shirley Ballas and Nick Park among stars recognised in New Year Honours list",
-   "thumb": "https://i.ytimg.com/vi/9VU3uzP9Wl4/hqdefault.jpg",
-   "channel": "Sky News",
-   "lean": 0,
-   "label": "Center"
+   "videoId": "fFqQWkpu1OY",
+   "title": "Lithium batteries ignite on flights as millions travel for New Year",
+   "thumb": "https://i.ytimg.com/vi/fFqQWkpu1OY/hqdefault.jpg",
+   "channel": "ABC News",
+   "lean": -1,
+   "label": "Lean Left"
   },
   {
-   "videoId": "6Wjsspf4D8U",
-   "title": "Two fighter jets catch fire after collision at Arizona airport. #BBCNews",
-   "thumb": "https://i.ytimg.com/vi/6Wjsspf4D8U/hqdefault.jpg",
-   "channel": "BBC News",
-   "lean": 0,
-   "label": "Center"
+   "videoId": "KySxgQQhFaQ",
+   "title": "Law Roach reveals he hasn’t charged Zendaya for styling in a decade",
+   "thumb": "https://i.ytimg.com/vi/KySxgQQhFaQ/hqdefault.jpg",
+   "channel": "ABC News",
+   "lean": -1,
+   "label": "Lean Left"
   },
   {
-   "videoId": "fVqY5ivvh84",
-   "title": "'My first cigarette in eight months': Ukrainian POWs celebrate after release",
-   "thumb": "https://i.ytimg.com/vi/fVqY5ivvh84/hqdefault.jpg",
-   "channel": "Sky News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "7debvk8ATxM",
-   "title": "Boss of Gucci owner apologises after saying they “milk” big spenders like cows. #BBCNews",
-   "thumb": "https://i.ytimg.com/vi/7debvk8ATxM/hqdefault.jpg",
-   "channel": "BBC News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "PF6oII4fIPg",
-   "title": "Doncaster home was 'covered in dirt and faeces, from floor to ceiling'",
-   "thumb": "https://i.ytimg.com/vi/PF6oII4fIPg/hqdefault.jpg",
-   "channel": "Sky News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "Ee1IBHy2lCA",
-   "title": "Houseboat floats to Boston airport during storm. #BBCNews",
-   "thumb": "https://i.ytimg.com/vi/Ee1IBHy2lCA/hqdefault.jpg",
-   "channel": "BBC News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "jQzc_DncTY8",
-   "title": "Destruction as car crashes through Colorado craft store. #Colorado #BBCNews",
-   "thumb": "https://i.ytimg.com/vi/jQzc_DncTY8/hqdefault.jpg",
-   "channel": "BBC News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "n5JqLsm44KQ",
-   "title": "Live from Havana as Trump says Iran could have supplied Cuba with drones",
-   "thumb": "https://i.ytimg.com/vi/n5JqLsm44KQ/hqdefault.jpg",
-   "channel": "Sky News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "xNprT8uuWk0",
-   "title": "Google’s secret AI code was just stolen. What now? | BBC News",
-   "thumb": "https://i.ytimg.com/vi/xNprT8uuWk0/hqdefault.jpg",
-   "channel": "BBC News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "4GtM6EMog3c",
-   "title": "Family sentenced for neglecting 84 dogs",
-   "thumb": "https://i.ytimg.com/vi/4GtM6EMog3c/hqdefault.jpg",
-   "channel": "Sky News",
+   "videoId": "agqNGqEP0_I",
+   "title": "California hit with record breaking storm, impacting millions",
+   "thumb": "https://i.ytimg.com/vi/agqNGqEP0_I/hqdefault.jpg",
+   "channel": "Al Jazeera",
    "lean": 0,
    "label": "Center"
   }
@@ -403,11 +417,11 @@
     2
    ],
    "span": 4,
-   "n_sources": 20,
+   "n_sources": 22,
    "balance": {
-    "l": 10,
+    "l": 11,
     "c": 5,
-    "r": 5
+    "r": 6
    },
    "blindspot": null,
    "sources": [
@@ -534,22 +548,22 @@
      "name": "The Atlantic",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Regime Change in Cuba Just Got Harder",
-     "url": "https://www.theatlantic.com/ideas/2026/12/trump-cuba-diplomacy/689994/?utm_source=feed"
-    },
-    {
-     "name": "The Atlantic",
-     "lean": -1,
-     "label": "Lean Left",
      "title": "The Russia-Size Hole in Trump’s Cuba Strategy",
      "url": "https://www.theatlantic.com/national-security/2026/12/russia-cuba-trump-putin/689991/?utm_source=feed"
     },
     {
-     "name": "The Atlantic",
+     "name": "Time",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Trump Promises Regime Change Without the Hard Parts",
-     "url": "https://www.theatlantic.com/ideas/2026/12/the-contradiction-in-trumps-plans-for-cuba/689986/?utm_source=feed"
+     "title": "Trump’s Cuba Strikes Draw Mixed Responses from Republicans",
+     "url": "https://time.com/article/2026/12/29/trump-cuba-strike-attack-response-republicans/"
+    },
+    {
+     "name": "Time",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "‘We Can’t Support It’: Trump Faces Growing International Backlash Over Cuba Strikes",
+     "url": "https://time.com/article/2026/12/29/-we-can-t-support-it-world-leaders-including-u-s-allies-continue-to-criticize-strikes-on-cuba/"
     },
     {
      "name": "BBC News",
@@ -583,8 +597,8 @@
      "name": "CNBC",
      "lean": 0,
      "label": "Center",
-     "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
-     "url": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html"
+     "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+     "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
     },
     {
      "name": "CNBC",
@@ -627,6 +641,20 @@
      "label": "Center",
      "title": "US Ally Challenges White House Over Refusal to Sign Cuba Declaration",
      "url": "https://www.newsweek.com/us-ally-challenges-white-house-over-refusal-to-sign-cuba-declaration-12901481"
+    },
+    {
+     "name": "Reason",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Trump's Strikes Against Cuba Might Be Even Less Popular Than His War With Iran",
+     "url": "https://reason.com/2026/12/30/trumps-strikes-against-cuba-might-be-even-less-popular-than-his-war-with-iran/"
+    },
+    {
+     "name": "Reason",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "A War Powers Resolution Won't Stop Trump's War in Cuba. Here's What Might.",
+     "url": "https://reason.com/2026/12/30/a-war-powers-resolution-wont-stop-trumps-war-in-cuba-heres-what-might/"
     },
     {
      "name": "Washington Examiner",
@@ -697,19 +725,19 @@
    ],
    "videos": [
     {
-     "videoId": "n5JqLsm44KQ",
-     "title": "Live from Havana as Trump says Iran could have supplied Cuba with drones",
-     "thumb": "https://i.ytimg.com/vi/n5JqLsm44KQ/hqdefault.jpg",
-     "channel": "Sky News",
-     "lean": 0,
-     "label": "Center"
+     "videoId": "UgtFAMKtP5Y",
+     "title": "New video shows aftermath of U.S. strike on Cuba as Trump defends attack",
+     "thumb": "https://i.ytimg.com/vi/UgtFAMKtP5Y/hqdefault.jpg",
+     "channel": "ABC News",
+     "lean": -1,
+     "label": "Lean Left"
     }
    ]
   },
   {
-   "title": "Powerful storm forces first weather postponement of Rose Parade in event’s history",
-   "summary": "Southern California’s annual Rose Parade on New Year’s Day is being postponed to Saturday for now, marking the first time the event has been pushed back due to severe weather. The Pasadena Tournament of Roses, which organizes the parade, made the decision after consulting with Pa",
-   "category": "General",
+   "title": "Snap joins Meta in striking historic social media settlement over child safety",
+   "summary": "Snap Inc. on Wednesday said it struck a settlement with a bipartisan group of 39 state and local attorneys general to resolve a child safety lawsuit . Why it matters : The historic agreement will force the tech platform to make notable changes to its products and features, which ",
+   "category": "Tech",
    "leans": [
     -1,
     0,
@@ -719,77 +747,81 @@
    "span": 3,
    "n_sources": 8,
    "balance": {
-    "l": 4,
-    "c": 1,
-    "r": 3
+    "l": 3,
+    "c": 3,
+    "r": 2
    },
    "blindspot": null,
    "sources": [
     {
-     "name": "NBC News",
+     "name": "NPR",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Rose Parade is postponed as giant storm drenches California",
-     "url": "https://www.nbcnews.com/news/us-news/rose-parade-postponed-giant-storm-drenches-california-rcna617128"
-    },
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Rose Parade postponed amid storm, new date to be confirmed",
-     "url": "https://www.cbsnews.com/news/rose-parade-postponed-2027-new-years-day-southern-california-storm/"
-    },
-    {
-     "name": "ABC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Rose Parade postponed as California faces storms bringing life-threatening flooding",
-     "url": "https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888"
+     "title": "How the social safety net has shrunk under Trump",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net"
     },
     {
      "name": "PBS NewsHour",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Powerful California storm forces unprecedented delay of New Year's Day Rose Parade",
-     "url": "https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade"
+     "title": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
+     "url": "https://www.pbs.org/newshour/nation/snap-settles-with-dozens-of-states-as-social-media-faces-growing-pushback-from-parents-and-lawmakers"
+    },
+    {
+     "name": "Time",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump ‘Likely’ Violated Constitution by Charging Users for Early Access to Truth Social Posts, Rules Judge",
+     "url": "https://time.com/article/2026/12/30/paid-access-to-trump-s-truth-social-posts-likely-violates-constitution-rules-judge/"
     },
     {
      "name": "BBC News",
      "lean": 0,
      "label": "Center",
-     "title": "California's Rose Parade postponed for first time ever over relentless storm",
-     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+     "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+     "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "name": "BBC News",
+     "name": "CNBC",
      "lean": 0,
      "label": "Center",
-     "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-     "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss"
+     "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+     "url": "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html"
     },
     {
-     "name": "Washington Examiner",
+     "name": "Axios",
+     "lean": 0,
+     "label": "Center",
+     "title": "Snap joins Meta in striking historic social media settlement over child safety",
+     "url": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement"
+    },
+    {
+     "name": "Reason",
      "lean": 1,
      "label": "Lean Right",
-     "title": "Powerful storm forces first weather postponement of Rose Parade in event’s history",
-     "url": "https://www.washingtonexaminer.com/news/entertainment/4848551/storm-weather-postponement-rose-parade/"
+     "title": "$100K/Month Truth Social Fees for Preferential Access to President's Posts Likely Unconstitutional",
+     "url": "https://reason.com/volokh/2026/12/30/100k-month-truth-social-fees-for-preferential-access-to-presidents-posts-likely-unconstitutional/"
     },
     {
-     "name": "Washington Times",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Powerful storm forces unprecedented postponement of California's Rose Parade",
-     "url": "https://www.washingtontimes.com/news/2026/dec/30/powerful-storm-forces-unprecedented-postponement-californias-rose/"
-    },
-    {
-     "name": "Fox News",
+     "name": "Daily Caller",
      "lean": 2,
      "label": "Right",
-     "title": "Rose Parade delayed for first time in 137 years over storm, while Texas-Wake Forest game stays on tap",
-     "url": "https://www.foxnews.com/outkick-sports/rose-parade-delayed-first-time-137-years-storm-texas-wake-forest-game-stays-tap"
+     "title": "Judge Says Trump Media Selling Early Access To President’s Posts Is Likely Unconstitutional",
+     "url": "https://dailycaller.com/2026/12/30/judge-says-selling-early-access-to-trump-posts-is-likely-unconstitutional"
     }
    ],
-   "factchecks": [],
+   "factchecks": [
+    {
+     "org": "Snopes",
+     "title": "Digging into Trump admin's ties to Cuban cobalt mining after US strikes",
+     "link": "https://www.snopes.com/news/2026/12/29/cuba-strikes-trump-cobalt/"
+    },
+    {
+     "org": "FactCheck.org",
+     "title": "Did Trump Need Congressional Authorization for Military Strike on Cuba?",
+     "link": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/"
+    }
+   ],
    "videos": []
   },
   {
@@ -926,7 +958,103 @@
     }
    ],
    "factchecks": [],
-   "videos": []
+   "videos": [
+    {
+     "videoId": "H1p6QZWn4rE",
+     "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+     "thumb": "https://i.ytimg.com/vi/H1p6QZWn4rE/hqdefault.jpg",
+     "channel": "Al Jazeera",
+     "lean": 0,
+     "label": "Center"
+    }
+   ]
+  },
+  {
+   "title": "Powerful storm forces first weather postponement of Rose Parade in event’s history",
+   "summary": "Southern California’s annual Rose Parade on New Year’s Day is being postponed to Saturday for now, marking the first time the event has been pushed back due to severe weather. The Pasadena Tournament of Roses, which organizes the parade, made the decision after consulting with Pa",
+   "category": "General",
+   "leans": [
+    -1,
+    0,
+    1
+   ],
+   "span": 2,
+   "n_sources": 7,
+   "balance": {
+    "l": 4,
+    "c": 1,
+    "r": 2
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve",
+     "url": "https://www.nbcnews.com/weather/storms/rains-hit-california-major-atmospheric-river-storm-new-years-rcna617158"
+    },
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Rose Parade is postponed as giant storm drenches California",
+     "url": "https://www.nbcnews.com/news/us-news/rose-parade-postponed-giant-storm-drenches-california-rcna617128"
+    },
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Rose Parade postponed amid storm, new date to be confirmed",
+     "url": "https://www.cbsnews.com/news/rose-parade-postponed-2027-new-years-day-southern-california-storm/"
+    },
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Rose Parade postponed as California faces storms bringing life-threatening flooding",
+     "url": "https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Powerful California storm forces unprecedented delay of New Year's Day Rose Parade",
+     "url": "https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade"
+    },
+    {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "California's Rose Parade postponed for first time ever over relentless storm",
+     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Washington Examiner",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Powerful storm forces first weather postponement of Rose Parade in event’s history",
+     "url": "https://www.washingtonexaminer.com/news/entertainment/4848551/storm-weather-postponement-rose-parade/"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Powerful storm forces unprecedented postponement of California's Rose Parade",
+     "url": "https://www.washingtontimes.com/news/2026/dec/30/powerful-storm-forces-unprecedented-postponement-californias-rose/"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "DVVcUeuDY1A",
+     "title": "Life-threatening storm bearing down on millions in California into the New Year",
+     "thumb": "https://i.ytimg.com/vi/DVVcUeuDY1A/hqdefault.jpg",
+     "channel": "ABC News",
+     "lean": -1,
+     "label": "Lean Left"
+    }
+   ]
   },
   {
    "title": "Trump signs bill restricting his family from benefitting from Export-Import Bank transactions",
@@ -938,10 +1066,10 @@
     1
    ],
    "span": 2,
-   "n_sources": 4,
+   "n_sources": 6,
    "balance": {
     "l": 1,
-    "c": 2,
+    "c": 4,
     "r": 1
    },
    "blindspot": null,
@@ -954,11 +1082,25 @@
      "url": "https://www.nbcnews.com/politics/white-house/trump-signs-order-banning-money-transfers-somalia-us-rcna617189"
     },
     {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "Trump signs legislation to ban Chinese cars from US market",
+     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
      "name": "The Hill",
      "lean": 0,
      "label": "Center",
      "title": "Trump signs bill restricting his family from benefitting from Export-Import Bank transactions",
      "url": "https://thehill.com/homenews/administration/6309002-exim-reauthorization-limits-profits/"
+    },
+    {
+     "name": "CNBC",
+     "lean": 0,
+     "label": "Center",
+     "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+     "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html"
     },
     {
      "name": "Axios",
@@ -1105,56 +1247,42 @@
    "videos": []
   },
   {
-   "title": "Snap joins Meta in striking historic social media settlement over child safety",
-   "summary": "Snap Inc. on Wednesday said it struck a settlement with a bipartisan group of 39 state and local attorneys general to resolve a child safety lawsuit . Why it matters : The historic agreement will force the tech platform to make notable changes to its products and features, which ",
-   "category": "Tech",
+   "title": "In 2026, covering the forces driving world news",
+   "summary": "Monitor datelines span the globe, and they have one thing in common: They do more than just cover the news. Our international news editor shares some of her team’s best work of 2026.",
+   "category": "General",
    "leans": [
     -1,
     0
    ],
    "span": 1,
-   "n_sources": 5,
+   "n_sources": 3,
    "balance": {
     "l": 2,
-    "c": 3,
+    "c": 1,
     "r": 0
    },
    "blindspot": null,
    "sources": [
     {
-     "name": "NPR",
+     "name": "CBS News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "How the social safety net has shrunk under Trump",
-     "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net"
+     "title": "Moments from 2026 that brought us closer to the sun, moon and stars",
+     "url": "https://www.cbsnews.com/video/moments-2026-brought-us-closer-sun-moon-stars/"
     },
     {
-     "name": "PBS NewsHour",
+     "name": "Time",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
-     "url": "https://www.pbs.org/newshour/nation/snap-settles-with-dozens-of-states-as-social-media-faces-growing-pushback-from-parents-and-lawmakers"
+     "title": "11 News Moments That Shaped 2026",
+     "url": "https://time.com/article/2026/12/30/2026-news-moments-defining/"
     },
     {
-     "name": "BBC News",
+     "name": "The Christian Science Monitor",
      "lean": 0,
      "label": "Center",
-     "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-     "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "CNBC",
-     "lean": 0,
-     "label": "Center",
-     "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
-     "url": "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html"
-    },
-    {
-     "name": "Axios",
-     "lean": 0,
-     "label": "Center",
-     "title": "Snap joins Meta in striking historic social media settlement over child safety",
-     "url": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement"
+     "title": "In 2026, covering the forces driving world news",
+     "url": "https://www.csmonitor.com/World/2026/1228/international-news-coverage-2026-reporters?icid=rss"
     }
    ],
    "factchecks": [],
@@ -1190,6 +1318,41 @@
      "label": "Lean Right",
      "title": "34 Catholic men found beheaded in Mozambique after church kidnapping",
      "url": "https://www.washingtontimes.com/news/2026/dec/30/34-catholic-men-found-beheaded-mozambique-church-kidnapping/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Biden administration let deported Uber driver fly back into US before teen assault charges: DHS",
+   "summary": "DHS says Daniel Felix Paez, an Uber driver accused of kidnapping a Utah teen, reentered the country through Los Angeles International Airport in 2022 under the Biden administration.",
+   "category": "Politics",
+   "leans": [
+    1,
+    2
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 0,
+    "r": 2
+   },
+   "blindspot": "left",
+   "sources": [
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Florida Uber driver Daniel Cantu charges 90-year-old woman $26K for $18 ride home: police",
+     "url": "https://nypost.com/2026/12/31/us-news/florida-uber-driver-daniel-cantu-charges-90-year-old-woman-26k-for-18-ride-home-police/"
+    },
+    {
+     "name": "Fox News",
+     "lean": 2,
+     "label": "Right",
+     "title": "Biden administration let deported Uber driver fly back into US before teen assault charges: DHS",
+     "url": "https://www.foxnews.com/politics/biden-admin-let-deported-uber-driver-fly-back-us-teen-assault-charges-dhs"
     }
    ],
    "factchecks": [],
@@ -1300,37 +1463,36 @@
    "videos": []
   },
   {
-   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-   "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+   "title": "Was the U.S. Strike on Cuba Legal? Here’s What Experts Say",
+   "summary": "Domestic and international law experts push back against the Administration’s reasoning for the strikes.",
    "category": "General",
    "leans": [
-    0
+    -1
    ],
    "span": 0,
-   "n_sources": 2,
+   "n_sources": 1,
    "balance": {
-    "l": 0,
-    "c": 2,
+    "l": 1,
+    "c": 0,
     "r": 0
    },
    "blindspot": null,
    "sources": [
     {
-     "name": "BBC News",
-     "lean": 0,
-     "label": "Center",
-     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-     "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "lean": 0,
-     "label": "Center",
-     "title": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan",
-     "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss"
+     "name": "Time",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Was the U.S. Strike on Cuba Legal? Here’s What Experts Say",
+     "url": "https://time.com/article/2026/12/30/us-strike-cuba-legal-constitution-international-law/"
     }
    ],
-   "factchecks": [],
+   "factchecks": [
+    {
+     "org": "FactCheck.org",
+     "title": "Did Trump Need Congressional Authorization for Military Strike on Cuba?",
+     "link": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/"
+    }
+   ],
    "videos": []
   },
   {
@@ -1395,39 +1557,6 @@
      "org": "FactCheck.org",
      "title": "In Touting Farm Bill, Jeffries Exaggerates How Many Were ‘On the Verge of Losing’ SNAP",
      "link": "https://www.factcheck.org/2026/12/in-touting-farm-bill-jeffries-exaggerates-how-many-were-on-the-verge-of-losing-snap/"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "title": "Judge Says Trump Media Selling Early Access To President’s Posts Is Likely Unconstitutional",
-   "summary": "‘Outrageous’",
-   "category": "Politics",
-   "leans": [
-    2
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 0,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Daily Caller",
-     "lean": 2,
-     "label": "Right",
-     "title": "Judge Says Trump Media Selling Early Access To President’s Posts Is Likely Unconstitutional",
-     "url": "https://dailycaller.com/2026/12/30/judge-says-selling-early-access-to-trump-posts-is-likely-unconstitutional"
-    }
-   ],
-   "factchecks": [
-    {
-     "org": "Snopes",
-     "title": "Digging into Trump admin's ties to Cuban cobalt mining after US strikes",
-     "link": "https://www.snopes.com/news/2026/12/29/cuba-strikes-trump-cobalt/"
     }
    ],
    "videos": []
@@ -1568,6 +1697,33 @@
    "videos": []
   },
   {
+   "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+   "summary": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country over alleged support for jihadists. The interior minister, Gen Mohamed Toumba, an",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+     "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
    "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
    "summary": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues Colonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powe",
    "category": "General",
@@ -1676,34 +1832,7 @@
    "videos": []
   },
   {
-   "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-   "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash. The hea",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-     "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Cuban president vows never to surrender as US urges Americans to leave island",
+   "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
    "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes ",
    "category": "Politics",
    "leans": [
@@ -1722,7 +1851,7 @@
      "name": "The Guardian",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Cuban president vows never to surrender as US urges Americans to leave island",
+     "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
     }
    ],
@@ -1793,6 +1922,33 @@
    "videos": []
   },
   {
+   "title": "Chinese engines are powering new wave of Russian drones, experts say",
+   "summary": "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts. Russia’s latest model of attack d",
+   "category": "World",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Chinese engines are powering new wave of Russian drones, experts say",
+     "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
    "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
    "summary": "Early screenings cancelled after a costume designer cited the Tibetan spiritual leader as inspiration for a robe worn by Timothée Chalamet Screenings in China of Dune: Part Three will go ahead from Thursday, an official notice and ticket platforms showed, despite the recent cance",
    "category": "World",
@@ -1814,33 +1970,6 @@
      "label": "Lean Left",
      "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
      "url": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "China nearing completion of new military runway in disputed South China Sea",
-   "summary": "Two-mile Antelope Reef runway would allow Beijing to control strategic waterway and ‘coerce Vietnam’, experts say China is on track to complete a runway in 2027 on a large island military base in the disputed South China Sea near Vietnam, as Beijing cements control over one of th",
-   "category": "World",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "China nearing completion of new military runway in disputed South China Sea",
-     "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea"
     }
    ],
    "factchecks": [],
@@ -1895,33 +2024,6 @@
      "label": "Lean Left",
      "title": "Experts say 'mystery' virus going around may be adenovirus",
      "url": "https://www.nbcnews.com/video/experts-say-mystery-virus-going-around-may-be-adenovirus-276113989680"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "The College Football Playoff is back. Who will advance to the final four?",
-   "summary": "The CFP quarterfinals begin Wednesday, as only eight teams remain in a quest to be crowned college football’s national champion.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "The College Football Playoff is back. Who will advance to the final four?",
-     "url": "https://www.nbcnews.com/sports/college-football/college-football-playoff-results-texas-georgia-wake-forest-notre-dame-rcna616838"
     }
    ],
    "factchecks": [],
@@ -2117,33 +2219,6 @@
    "videos": []
   },
   {
-   "title": "Moments from 2026 that brought us closer to the sun, moon and stars",
-   "summary": "Mark Strassmann takes a look back at a groundbreaking year in space news.",
-   "category": "Science",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Moments from 2026 that brought us closer to the sun, moon and stars",
-     "url": "https://www.cbsnews.com/video/moments-2026-brought-us-closer-sun-moon-stars/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "Portable charger causes fire on United Airlines flight, police say",
    "summary": "A fire on a United Airlines flight on Tuesday night stopped the plane before takeoff. Police said a passenger's portable charger caused the incident. Lana Zak reports on the risk battery packs pose on board and new safety rules that could be coming next year.",
    "category": "General",
@@ -2331,9 +2406,71 @@
    ],
    "factchecks": [],
    "videos": []
+  },
+  {
+   "title": "WATCH:  Study documents all the bugs living in our homes",
+   "summary": "A recent study has identified more than 2,000 uninvited species living indoors in the U.S. and Canada.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "WATCH:  Study documents all the bugs living in our homes",
+     "url": "https://abcnews.com/video/139256779/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
   }
  ],
  "blindspots": [
+  {
+   "title": "Biden administration let deported Uber driver fly back into US before teen assault charges: DHS",
+   "summary": "DHS says Daniel Felix Paez, an Uber driver accused of kidnapping a Utah teen, reentered the country through Los Angeles International Airport in 2022 under the Biden administration.",
+   "category": "Politics",
+   "leans": [
+    1,
+    2
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 0,
+    "r": 2
+   },
+   "blindspot": "left",
+   "sources": [
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Florida Uber driver Daniel Cantu charges 90-year-old woman $26K for $18 ride home: police",
+     "url": "https://nypost.com/2026/12/31/us-news/florida-uber-driver-daniel-cantu-charges-90-year-old-woman-26k-for-18-ride-home-police/"
+    },
+    {
+     "name": "Fox News",
+     "lean": 2,
+     "label": "Right",
+     "title": "Biden administration let deported Uber driver fly back into US before teen assault charges: DHS",
+     "url": "https://www.foxnews.com/politics/biden-admin-let-deported-uber-driver-fly-back-us-teen-assault-charges-dhs"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
   {
    "title": "Utah keeps undefeated season alive, routs Miami in Fiesta Bowl to reach CFP semifinals",
    "summary": "Wayshawn Parker's 85-yard touchdown run flipped the Vrbo Fiesta Bowl, as Utah scored four straight second-half touchdowns to stay undefeated at 14-0.",
