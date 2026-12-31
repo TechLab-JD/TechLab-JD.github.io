@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T09:08:19Z",
- "generated_human": "Dec 31, 2026 · 09:08 UTC",
+ "generated": "2026-12-31T10:08:05Z",
+ "generated_human": "Dec 31, 2026 · 10:08 UTC",
  "sources": [
   {
    "name": "NPR",
@@ -18,6 +18,27 @@
   },
   {
    "name": "NBC News",
+   "lean": -1,
+   "label": "Lean Left",
+   "fact": "High",
+   "count": 12
+  },
+  {
+   "name": "CBS News",
+   "lean": -1,
+   "label": "Lean Left",
+   "fact": "High",
+   "count": 12
+  },
+  {
+   "name": "ABC News",
+   "lean": -1,
+   "label": "Lean Left",
+   "fact": "High",
+   "count": 12
+  },
+  {
+   "name": "PBS NewsHour",
    "lean": -1,
    "label": "Lean Left",
    "fact": "High",
@@ -80,13 +101,6 @@
    "count": 12
   },
   {
-   "name": "Axios",
-   "lean": 0,
-   "label": "Center",
-   "fact": "High",
-   "count": 12
-  },
-  {
    "name": "Al Jazeera",
    "lean": 0,
    "label": "Center",
@@ -108,6 +122,20 @@
    "count": 12
   },
   {
+   "name": "Reason",
+   "lean": 1,
+   "label": "Lean Right",
+   "fact": "Mostly",
+   "count": 12
+  },
+  {
+   "name": "New York Post",
+   "lean": 1,
+   "label": "Lean Right",
+   "fact": "Mixed",
+   "count": 12
+  },
+  {
    "name": "Washington Examiner",
    "lean": 1,
    "label": "Lean Right",
@@ -116,6 +144,13 @@
   },
   {
    "name": "National Review",
+   "lean": 1,
+   "label": "Lean Right",
+   "fact": "Mostly",
+   "count": 12
+  },
+  {
+   "name": "Washington Times",
    "lean": 1,
    "label": "Lean Right",
    "fact": "Mostly",
@@ -136,6 +171,20 @@
    "count": 12
   },
   {
+   "name": "The Federalist",
+   "lean": 2,
+   "label": "Right",
+   "fact": "Mixed",
+   "count": 12
+  },
+  {
+   "name": "Newsmax",
+   "lean": 2,
+   "label": "Right",
+   "fact": "Mixed",
+   "count": 12
+  },
+  {
    "name": "Daily Caller",
    "lean": 2,
    "label": "Right",
@@ -143,75 +192,171 @@
    "count": 12
   }
  ],
- "n_articles": 230,
+ "n_articles": 313,
  "n_videos": 140,
  "trending": [
   {
    "term": "trump",
-   "n": 18
+   "n": 23
   },
   {
    "term": "cuba",
-   "n": 16
+   "n": 22
   },
   {
    "term": "strikes",
-   "n": 10
+   "n": 14
   },
   {
    "term": "2026",
-   "n": 9
-  },
-  {
-   "term": "signs",
-   "n": 7
+   "n": 13
   },
   {
    "term": "congress",
+   "n": 11
+  },
+  {
+   "term": "california",
+   "n": 8
+  },
+  {
+   "term": "epstein",
    "n": 7
   },
   {
    "term": "china",
-   "n": 6
+   "n": 7
   },
   {
    "term": "media",
+   "n": 7
+  },
+  {
+   "term": "iran",
+   "n": 7
+  },
+  {
+   "term": "bill",
+   "n": 7
+  },
+  {
+   "term": "russia",
    "n": 6
   },
   {
-   "term": "social",
-   "n": 5
-  },
-  {
-   "term": "americans",
-   "n": 5
-  },
-  {
-   "term": "chinese",
-   "n": 5
+   "term": "your",
+   "n": 6
   },
   {
    "term": "2027",
-   "n": 4
+   "n": 6
   },
   {
-   "term": "president",
-   "n": 4
+   "term": "judge",
+   "n": 6
   },
   {
-   "term": "record",
-   "n": 4
-  },
-  {
-   "term": "rubio",
-   "n": 4
-  },
-  {
-   "term": "high",
-   "n": 4
+   "term": "people",
+   "n": 6
   }
  ],
  "videos": [
+  {
+   "videoId": "GUHo0M50CP4",
+   "title": "Drone attack on Russia's Lgov kills at least 19 and injures 40",
+   "thumb": "https://i.ytimg.com/vi/GUHo0M50CP4/hqdefault.jpg",
+   "channel": "AP",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "PBbsN6RpUdQ",
+   "title": "Nightline Full Broadcast — Wednesday, December 30, 2026",
+   "thumb": "https://i.ytimg.com/vi/PBbsN6RpUdQ/hqdefault.jpg",
+   "channel": "ABC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "rVz2qp3sBIg",
+   "title": "Handala rises over Istanbul ahead of New Year's Day Palestine march | AJ #shorts",
+   "thumb": "https://i.ytimg.com/vi/rVz2qp3sBIg/hqdefault.jpg",
+   "channel": "Al Jazeera",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "CJLOhlh5yFg",
+   "title": "Palestinians hope 2027 finally brings peace after years of Israel’s war | AJ #shorts",
+   "thumb": "https://i.ytimg.com/vi/CJLOhlh5yFg/hqdefault.jpg",
+   "channel": "Al Jazeera",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "2RwYB4-4exs",
+   "title": "At least 60 feared dead in avalanche in Indian-administered Kashmir",
+   "thumb": "https://i.ytimg.com/vi/2RwYB4-4exs/hqdefault.jpg",
+   "channel": "Sky News",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "5OuoI0_shRk",
+   "title": "Dozens feared dead after avalanche buries Kashmir village. #Kashmir #Avalance #BBCNews",
+   "thumb": "https://i.ytimg.com/vi/5OuoI0_shRk/hqdefault.jpg",
+   "channel": "BBC News",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "0QMSYMOAxjo",
+   "title": "Delivery driver's reaction to overturned box of snacks goes viral",
+   "thumb": "https://i.ytimg.com/vi/0QMSYMOAxjo/hqdefault.jpg",
+   "channel": "ABC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "nuMii-4Iop0",
+   "title": "The price of development in the fragile Himalayas | DW News",
+   "thumb": "https://i.ytimg.com/vi/nuMii-4Iop0/hqdefault.jpg",
+   "channel": "DW News",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "MGH1sM0ZcVU",
+   "title": "RSF attacks show systematic targeting of civilians in Sudan, doctors' group says",
+   "thumb": "https://i.ytimg.com/vi/MGH1sM0ZcVU/hqdefault.jpg",
+   "channel": "Al Jazeera",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "NWTPd5Obhi0",
+   "title": "Cuba is our hemisphere’s biggest threat, former Miami mayor argues",
+   "thumb": "https://i.ytimg.com/vi/NWTPd5Obhi0/hqdefault.jpg",
+   "channel": "Fox News",
+   "lean": 2,
+   "label": "Right"
+  },
+  {
+   "videoId": "J1omNi5h-1I",
+   "title": "Woman CHARGED with stealing delivery van after being released from jail",
+   "thumb": "https://i.ytimg.com/vi/J1omNi5h-1I/hqdefault.jpg",
+   "channel": "Fox News",
+   "lean": 2,
+   "label": "Right"
+  },
+  {
+   "videoId": "dSFSi3vM3y4",
+   "title": "Why the American approach to longevity doesn’t work | Chasing Life",
+   "thumb": "https://i.ytimg.com/vi/dSFSi3vM3y4/hqdefault.jpg",
+   "channel": "CNN",
+   "lean": -1,
+   "label": "Lean Left"
+  },
   {
    "videoId": "OfJleOuOVh0",
    "title": "Mongolia installs 11-year-old spiritual leader in ceremony",
@@ -243,102 +388,6 @@
    "channel": "Fox News",
    "lean": 2,
    "label": "Right"
-  },
-  {
-   "videoId": "AtUqXFuYRg0",
-   "title": "Guterres steps down after decade as UN faces growing challenges",
-   "thumb": "https://i.ytimg.com/vi/AtUqXFuYRg0/hqdefault.jpg",
-   "channel": "Al Jazeera",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "2LDXVD4uhxE",
-   "title": "Dozens killed after tour bus plunges down slope in Turkiye | AJ #shorts",
-   "thumb": "https://i.ytimg.com/vi/2LDXVD4uhxE/hqdefault.jpg",
-   "channel": "Al Jazeera",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "1pfJJ2zwwmg",
-   "title": "New Year’s countdown 2027: LIVE ball drop in New York",
-   "thumb": "https://i.ytimg.com/vi/1pfJJ2zwwmg/hqdefault.jpg",
-   "channel": "AP",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "0J8WzpWNKJM",
-   "title": "London fireworks 2027: LIVE New Year countdown in UK",
-   "thumb": "https://i.ytimg.com/vi/0J8WzpWNKJM/hqdefault.jpg",
-   "channel": "AP",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "a8V3ogYx3ro",
-   "title": "Dubai fireworks 2027 LIVE: UAE rings in the new year",
-   "thumb": "https://i.ytimg.com/vi/a8V3ogYx3ro/hqdefault.jpg",
-   "channel": "AP",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "Nr4p_tq62N0",
-   "title": "Sydney fireworks 2027 LIVE: New Year countdown in Australia",
-   "thumb": "https://i.ytimg.com/vi/Nr4p_tq62N0/hqdefault.jpg",
-   "channel": "AP",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "RpZD4Xo0kfs",
-   "title": "New Zealand New Year 2027: LIVE countdown and fireworks in Auckland",
-   "thumb": "https://i.ytimg.com/vi/RpZD4Xo0kfs/hqdefault.jpg",
-   "channel": "AP",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "QTXtQARnK9Q",
-   "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
-   "thumb": "https://i.ytimg.com/vi/QTXtQARnK9Q/hqdefault.jpg",
-   "channel": "Al Jazeera",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "wxdAXiIGRmQ",
-   "title": "A look at the 2026 political landscape: The Year 2026",
-   "thumb": "https://i.ytimg.com/vi/wxdAXiIGRmQ/hqdefault.jpg",
-   "channel": "ABC News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "OORTdqnOb7o",
-   "title": "Swiss Alpine resort to commemorate the victims of deadly New Year's 2026 bar fire",
-   "thumb": "https://i.ytimg.com/vi/OORTdqnOb7o/hqdefault.jpg",
-   "channel": "AP",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "pb1JvgFECDY",
-   "title": "Meet Zara, the body safety doll | DW News",
-   "thumb": "https://i.ytimg.com/vi/pb1JvgFECDY/hqdefault.jpg",
-   "channel": "DW News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "lKnnNWiFBao",
-   "title": "BOMBSHELL ALLEGATIONS: House Republicans accuse CIA of burying ‘Havana Syndrome’ evidence",
-   "thumb": "https://i.ytimg.com/vi/lKnnNWiFBao/hqdefault.jpg",
-   "channel": "Fox News",
-   "lean": 2,
-   "label": "Right"
   }
  ],
  "stories": [
@@ -354,11 +403,11 @@
     2
    ],
    "span": 4,
-   "n_sources": 15,
+   "n_sources": 19,
    "balance": {
-    "l": 7,
-    "c": 5,
-    "r": 3
+    "l": 10,
+    "c": 3,
+    "r": 6
    },
    "blindspot": null,
    "sources": [
@@ -398,6 +447,13 @@
      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
     },
     {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
+     "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks"
+    },
+    {
      "name": "NBC News",
      "lean": -1,
      "label": "Lean Left",
@@ -410,6 +466,48 @@
      "label": "Lean Left",
      "title": "Trump sends formal war powers notification on Cuba to Congress",
      "url": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175"
+    },
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+    },
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "How potential 2028 presidential candidates responded to Trump's Cuba strikes",
+     "url": "https://www.cbsnews.com/news/cuba-strikes-2028-potential-presidential-candidates/"
+    },
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "White House sends war powers notification on Cuba to Congress",
+     "url": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
+     "url": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
+     "url": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Inside Cuba, reporter describes reaction to U.S. strikes",
+     "url": "https://www.pbs.org/newshour/show/inside-cuba-reporter-describes-reaction-to-u-s-strikes"
     },
     {
      "name": "The Atlantic",
@@ -431,13 +529,6 @@
      "label": "Lean Left",
      "title": "‘We Can’t Support It’: Trump Faces Growing International Backlash Over Cuba Strikes",
      "url": "https://time.com/article/2026/12/29/-we-can-t-support-it-world-leaders-including-u-s-allies-continue-to-criticize-strikes-on-cuba/"
-    },
-    {
-     "name": "BBC News",
-     "lean": 0,
-     "label": "Center",
-     "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-     "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
     },
     {
      "name": "The Hill",
@@ -482,32 +573,25 @@
      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html"
     },
     {
-     "name": "Axios",
+     "name": "Al Jazeera",
      "lean": 0,
      "label": "Center",
-     "title": "Trump meets with national security team to weigh fresh strikes on Iran",
-     "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+     "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+     "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss"
     },
     {
-     "name": "Axios",
-     "lean": 0,
-     "label": "Center",
-     "title": "U.S. allies and foes unite at UN against Trump's Cuba strikes",
-     "url": "https://www.axios.com/2026/12/29/trump-cuba-strikes-un-security-council-mike-waltz"
-    },
-    {
-     "name": "Newsweek",
-     "lean": 0,
-     "label": "Center",
-     "title": "What Mark Kelly Did After 3:30 A.M. Text on Trump’s Cuba Strikes",
-     "url": "https://www.newsweek.com/what-mark-kelly-did-after-330-a-m-text-on-trumps-cuba-strikes-12901900"
-    },
-    {
-     "name": "Washington Examiner",
+     "name": "Reason",
      "lean": 1,
      "label": "Lean Right",
-     "title": "Trump formally informs Congress of Cuba strikes in letter to Grassley",
-     "url": "https://www.washingtonexaminer.com/news/white-house/4848234/trump-informs-congress-cuba-strikes/"
+     "title": "Trump's Strikes Against Cuba Might Be Even Less Popular Than His War With Iran",
+     "url": "https://reason.com/2026/12/30/trumps-strikes-against-cuba-might-be-even-less-popular-than-his-war-with-iran/"
+    },
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Trump formally notifies Congress of Cuba strikes, calls attack ‘limited, measured, planned’",
+     "url": "https://nypost.com/2026/12/31/us-news/trump-formally-notifies-congress-of-cuba-strikes-calls-attack-limited-measured-planned/"
     },
     {
      "name": "National Review",
@@ -517,46 +601,165 @@
      "url": "https://www.nationalreview.com/article/taiwan-is-not-china"
     },
     {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Pentagon: China intensified military preparations for Taiwan takeover last year",
+     "url": "https://www.washingtontimes.com/news/2026/dec/30/pentagon-china-intensified-military-preparations-taiwan-takeover-last/"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Cuba answers Trump ultimatum with dissident crackdown in aftermath of Havana airstrike",
+     "url": "https://www.washingtontimes.com/news/2026/dec/30/cuba-answers-trump-ultimatum-dissident-crackdown/"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
+     "url": "https://www.washingtontimes.com/news/2026/dec/30/donald-trump-formally-notified-congress-cuba-strikes-calls-attack/"
+    },
+    {
      "name": "The Daily Wire",
      "lean": 2,
      "label": "Right",
      "title": "French President Condemns U.S. Strikes On Cuba, Gets A Reminder About D-Day",
      "url": "https://www.dailywire.com/news/french-president-condemns-u-s-strikes-on-cuba-gets-a-reminder-about-d-day"
+    },
+    {
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "Report: Trump Weighs Renewed Major Strikes on Iran",
+     "url": "https://www.newsmax.com/newsfront/iran-tehran-donald-trump/2026/12/30/id/1281211"
     }
    ],
    "factchecks": [
     {
-     "org": "Snopes",
-     "title": "Is drone in Rubio's post justifying Cuba strikes available to buy online?",
-     "link": "https://www.snopes.com/news/2026/12/30/cuban-drone-rubio-online/"
+     "org": "FactCheck.org",
+     "title": "Did Trump Need Congressional Authorization for Military Strike on Cuba?",
+     "link": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/"
     },
     {
-     "org": "Snopes",
-     "title": "Do people really wear diapers in Times Square on New Year's Eve?",
-     "link": "https://www.snopes.com/news/2026/12/30/diapers-times-square-new-years-eve/"
+     "org": "FactCheck.org",
+     "title": "Trump Twists Shared Cost of American Military in South Korea",
+     "link": "https://www.factcheck.org/2026/12/trump-twists-shared-cost-of-american-military-in-south-korea/"
     },
     {
-     "org": "Snopes",
-     "title": "Did Cuban shipyard struck by US make fuel-saving stoves? What we know",
-     "link": "https://www.snopes.com/news/2026/12/30/cuba-shipyard-strikes-stoves/"
+     "org": "FactCheck.org",
+     "title": "In Touting Farm Bill, Jeffries Exaggerates How Many Were ‘On the Verge of Losing’ SNAP",
+     "link": "https://www.factcheck.org/2026/12/in-touting-farm-bill-jeffries-exaggerates-how-many-were-on-the-verge-of-losing-snap/"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "videoId": "h7RumZU_mFg",
+     "title": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
+     "thumb": "https://i.ytimg.com/vi/h7RumZU_mFg/hqdefault.jpg",
+     "channel": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left"
+    },
+    {
+     "videoId": "n5JqLsm44KQ",
+     "title": "Live from Havana as Trump says Iran could have supplied Cuba with drones",
+     "thumb": "https://i.ytimg.com/vi/n5JqLsm44KQ/hqdefault.jpg",
+     "channel": "Sky News",
+     "lean": 0,
+     "label": "Center"
+    }
+   ]
   },
   {
-   "title": "Snap joins Meta in striking historic social media settlement over child safety",
-   "summary": "Snap Inc. on Wednesday said it struck a settlement with a bipartisan group of 39 state and local attorneys general to resolve a child safety lawsuit . Why it matters : The historic agreement will force the tech platform to make notable changes to its products and features, which ",
-   "category": "Tech",
+   "title": "New Mexico report reveals missed warning signs at Epstein’s Zorro Ranch",
+   "summary": "A special committee of New Mexico lawmakers that was launched to investigate deceased convicted sex offender Jeffrey Epstein’s Zorro Ranch released a final report that revealed failures where people connected to the disgraced financier “chose to not recognize his conduct as traff",
+   "category": "World",
+   "leans": [
+    -1,
+    0,
+    1,
+    2
+   ],
+   "span": 3,
+   "n_sources": 6,
+   "balance": {
+    "l": 3,
+    "c": 1,
+    "r": 2
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch"
+    },
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "New Mexico report finds state authorities failed to investigate Epstein",
+     "url": "https://www.cbsnews.com/news/jeffrey-epstein-new-mexico-ranch-state-report/"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
+     "url": "https://www.pbs.org/newshour/nation/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-state-report-says"
+    },
+    {
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "New Mexico report reveals missed warning signs at Epstein’s Zorro Ranch",
+     "url": "https://thehill.com/homenews/state-watch/6309181-epstein-zorro-ranch-report/"
+    },
+    {
+     "name": "Washington Examiner",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "People ‘chose to look the other way’ at Epstein’s Zorro Ranch: New Mexico report",
+     "url": "https://www.washingtonexaminer.com/news/justice/4848564/epstein-zorro-ranch-new-mexico-report/"
+    },
+    {
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "Epstein N.M. Ranch Report: Decades of Missed Warnings",
+     "url": "https://www.newsmax.com/newsfront/new-mexico-jeffrey-epstein-zorro-ranch/2026/12/30/id/1281212"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "sLzztdEWFcg",
+     "title": "New report sheds light on Jeffrey Epstein’s secluded New Mexico ranch",
+     "thumb": "https://i.ytimg.com/vi/sLzztdEWFcg/hqdefault.jpg",
+     "channel": "NBC News",
+     "lean": -1,
+     "label": "Lean Left"
+    }
+   ]
+  },
+  {
+   "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
+   "summary": "In our news wrap Wednesday, Ukraine and Russia swapped an additional 350 prisoners each ahead of a second holiday ceasefire, a federal judge says President Trump likely violated the Constitution by selling a subscription service giving early access to his social media posts and G",
+   "category": "World",
    "leans": [
     -1,
     0,
     2
    ],
    "span": 3,
-   "n_sources": 6,
+   "n_sources": 5,
    "balance": {
-    "l": 2,
-    "c": 3,
+    "l": 3,
+    "c": 1,
     "r": 1
    },
    "blindspot": null,
@@ -565,9 +768,68 @@
      "name": "NPR",
      "lean": -1,
      "label": "Lean Left",
-     "title": "How the social safety net has shrunk under Trump",
-     "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net"
+     "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+     "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
     },
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Ukraine, Russia begin New Year ceasefire after deadly strikes",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
+     "url": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire"
+    },
+    {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "New year ceasefire between Russia and Ukraine appears to be holding",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "Russia, Ukraine Begin US-Brokered New Year's Ceasefire",
+     "url": "https://www.newsmax.com/newsfront/russia-ukraine-war/2026/12/30/id/1281204"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "GVxPbomsJy4",
+     "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
+     "thumb": "https://i.ytimg.com/vi/GVxPbomsJy4/hqdefault.jpg",
+     "channel": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left"
+    }
+   ]
+  },
+  {
+   "title": "$100K/Month Truth Social Fees for Preferential Access to President's Posts Likely Unconstitutional",
+   "summary": "Some short excerpts from Judge Paul Oetken's long opinion yesterday in Intercept Media, Inc. v. Trump (S.D.N.Y.): Over forty years… The post $100K/Month Truth Social Fees for Preferential Access to President's Posts Likely Unconstitutional appeared first on Reason.com.",
+   "category": "Politics",
+   "leans": [
+    -1,
+    1,
+    2
+   ],
+   "span": 3,
+   "n_sources": 3,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 2
+   },
+   "blindspot": null,
+   "sources": [
     {
      "name": "Time",
      "lean": -1,
@@ -576,25 +838,11 @@
      "url": "https://time.com/article/2026/12/30/paid-access-to-trump-s-truth-social-posts-likely-violates-constitution-rules-judge/"
     },
     {
-     "name": "BBC News",
-     "lean": 0,
-     "label": "Center",
-     "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-     "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "CNBC",
-     "lean": 0,
-     "label": "Center",
-     "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
-     "url": "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html"
-    },
-    {
-     "name": "Axios",
-     "lean": 0,
-     "label": "Center",
-     "title": "Snap joins Meta in striking historic social media settlement over child safety",
-     "url": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement"
+     "name": "Reason",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "$100K/Month Truth Social Fees for Preferential Access to President's Posts Likely Unconstitutional",
+     "url": "https://reason.com/volokh/2026/12/30/100k-month-truth-social-fees-for-preferential-access-to-presidents-posts-likely-unconstitutional/"
     },
     {
      "name": "Daily Caller",
@@ -606,17 +854,92 @@
    ],
    "factchecks": [
     {
-     "org": "Snopes",
-     "title": "Digging into Trump admin's ties to Cuban cobalt mining after US strikes",
-     "link": "https://www.snopes.com/news/2026/12/29/cuba-strikes-trump-cobalt/"
-    },
-    {
      "org": "FactCheck.org",
      "title": "Did Trump Need Congressional Authorization for Military Strike on Cuba?",
      "link": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/"
     }
    ],
    "videos": []
+  },
+  {
+   "title": "Powerful storm forces first weather postponement of Rose Parade in event’s history",
+   "summary": "Southern California’s annual Rose Parade on New Year’s Day is being postponed to Saturday for now, marking the first time the event has been pushed back due to severe weather. The Pasadena Tournament of Roses, which organizes the parade, made the decision after consulting with Pa",
+   "category": "General",
+   "leans": [
+    -1,
+    1
+   ],
+   "span": 2,
+   "n_sources": 6,
+   "balance": {
+    "l": 4,
+    "c": 0,
+    "r": 2
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve",
+     "url": "https://www.nbcnews.com/weather/storms/rains-hit-california-major-atmospheric-river-storm-new-years-rcna617158"
+    },
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Rose Parade postponed amid storm, new date to be confirmed",
+     "url": "https://www.cbsnews.com/news/rose-parade-postponed-2027-new-years-day-southern-california-storm/"
+    },
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Rose Parade postponed as California faces storms bringing life-threatening flooding",
+     "url": "https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Powerful California storm forces unprecedented delay of New Year's Day Rose Parade",
+     "url": "https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade"
+    },
+    {
+     "name": "Washington Examiner",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Powerful storm forces first weather postponement of Rose Parade in event’s history",
+     "url": "https://www.washingtonexaminer.com/news/entertainment/4848551/storm-weather-postponement-rose-parade/"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Powerful storm forces unprecedented postponement of California's Rose Parade",
+     "url": "https://www.washingtontimes.com/news/2026/dec/30/powerful-storm-forces-unprecedented-postponement-californias-rose/"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "Sq5yBc6eOAQ",
+     "title": "Powerful storm forces unprecedented postponement of California’s Rose Parade",
+     "thumb": "https://i.ytimg.com/vi/Sq5yBc6eOAQ/hqdefault.jpg",
+     "channel": "AP",
+     "lean": 0,
+     "label": "Center"
+    },
+    {
+     "videoId": "crLhmfvM8J4",
+     "title": "Rose Parade postponed for first time in 137-year history",
+     "thumb": "https://i.ytimg.com/vi/crLhmfvM8J4/hqdefault.jpg",
+     "channel": "CNN",
+     "lean": -1,
+     "label": "Lean Left"
+    }
+   ]
   },
   {
    "title": "Trump signs bill restricting his family from benefitting from Export-Import Bank transactions",
@@ -628,10 +951,10 @@
     1
    ],
    "span": 2,
-   "n_sources": 7,
+   "n_sources": 5,
    "balance": {
     "l": 1,
-    "c": 5,
+    "c": 3,
     "r": 1
    },
    "blindspot": null,
@@ -665,20 +988,6 @@
      "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html"
     },
     {
-     "name": "Axios",
-     "lean": 0,
-     "label": "Center",
-     "title": "Trump signs ban on war and death bets on prediction markets",
-     "url": "https://www.axios.com/2026/12/30/trump-prediction-markets-war-death-bets-ban"
-    },
-    {
-     "name": "Al Jazeera",
-     "lean": 0,
-     "label": "Center",
-     "title": "Trump signs order banning money transfers to Somalia from or through US",
-     "url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss"
-    },
-    {
      "name": "Washington Examiner",
      "lean": 1,
      "label": "Lean Right",
@@ -699,78 +1008,60 @@
    ]
   },
   {
-   "title": "New Mexico report reveals missed warning signs at Epstein’s Zorro Ranch",
-   "summary": "A special committee of New Mexico lawmakers that was launched to investigate deceased convicted sex offender Jeffrey Epstein’s Zorro Ranch released a final report that revealed failures where people connected to the disgraced financier “chose to not recognize his conduct as traff",
-   "category": "World",
+   "title": "Judge denies DC bid to block New Year’s Eve vote on Trump golf course overhaul",
+   "summary": "A federal judge in Washington denied the district government’s attempt to block the National Capital Planning Commission’s Thursday vote on President Donald Trump’s desired East Potomac Golf Links renovation and two other proposed construction projects. U.S. District Judge Ana Re",
+   "category": "Politics",
    "leans": [
     -1,
-    0,
     1
    ],
    "span": 2,
    "n_sources": 3,
    "balance": {
     "l": 1,
-    "c": 1,
-    "r": 1
+    "c": 0,
+    "r": 2
    },
    "blindspot": null,
    "sources": [
     {
-     "name": "NPR",
+     "name": "CBS News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-     "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch"
-    },
-    {
-     "name": "The Hill",
-     "lean": 0,
-     "label": "Center",
-     "title": "New Mexico report reveals missed warning signs at Epstein’s Zorro Ranch",
-     "url": "https://thehill.com/homenews/state-watch/6309181-epstein-zorro-ranch-report/"
+     "title": "Judge lets Trump admin. move forward with vote on golf course",
+     "url": "https://www.cbsnews.com/news/trump-golf-course-new-years-eve-ruling-dc-lawsuit/"
     },
     {
      "name": "Washington Examiner",
      "lean": 1,
      "label": "Lean Right",
-     "title": "People ‘chose to look the other way’ at Epstein’s Zorro Ranch: New Mexico report",
-     "url": "https://www.washingtonexaminer.com/news/justice/4848564/epstein-zorro-ranch-new-mexico-report/"
+     "title": "Judge denies DC bid to block New Year’s Eve vote on Trump golf course overhaul",
+     "url": "https://www.washingtonexaminer.com/news/justice/4848465/judge-denies-dc-vote-trump-golf-course-overhaul/"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Judge allows planning commission meeting to move forward to approve Trump-supported projects",
+     "url": "https://www.washingtontimes.com/news/2026/dec/30/planning-commission-meeting-allowed-judge-move-forward-approve-trump/"
     }
    ],
    "factchecks": [],
-   "videos": [
-    {
-     "videoId": "iylFNmHYWkI",
-     "title": "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says",
-     "thumb": "https://i.ytimg.com/vi/iylFNmHYWkI/hqdefault.jpg",
-     "channel": "AP",
-     "lean": 0,
-     "label": "Center"
-    },
-    {
-     "videoId": "sLzztdEWFcg",
-     "title": "New report sheds light on Jeffrey Epstein’s secluded New Mexico ranch",
-     "thumb": "https://i.ytimg.com/vi/sLzztdEWFcg/hqdefault.jpg",
-     "channel": "NBC News",
-     "lean": -1,
-     "label": "Lean Left"
-    }
-   ]
+   "videos": []
   },
   {
-   "title": "The stories that captured America's attention in 2026",
-   "summary": "Data: Google. Chart: Erin Davis/Axios The World Cup dominated America's attention in 2026, according to Axios' annual analysis of Google Trends data. Why it matters: America's attention pendulum swung wildly. Even with a war and midterms, many of the year's biggest search topics ",
-   "category": "World",
+   "title": "Telling stories in different ways: 2026 in Monitor multimedia",
+   "summary": "At the Monitor, we’re all about the written word. Text invites study. It illuminates at a pace that promotes understanding. But we also want to reach you in new ways, wherever you are, and to really connect. That means more offerings that you can view or hear.",
+   "category": "General",
    "leans": [
     -2,
     0
    ],
    "span": 2,
-   "n_sources": 3,
+   "n_sources": 2,
    "balance": {
     "l": 1,
-    "c": 2,
+    "c": 1,
     "r": 0
    },
    "blindspot": null,
@@ -781,13 +1072,6 @@
      "label": "Left",
      "title": "The Most Popular Stories of 2026",
      "url": "https://slate.com/briefing/2026/12/2026-news-review-slate-most-popular-stories.html?via=rss"
-    },
-    {
-     "name": "Axios",
-     "lean": 0,
-     "label": "Center",
-     "title": "The stories that captured America's attention in 2026",
-     "url": "https://www.axios.com/2026/12/30/google-trends-2026-iran-world-cup-trump-ai"
     },
     {
      "name": "The Christian Science Monitor",
@@ -801,60 +1085,92 @@
    "videos": []
   },
   {
-   "title": "Powerful storm forces first weather postponement of Rose Parade in event’s history",
-   "summary": "Southern California’s annual Rose Parade on New Year’s Day is being postponed to Saturday for now, marking the first time the event has been pushed back due to severe weather. The Pasadena Tournament of Roses, which organizes the parade, made the decision after consulting with Pa",
-   "category": "General",
+   "title": "Trump vetoes BAAJA tweaks, Boebert water bill",
+   "summary": "{beacon} Energy & Environment Energy & Environment The Big Story Trump vetoes Boebert water bill and permitting changes President Trump vetoed three bills Wednesday, including tweaks to a bipartisan permitting reform package and a measure that aimed to complete a Colorado water i",
+   "category": "Politics",
    "leans": [
-    -1,
-    1
+    0,
+    2
    ],
    "span": 2,
    "n_sources": 2,
    "balance": {
-    "l": 1,
-    "c": 0,
+    "l": 0,
+    "c": 1,
     "r": 1
    },
    "blindspot": null,
    "sources": [
     {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Rose Parade is postponed as giant storm drenches California",
-     "url": "https://www.nbcnews.com/news/us-news/rose-parade-postponed-giant-storm-drenches-california-rcna617128"
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "Trump vetoes BAAJA tweaks, Boebert water bill",
+     "url": "https://thehill.com/newsletters/energy-environment/6309070-trump-vetoes-baaja-tweaks-boebert-water-bill/"
     },
     {
-     "name": "Washington Examiner",
-     "lean": 1,
-     "label": "Lean Right",
-     "title": "Powerful storm forces first weather postponement of Rose Parade in event’s history",
-     "url": "https://www.washingtonexaminer.com/news/entertainment/4848551/storm-weather-postponement-rose-parade/"
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "'This veto is a betrayal': Boebert slams Trump on Colorado water pipeline",
+     "url": "https://thehill.com/policy/energy-environment/6308978-boebert-trump-veto-colorado-water-pipeline/"
+    },
+    {
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "Boebert Rips Trump Over Veto of Colorado Water Bill",
+     "url": "https://www.newsmax.com/newsfront/donald-trump-veto-colorado/2026/12/30/id/1281215"
     }
    ],
    "factchecks": [],
-   "videos": [
-    {
-     "videoId": "Sq5yBc6eOAQ",
-     "title": "Powerful storm forces unprecedented postponement of California’s Rose Parade",
-     "thumb": "https://i.ytimg.com/vi/Sq5yBc6eOAQ/hqdefault.jpg",
-     "channel": "AP",
-     "lean": 0,
-     "label": "Center"
-    },
-    {
-     "videoId": "crLhmfvM8J4",
-     "title": "Rose Parade postponed for first time in 137-year history",
-     "thumb": "https://i.ytimg.com/vi/crLhmfvM8J4/hqdefault.jpg",
-     "channel": "CNN",
-     "lean": -1,
-     "label": "Lean Left"
-    }
-   ]
+   "videos": []
   },
   {
    "title": "In 2026, covering the forces driving world news",
    "summary": "Monitor datelines span the globe, and they have one thing in common: They do more than just cover the news. Our international news editor shares some of her team’s best work of 2026.",
+   "category": "General",
+   "leans": [
+    -1,
+    0
+   ],
+   "span": 1,
+   "n_sources": 3,
+   "balance": {
+    "l": 2,
+    "c": 1,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Moments from 2026 that brought us closer to the sun, moon and stars",
+     "url": "https://www.cbsnews.com/video/moments-2026-brought-us-closer-sun-moon-stars/"
+    },
+    {
+     "name": "Time",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "11 News Moments That Shaped 2026",
+     "url": "https://time.com/article/2026/12/30/2026-news-moments-defining/"
+    },
+    {
+     "name": "The Christian Science Monitor",
+     "lean": 0,
+     "label": "Center",
+     "title": "In 2026, covering the forces driving world news",
+     "url": "https://www.csmonitor.com/World/2026/1228/international-news-coverage-2026-reporters?icid=rss"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
+   "summary": "Around 60 people are feared killed as avalanche hits GG Sheikh village in Gurez area of the disputed Himalayan region.",
    "category": "General",
    "leans": [
     -1,
@@ -870,25 +1186,189 @@
    "blindspot": null,
    "sources": [
     {
-     "name": "Time",
+     "name": "ABC News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "11 News Moments That Shaped 2026",
-     "url": "https://time.com/article/2026/12/30/2026-news-moments-defining/"
+     "title": "At least 60 trapped after avalanche sweeps through Himalayan village in Kashmir",
+     "url": "https://abcnews.com/International/wireStory/60-trapped-after-avalanche-sweeps-himalayan-village-kashmir-139277140"
+    },
+    {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "Dozens feared dead after avalanche buries Kashmir village",
+     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
     },
     {
      "name": "Al Jazeera",
      "lean": 0,
      "label": "Center",
-     "title": "Cape Verde, Antonelli, Valkyries and more: Top six sports moments of 2026",
-     "url": "https://www.aljazeera.com/sports/2026/12/31/antonelli-cape-verde-valkyries-sawe-olympics-top-moments-2026?traffic_source=rss"
+     "title": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss"
     },
     {
-     "name": "The Christian Science Monitor",
+     "name": "Al Jazeera",
      "lean": 0,
      "label": "Center",
-     "title": "In 2026, covering the forces driving world news",
-     "url": "https://www.csmonitor.com/World/2026/1228/international-news-coverage-2026-reporters?icid=rss"
+     "title": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
+     "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "5OuoI0_shRk",
+     "title": "Dozens feared dead after avalanche buries Kashmir village. #Kashmir #Avalance #BBCNews",
+     "thumb": "https://i.ytimg.com/vi/5OuoI0_shRk/hqdefault.jpg",
+     "channel": "BBC News",
+     "lean": 0,
+     "label": "Center"
+    },
+    {
+     "videoId": "2RwYB4-4exs",
+     "title": "At least 60 feared dead in avalanche in Indian-administered Kashmir",
+     "thumb": "https://i.ytimg.com/vi/2RwYB4-4exs/hqdefault.jpg",
+     "channel": "Sky News",
+     "lean": 0,
+     "label": "Center"
+    }
+   ]
+  },
+  {
+   "title": "34 Catholic men found beheaded in Mozambique after church kidnapping",
+   "summary": "Thirty-four Catholic men have been found beheaded in northern Mozambique after being kidnapped from their church, according to a local archbishop and a Catholic charity for persecuted Christians.",
+   "category": "General",
+   "leans": [
+    0,
+    1
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 1,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+     "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "34 Catholic men found beheaded in Mozambique after church kidnapping",
+     "url": "https://www.washingtontimes.com/news/2026/dec/30/34-catholic-men-found-beheaded-mozambique-church-kidnapping/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Tour bus crash on Turkish highway kills 23 people, injures 26",
+   "summary": "A tour bus crash near Erzurum in eastern Turkey has killed 23 people and injured 26 others after the vehicle plunged into a snowy ravine.",
+   "category": "General",
+   "leans": [
+    0,
+    1
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 1,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "lean": 0,
+     "label": "Center",
+     "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
+     "url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss"
+    },
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Tour bus crash on Turkish highway kills 23 people, injures 26",
+     "url": "https://nypost.com/2026/12/31/world-news/turkey-tour-bus-crash-leaves-23-dead-26-injured/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Chicago mayor faces backlash over remarks Jewish leaders call antisemitic",
+   "summary": "Brandon Johnson sparked backlash from the ADL Midwest and Jewish aldermen after invoking Israel and a \"supremacist view\" claim at a Chicago budget news conference.",
+   "category": "World",
+   "leans": [
+    1,
+    2
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 0,
+    "r": 2
+   },
+   "blindspot": "left",
+   "sources": [
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Chicago mayor faces backlash over remarks Jewish leaders call antisemitic",
+     "url": "https://nypost.com/2026/12/31/us-news/chicago-mayor-brandon-johnson-faces-backlash-over-remarks-jewish-leaders-call-antisemitic/"
+    },
+    {
+     "name": "Fox News",
+     "lean": 2,
+     "label": "Right",
+     "title": "Chicago mayor faces backlash over remarks Jewish leaders call antisemitic",
+     "url": "https://www.foxnews.com/politics/chicago-mayor-faces-backlash-over-remarks-jewish-leaders-call-antisemitic"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Car Tears Through Entire Hobby Lobby Store, Multiple People Injured",
+   "summary": "A vehicle crashed through a Colorado Hobby Lobby store on Monday, injuring three people and leaving a trail of damaged shelves and merchandise behind. According to reports from the Wheat Ridge Police Department, a white SUV crashed through the store located near West 38th Ave. an",
+   "category": "General",
+   "leans": [
+    1,
+    2
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 0,
+    "r": 2
+   },
+   "blindspot": "left",
+   "sources": [
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Three injured after elderly driver plows car into Hobby Lobby in Colorado",
+     "url": "https://www.washingtontimes.com/news/2026/dec/30/three-injured-elderly-driver-plows-car-hobby-lobby-colorado/"
+    },
+    {
+     "name": "The Daily Wire",
+     "lean": 2,
+     "label": "Right",
+     "title": "Car Tears Through Entire Hobby Lobby Store, Multiple People Injured",
+     "url": "https://www.dailywire.com/news/car-tears-through-entire-hobby-lobby-store-multiple-people-injured"
     }
    ],
    "factchecks": [],
@@ -923,40 +1403,6 @@
      "label": "Lean Left",
      "title": "Massive storm brings heavy rain and snow to California",
      "url": "https://www.nbcnews.com/nightly-news/video/massive-storm-brings-heavy-rain-and-snow-to-california-276122693834"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
-   "summary": "At ⁠least 60 ​people are buried under ‌avalanche, Omar Abdullah says as heaviest snowfall in decades hits the region.",
-   "category": "General",
-   "leans": [
-    0
-   ],
-   "span": 0,
-   "n_sources": 2,
-   "balance": {
-    "l": 0,
-    "c": 2,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "BBC News",
-     "lean": 0,
-     "label": "Center",
-     "title": "Dozens feared dead after avalanche buries Kashmir village",
-     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "lean": 0,
-     "label": "Center",
-     "title": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
-     "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss"
     }
    ],
    "factchecks": [],
@@ -1072,6 +1518,66 @@
    "videos": []
   },
   {
+   "title": "Experts Raise Security Concerns After Congress Strips Ban On CCP Land Buys From Farm Bill",
+   "summary": "China-linked Smithfield and Syngenta have track records of lobbying Congress over issues impacting their operations — including regulations pertaining to foreign ownership of American land.",
+   "category": "World",
+   "leans": [
+    2
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 0,
+    "c": 0,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Federalist",
+     "lean": 2,
+     "label": "Right",
+     "title": "Experts Raise Security Concerns After Congress Strips Ban On CCP Land Buys From Farm Bill",
+     "url": "https://thefederalist.com/2026/12/23/experts-raise-security-concerns-after-congress-strips-ban-on-ccp-land-buys-from-farm-bill/?utm_source=rss&utm_medium=rss&utm_campaign=experts-raise-security-concerns-after-congress-strips-ban-on-ccp-land-buys-from-farm-bill"
+    }
+   ],
+   "factchecks": [
+    {
+     "org": "FactCheck.org",
+     "title": "In Touting Farm Bill, Jeffries Exaggerates How Many Were ‘On the Verge of Losing’ SNAP",
+     "link": "https://www.factcheck.org/2026/12/in-touting-farm-bill-jeffries-exaggerates-how-many-were-on-the-verge-of-losing-snap/"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "title": "Morning news brief",
+   "summary": "Cuba detains several dissidents after U.S. attacks, Russia and Ukraine set to begin temporary ceasefire, California to ring in the new year with massive storm.",
+   "category": "World",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Morning news brief",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
    "title": "Greetings from Iraq's central marshes, where water is returning after drought",
    "summary": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
    "category": "General",
@@ -1174,33 +1680,6 @@
      "label": "Lean Left",
      "title": "In 2026, filmmaking turned to the artifice of storytelling",
      "url": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Five moments that defined the U.S.-Cuba relationship",
-   "summary": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
-   "category": "Politics",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NPR",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Five moments that defined the U.S.-Cuba relationship",
-     "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship"
     }
    ],
    "factchecks": [],
@@ -1432,33 +1911,6 @@
    "videos": []
   },
   {
-   "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
-   "summary": "However, US president said his patience with Cuba is ‘not unlimited’ as secretary of state refused to divulge details of discussions Donald Trump boasted that Marco Rubio , his secretary of state, is having “extremely good talks” with unnamed officials in Cuba , after the airstri",
-   "category": "Politics",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
-     "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "Chinese engines are powering new wave of Russian drones, experts say",
    "summary": "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts. Russia’s latest model of attack d",
    "category": "World",
@@ -1567,6 +2019,33 @@
    "videos": []
   },
   {
+   "title": "At least 23 killed after tourist bus plunges off cliff in Turkey",
+   "summary": "At ​least 23 people were killed and another 25 injured when a tourist bus rolled off a cliff in icy conditions in eastern Turkey, officials in the country said.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "At least 23 killed after tourist bus plunges off cliff in Turkey",
+     "url": "https://www.nbcnews.com/world/middle-east/turkey-bus-plunges-cliff-dead-injured-georgia-tbilisi-rcna617200"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
    "title": "Nordstrom’s post-holiday sale is here: Save up to 40% on Le Creuset, Samsonite and more",
    "summary": "Save on luggage, cookware, skin care and more from brands like Samsonite, Le Creuset and Kiehl’s during Nordstrom’s major end-of-year sale.",
    "category": "World",
@@ -1648,35 +2127,8 @@
    "videos": []
   },
   {
-   "title": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve",
-   "summary": "A powerful dayslong atmospheric river rain event in California caused flooding, rescues and the unprecedented postponement of the Rose Parade, with the most powerful effects in Los Angeles forecast for New Year’s Eve.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve",
-     "url": "https://www.nbcnews.com/weather/storms/rains-hit-california-major-atmospheric-river-storm-new-years-rcna617158"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Presidential campaigns and AI regulation: What we’re watching for in 2027",
-   "summary": "8 big storylines that will shape the new year in Washington and beyond.",
+   "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
+   "summary": "Raúl Guillermo Rodríguez Castro has been the Cuban envoy for the Trump administration's contact with the Castro family.",
    "category": "Politics",
    "leans": [
     -1
@@ -1691,22 +2143,103 @@
    "blindspot": null,
    "sources": [
     {
-     "name": "NBC News",
+     "name": "CBS News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Presidential campaigns and AI regulation: What we’re watching for in 2027",
-     "url": "https://www.nbcnews.com/politics/politics-news/what-to-watch-for-2027-politics-desk-rcna615203"
+     "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
+     "url": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "26 weird and incredible things we learned in 2026",
-   "summary": "This story appeared in Today, Explained, a daily newsletter that helps you understand the most compelling news and stories of the day. Subscribe here. Well, friends: We made it. The end of 2026. I wasn’t always confident we’d get to this point, what with the new wars and the esca",
+   "title": "CIA assessed Cuban-made drones couldn't reach U.S., officials say",
+   "summary": "The CIA assessed that Cuban-made drones were not capable of reaching the United States, two U.S. officials confirmed to CBS News on Wednesday.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "CIA assessed Cuban-made drones couldn't reach U.S., officials say",
+     "url": "https://www.cbsnews.com/news/cia-cuba-made-drones-us/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Historic rain, treacherous snow hammers the West",
+   "summary": "Historic rain and snow hammered the West on Wednesday, along with hurricane-force wind gusts hitting the mountains. The Bay Area was swamped by almost an inch and a half of rain in under an hour, a new record. Carter Evans reports and Rob Marciano has the forecast.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Historic rain, treacherous snow hammers the West",
+     "url": "https://www.cbsnews.com/video/historic-rain-treacherous-snow-hammers-west/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Portable charger causes fire on United Airlines flight, police say",
+   "summary": "A fire on a United Airlines flight on Tuesday night stopped the plane before takeoff. Police said a passenger's portable charger caused the incident. Lana Zak reports on the risk battery packs pose on board and new safety rules that could be coming next year.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Portable charger causes fire on United Airlines flight, police say",
+     "url": "https://www.cbsnews.com/video/portable-charger-causes-fire-united-airlines-flight-police-say/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Ukrainian and Russian prisoners of war freed in U.S.-brokered swap",
+   "summary": "A New Year's holiday ceasefire between Russia and Ukraine took effect on Wednesday night. Also on Wednesday, another U.S.-brokered prisoner swap sent hundreds more soldiers from each side home. Leigh Kiniry reports.",
    "category": "World",
    "leans": [
-    -2
+    -1
    ],
    "span": 0,
    "n_sources": 1,
@@ -1718,49 +2251,22 @@
    "blindspot": null,
    "sources": [
     {
-     "name": "Vox",
-     "lean": -2,
-     "label": "Left",
-     "title": "26 weird and incredible things we learned in 2026",
-     "url": "https://www.vox.com/today-explained-newsletter/515981/26-things-we-learned-in-2026"
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Ukrainian and Russian prisoners of war freed in U.S.-brokered swap",
+     "url": "https://www.cbsnews.com/video/ukrainian-russian-prisoners-of-war-freed-us-brokered-swap/"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "2026, in 7 minutes",
-   "summary": "2026 was marked by AI showstopper moments. From AI bots having lively conversations on Moltbook to OpenAI agents hacking Hugging Face to the congressional hearings for Nvidia CEO Jensen Huang, artificial intelligence has found ways to both surprise us and scare us. This year also",
-   "category": "Politics",
-   "leans": [
-    -2
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Vox",
-     "lean": -2,
-     "label": "Left",
-     "title": "2026, in 7 minutes",
-     "url": "https://www.vox.com/videos/516014/2026-in-7-minutes"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "What does a hook feel like for a fish?",
-   "summary": "This story is part of a series supported by Animal Charity Evaluators, which received a grant from EarthShare. In the US alone, several billion fish are caught and released annually. But catching and releasing fish, rather than keeping and eating them, is actually a relatively ne",
+   "title": "LIVE:  ABC News Live",
+   "summary": "24/7 coverage of breaking news and live events",
    "category": "General",
    "leans": [
-    -2
+    -1
    ],
    "span": 0,
    "n_sources": 1,
@@ -1772,22 +2278,22 @@
    "blindspot": null,
    "sources": [
     {
-     "name": "Vox",
-     "lean": -2,
-     "label": "Left",
-     "title": "What does a hook feel like for a fish?",
-     "url": "https://www.vox.com/podcasts/516024/fish-brains-consciousness-pain-catch-release-fishing"
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "LIVE:  ABC News Live",
+     "url": "https://abcnews.com/video/41463246/"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "We had 26 predictions for 2026. Here’s how we did.",
-   "summary": "Every year at Vox Future Perfect, we engage in a public act of humility: Revisiting all of the predictions about what we thought would happen in the coming year. At the end of December, we look ahead to the next year, assign each guess a probability, explain our reasoning, and th",
+   "title": "WATCH:  Jump start your 2027 fitness goals with this Pilates routine",
+   "summary": "Celebrity Pilates Instructor, Raven Ross, has tips on maintaining your fitness goals for the new year.",
    "category": "General",
    "leans": [
-    -2
+    -1
    ],
    "span": 0,
    "n_sources": 1,
@@ -1799,76 +2305,22 @@
    "blindspot": null,
    "sources": [
     {
-     "name": "Vox",
-     "lean": -2,
-     "label": "Left",
-     "title": "We had 26 predictions for 2026. Here’s how we did.",
-     "url": "https://www.vox.com/future-perfect/515812/fp-annual-predictions-2026-revisited"
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "WATCH:  Jump start your 2027 fitness goals with this Pilates routine",
+     "url": "https://abcnews.com/video/139268164/"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "One of the simplest ways to prevent HIV is also one of the most controversial",
-   "summary": "Fiji, an archipelago with more than 300 islands and a population of less than a million, is known for its beauty — white sand, aquamarine water, vibrant marine life. But in public health circles, Fiji has recently become known for something else: today’s fastest-growing HIV epide",
-   "category": "Tech",
-   "leans": [
-    -2
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Vox",
-     "lean": -2,
-     "label": "Left",
-     "title": "One of the simplest ways to prevent HIV is also one of the most controversial",
-     "url": "https://www.vox.com/future-perfect/515995/needle-syringe-exchanges-hiv-prevention-drug-death-aids"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Trump bombed Cuba. What comes next?",
-   "summary": "This story appeared in Today, Explained, a daily newsletter that helps you understand the most compelling news and stories of the day. Subscribe here. I’m struggling to find metaphors that adequately convey the cartoonish military imbalance between the US and Cuba. It’s like Davi",
-   "category": "Politics",
-   "leans": [
-    -2
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Vox",
-     "lean": -2,
-     "label": "Left",
-     "title": "Trump bombed Cuba. What comes next?",
-     "url": "https://www.vox.com/today-explained-newsletter/515907/cuba-strikes-whats-next"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Inside our powerful food systems",
-   "summary": "We rarely contemplate the vast systems behind the foods we eat. But the powerful forces that shape agriculture — especially animal agriculture — have a dramatic impact on all of those involved, including us. The problem is that these processes too often remain hidden. This leaves",
+   "title": "WATCH:  Boy reunites with firefighters who saved him from Brooklyn building collapse",
+   "summary": "Pablo Alvarez, 9, reunited with FDNY firefighters who rescued him and his family from a Brooklyn building collapse on Nov. 11. Alvarez said he dreams of becoming a firefighter.",
    "category": "General",
    "leans": [
-    -2
+    -1
    ],
    "span": 0,
    "n_sources": 1,
@@ -1880,49 +2332,22 @@
    "blindspot": null,
    "sources": [
     {
-     "name": "Vox",
-     "lean": -2,
-     "label": "Left",
-     "title": "Inside our powerful food systems",
-     "url": "https://www.vox.com/future-perfect/514442/inside-our-powerful-food-systems"
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "WATCH:  Boy reunites with firefighters who saved him from Brooklyn building collapse",
+     "url": "https://abcnews.com/video/139267646/"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "How regulating Kalshi could actually work",
-   "summary": "Congress is making progress on curbing the worst excesses of prediction markets. Last week, the House passed a bipartisan bill that would ban users from placing bets on terrorism, assassinations, wars, and other events tied to a person’s death, sending it to President Donald Trum",
-   "category": "World",
-   "leans": [
-    -2
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Vox",
-     "lean": -2,
-     "label": "Left",
-     "title": "How regulating Kalshi could actually work",
-     "url": "https://www.vox.com/podcasts/515805/prediction-markets-regulation-new-congress-blumenthal"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Why seniors are the key to ending HIV",
-   "summary": "Mary Ann Chiasson had the honor of breaking the news when New York City’s AIDS epidemic started to turn around. She was the one who made the public announcement on January 25, 1997, telling the world that 16 years after the city’s outbreak was first recognized, deaths were finall",
+   "title": "WATCH:  Rob Gronkowski shares 'Dick Clark's New Year's Rockin' Eve' preview",
+   "summary": "The former NFL star, known as \"Gronk,\" is co-hosting the New Year's show with dancer and singer Julianne Hough from Las Vegas.",
    "category": "General",
    "leans": [
-    -2
+    -1
    ],
    "span": 0,
    "n_sources": 1,
@@ -1934,173 +2359,11 @@
    "blindspot": null,
    "sources": [
     {
-     "name": "Vox",
-     "lean": -2,
-     "label": "Left",
-     "title": "Why seniors are the key to ending HIV",
-     "url": "https://www.vox.com/health/515847/hiv-in-seniors-aging-nyc-us-aids-testing"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Millions of Americans Stay In on New Year’s Eve. They Shouldn’t.",
-   "summary": "A lot of you are really going to hate my solution to this.",
-   "category": "General",
-   "leans": [
-    -2
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Slate",
-     "lean": -2,
-     "label": "Left",
-     "title": "Millions of Americans Stay In on New Year’s Eve. They Shouldn’t.",
-     "url": "https://slate.com/life/2026/12/things-to-do-party-2026-new-years-eve.html?via=rss"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "My Boyfriend Wants Our Sex Life to Look Dramatically Different for Six Months Out of the Year. I Can’t Do It.",
-   "summary": "His desires shift with the \"seasons.\"",
-   "category": "General",
-   "leans": [
-    -2
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Slate",
-     "lean": -2,
-     "label": "Left",
-     "title": "My Boyfriend Wants Our Sex Life to Look Dramatically Different for Six Months Out of the Year. I Can’t Do It.",
-     "url": "https://slate.com/advice/2026/12/sex-advice-boyfriend-seasonal-activities.html?via=rss"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "I Gave My Boyfriend’s Biggest Turn-On a Shot on Our Date. He Took It Way Too Far.",
-   "summary": "This is not what we agreed to.",
-   "category": "General",
-   "leans": [
-    -2
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Slate",
-     "lean": -2,
-     "label": "Left",
-     "title": "I Gave My Boyfriend’s Biggest Turn-On a Shot on Our Date. He Took It Way Too Far.",
-     "url": "https://slate.com/advice/2026/12/sex-advice-boyfriend-date-jealousy.html?via=rss"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Slate Pears Game 503: Dec. 30, 2026",
-   "summary": "Today's puzzle has five pears.",
-   "category": "General",
-   "leans": [
-    -2
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Slate",
-     "lean": -2,
-     "label": "Left",
-     "title": "Slate Pears Game 503: Dec. 30, 2026",
-     "url": "https://slate.com/life/2026/12/word-game-slate-pears-503-for-december-30-2026.html?via=rss"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Dear (Juris)Prudence: Could a Democratic Congress Sideline the Supreme Court?",
-   "summary": "We have this runaway judiciary, we have this runaway executive, and we have Congress not really doing anything.",
-   "category": "Politics",
-   "leans": [
-    -2
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Slate",
-     "lean": -2,
-     "label": "Left",
-     "title": "Dear (Juris)Prudence: Could a Democratic Congress Sideline the Supreme Court?",
-     "url": "https://slate.com/news-and-politics/2026/12/democrat-2026-midterm-win-congress-vs-supreme-court.html?via=rss"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "The Blue Wave Might Unleash a Death Penalty Avalanche",
-   "summary": "Perhaps the most important development for the future of the death penalty flew under the radar.",
-   "category": "General",
-   "leans": [
-    -2
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Slate",
-     "lean": -2,
-     "label": "Left",
-     "title": "The Blue Wave Might Unleash a Death Penalty Avalanche",
-     "url": "https://slate.com/news-and-politics/2026/12/2026-midterm-blue-wave-death-penalty.html?via=rss"
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "WATCH:  Rob Gronkowski shares 'Dick Clark's New Year's Rockin' Eve' preview",
+     "url": "https://abcnews.com/video/139258309/"
     }
    ],
    "factchecks": [],
@@ -2108,6 +2371,76 @@
   }
  ],
  "blindspots": [
+  {
+   "title": "Chicago mayor faces backlash over remarks Jewish leaders call antisemitic",
+   "summary": "Brandon Johnson sparked backlash from the ADL Midwest and Jewish aldermen after invoking Israel and a \"supremacist view\" claim at a Chicago budget news conference.",
+   "category": "World",
+   "leans": [
+    1,
+    2
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 0,
+    "r": 2
+   },
+   "blindspot": "left",
+   "sources": [
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Chicago mayor faces backlash over remarks Jewish leaders call antisemitic",
+     "url": "https://nypost.com/2026/12/31/us-news/chicago-mayor-brandon-johnson-faces-backlash-over-remarks-jewish-leaders-call-antisemitic/"
+    },
+    {
+     "name": "Fox News",
+     "lean": 2,
+     "label": "Right",
+     "title": "Chicago mayor faces backlash over remarks Jewish leaders call antisemitic",
+     "url": "https://www.foxnews.com/politics/chicago-mayor-faces-backlash-over-remarks-jewish-leaders-call-antisemitic"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Car Tears Through Entire Hobby Lobby Store, Multiple People Injured",
+   "summary": "A vehicle crashed through a Colorado Hobby Lobby store on Monday, injuring three people and leaving a trail of damaged shelves and merchandise behind. According to reports from the Wheat Ridge Police Department, a white SUV crashed through the store located near West 38th Ave. an",
+   "category": "General",
+   "leans": [
+    1,
+    2
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 0,
+    "r": 2
+   },
+   "blindspot": "left",
+   "sources": [
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Three injured after elderly driver plows car into Hobby Lobby in Colorado",
+     "url": "https://www.washingtontimes.com/news/2026/dec/30/three-injured-elderly-driver-plows-car-hobby-lobby-colorado/"
+    },
+    {
+     "name": "The Daily Wire",
+     "lean": 2,
+     "label": "Right",
+     "title": "Car Tears Through Entire Hobby Lobby Store, Multiple People Injured",
+     "url": "https://www.dailywire.com/news/car-tears-through-entire-hobby-lobby-store-multiple-people-injured"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
   {
    "title": "Massive storm brings heavy rain and snow to California",
    "summary": "Southern California’s famous Rose Parade is one of several holiday events being postponed or cancelled as a severe storm brings heavy rain and snow to much of the state. NBC News’ Steve Patterson reports.",
@@ -2144,78 +2477,6 @@
   }
  ],
  "factchecks": [
-  {
-   "org": "Snopes",
-   "title": "Can gargling with salt water reduce your risk of getting sick while traveling? What studies say",
-   "link": "https://www.snopes.com/news/2026/12/30/salt-water-travel-illness/",
-   "summary": "There's far more research proving the effectiveness of washing your hands and getting enough sleep."
-  },
-  {
-   "org": "Snopes",
-   "title": "Everything we know about Howard Buffett's philanthropy for Ukraine",
-   "link": "https://www.snopes.com/news/2026/12/30/howard-buffett-ukraine/",
-   "summary": "The son of late billionaire Warren Buffett has donated millions in food assistance, removing mines, medical equipment and more."
-  },
-  {
-   "org": "Snopes",
-   "title": "Is drone in Rubio's post justifying Cuba strikes available to buy online?",
-   "link": "https://www.snopes.com/news/2026/12/30/cuban-drone-rubio-online/",
-   "summary": "Although the drone pictured can be fitted for attack, a weapons expert told Snopes the damage would be comparable to that of a hand grenade."
-  },
-  {
-   "org": "Snopes",
-   "title": "Do people really wear diapers in Times Square on New Year's Eve?",
-   "link": "https://www.snopes.com/news/2026/12/30/diapers-times-square-new-years-eve/",
-   "summary": "There are no portable restrooms available in Times Square during the annual celebration."
-  },
-  {
-   "org": "Snopes",
-   "title": "Did Cuban shipyard struck by US make fuel-saving stoves? What we know",
-   "link": "https://www.snopes.com/news/2026/12/30/cuba-shipyard-strikes-stoves/",
-   "summary": "President Trump claimed Cuba had been using a military industrial site to build, assemble and test weapons that threatened the U.S."
-  },
-  {
-   "org": "Snopes",
-   "title": "Did Obama drop more than 26K bombs without approval from Congress?",
-   "link": "https://www.snopes.com/news/2026/12/30/obama-bombs-congressional-approval/",
-   "summary": "The claim about Obama’s military action across seven countries recirculated amid debates over the legality of Trump's strikes on Cuba."
-  },
-  {
-   "org": "Snopes",
-   "title": "Did JK Rowling joke about running over transgender people in the street?",
-   "link": "https://www.snopes.com/fact-check/jk-rowling-run-over-transgender/",
-   "summary": "The \"Harry Potter\" author has long been vocal about her anti-transgender views."
-  },
-  {
-   "org": "Snopes",
-   "title": "Is the '5-second rule' real? Researchers put it to the test",
-   "link": "https://www.snopes.com/fact-check/5-second-rule-real-or-myth/",
-   "summary": "Several studies have investigated whether dropped food remains germ-free and safe to eat if it's picked up within five seconds."
-  },
-  {
-   "org": "Snopes",
-   "title": "Did Trump need congressional approval for Cuba strikes? What the law says",
-   "link": "https://www.snopes.com/news/2026/12/29/trump-congress-approval-cuba-strikes/",
-   "summary": "The legal argument resurfaced after some members of Congress deemed the Trump administration's actions in Cuba unconstitutional."
-  },
-  {
-   "org": "Snopes",
-   "title": "Digging into Trump admin's ties to Cuban cobalt mining after US strikes",
-   "link": "https://www.snopes.com/news/2026/12/29/cuba-strikes-trump-cobalt/",
-   "summary": "Trump critics claim the attack on Cuba is an effort to enrich the president and his allies with access to cobalt mines. These are the facts."
-  },
-  {
-   "org": "Snopes",
-   "title": "Is Hakeem Jeffries under investigation for warning Cuban leaders of US strikes?",
-   "link": "https://www.snopes.com/fact-check/hakeem-jeffries-warn-cuba-strikes/",
-   "summary": "The Democratic House Speaker nominee said the Trump administration did not inform Congress of the strikes before they happened."
-  },
-  {
-   "org": "Snopes",
-   "title": "Claim comparing Congress work hours to SNAP requirements lacks context",
-   "link": "https://www.snopes.com/news/2026/12/24/congress-work-hours-snap/",
-   "summary": "The Supplemental Nutrition Assistance Program generally requires most able-bodied adults to work at least 30 hours a week to receive food stamps."
-  },
   {
    "org": "FactCheck.org",
    "title": "Did Trump Need Congressional Authorization for Military Strike on Cuba?",
@@ -2287,6 +2548,54 @@
    "title": "Still no evidence for viral ‘idiot’ quote attributed to Donald Trump’s mum",
    "link": "https://fullfact.org/us/no-evidence-donald-trump-mother-called-son-idiot/",
    "summary": ""
+  },
+  {
+   "org": "Full Fact",
+   "title": "No, Bill Gates hasn’t warned people to enjoy their last Christmas in a now-deleted blog post",
+   "link": "https://fullfact.org/culture-and-society/bill-gates-hasnt-warned-enjoy-your-last-christmas/",
+   "summary": "False claims about a supposed blog post on Bill Gates’ website warning people to enjoy their last Christmas have been shared thousands of times on social media."
+  },
+  {
+   "org": "Full Fact",
+   "title": "UK has not banned ‘all Eritreans’",
+   "link": "https://fullfact.org/politics/uk-suspends-visitor-visas-eritrea/",
+   "summary": "The UK government is suspending issuing visitor visas for Eritrean nationals, but Eritreans will still be able to apply for work, family and study visas, and existing UK visas remain valid."
+  },
+  {
+   "org": "Full Fact",
+   "title": "No, this winter’s respiratory infections aren’t caused by phone towers",
+   "link": "https://fullfact.org/health/phone-tower-radiation-5g-6g-winter-illness/",
+   "summary": ""
+  },
+  {
+   "org": "Full Fact",
+   "title": "Fake Trump quote about Republican voters reshared online",
+   "link": "https://fullfact.org/us/fake-trump-quote-republican-voters/",
+   "summary": ""
+  },
+  {
+   "org": "Full Fact",
+   "title": "False claims that Covid-19 vaccines make people magnetic continue to circulate online",
+   "link": "https://fullfact.org/health/covid-vaccine-magnet-false-repeat/",
+   "summary": ""
+  },
+  {
+   "org": "Full Fact",
+   "title": "Would rejoining the EU lead to two million more ‘small boat migrants’?",
+   "link": "https://fullfact.org/immigration/telegraph-reform-rejoining-the-EU-two-million-small-boat-migrants/",
+   "summary": "The Telegraph has corrected an article which inaccurately described Reform UK analysis, though the estimate the analysis actually made is itself unreliable."
+  },
+  {
+   "org": "Full Fact",
+   "title": "Labour MP didn’t say this about victims of grooming gangs",
+   "link": "https://fullfact.org/politics/naz-shah-mp-grooming-gangs-wrongly-attributed-quote-repeat/",
+   "summary": ""
+  },
+  {
+   "org": "Full Fact",
+   "title": "Viral London Christmas drone show isn’t real",
+   "link": "https://fullfact.org/culture-and-society/viral-christmas-drone-show-ai/",
+   "summary": "A video of a spectacular Christmas drone show above Tower Bridge in central London has been shared thousands of times online. But it isn’t real. It was made with AI."
   }
  ]
 }
