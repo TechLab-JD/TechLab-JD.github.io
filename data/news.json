@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T12:04:44Z",
- "generated_human": "Jan 01, 2027 · 12:04 UTC",
+ "generated": "2027-01-01T13:03:41Z",
+ "generated_human": "Jan 01, 2027 · 13:03 UTC",
  "sources": [
   {
    "name": "NPR",
@@ -32,6 +32,13 @@
   },
   {
    "name": "ABC News",
+   "lean": -1,
+   "label": "Lean Left",
+   "fact": "High",
+   "count": 12
+  },
+  {
+   "name": "PBS NewsHour",
    "lean": -1,
    "label": "Lean Left",
    "fact": "High",
@@ -150,6 +157,13 @@
    "count": 12
   },
   {
+   "name": "Washington Times",
+   "lean": 1,
+   "label": "Lean Right",
+   "fact": "Mostly",
+   "count": 12
+  },
+  {
    "name": "Fox News",
    "lean": 2,
    "label": "Right",
@@ -185,43 +199,59 @@
    "count": 12
   }
  ],
- "n_articles": 300,
+ "n_articles": 324,
  "n_videos": 140,
  "trending": [
   {
    "term": "trump",
-   "n": 24
-  },
-  {
-   "term": "2026",
-   "n": 16
+   "n": 25
   },
   {
    "term": "cuba",
-   "n": 16
+   "n": 18
+  },
+  {
+   "term": "2026",
+   "n": 15
   },
   {
    "term": "2027",
-   "n": 13
+   "n": 14
   },
   {
    "term": "china",
+   "n": 10
+  },
+  {
+   "term": "strikes",
    "n": 9
   },
   {
-   "term": "world",
+   "term": "iran",
    "n": 8
   },
   {
    "term": "power",
+   "n": 8
+  },
+  {
+   "term": "world",
    "n": 7
   },
   {
-   "term": "tariffs",
+   "term": "communist",
    "n": 7
   },
   {
-   "term": "strikes",
+   "term": "house",
+   "n": 7
+  },
+  {
+   "term": "russia",
+   "n": 7
+  },
+  {
+   "term": "your",
    "n": 7
   },
   {
@@ -229,31 +259,79 @@
    "n": 6
   },
   {
-   "term": "auto",
+   "term": "people",
    "n": 6
   },
   {
-   "term": "iran",
-   "n": 6
-  },
-  {
-   "term": "death",
-   "n": 5
-  },
-  {
-   "term": "golf",
-   "n": 5
-  },
-  {
-   "term": "course",
-   "n": 5
-  },
-  {
-   "term": "raises",
+   "term": "court",
    "n": 5
   }
  ],
  "videos": [
+  {
+   "videoId": "L2khk1FzjIQ",
+   "title": "Thousands march in Istanbul in support of people in Gaza",
+   "thumb": "https://i.ytimg.com/vi/L2khk1FzjIQ/hqdefault.jpg",
+   "channel": "AP",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "ulHba91KkTU",
+   "title": "Qatar Leads Regional Efforts to Prevent Conflict with Iran",
+   "thumb": "https://i.ytimg.com/vi/ulHba91KkTU/hqdefault.jpg",
+   "channel": "Al Jazeera",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "-g4GDuqlgZE",
+   "title": "WATCH: Rubio, Musk arrive with families for New Year's Eve at Mar-a-Lago",
+   "thumb": "https://i.ytimg.com/vi/-g4GDuqlgZE/hqdefault.jpg",
+   "channel": "Fox News",
+   "lean": 2,
+   "label": "Right"
+  },
+  {
+   "videoId": "qk5yFF1Ozb0",
+   "title": "Fireworks light up Las Vegas Strip as crowds welcome 2027",
+   "thumb": "https://i.ytimg.com/vi/qk5yFF1Ozb0/hqdefault.jpg",
+   "channel": "AP",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "A08CrCvWNrg",
+   "title": "Extreme weather batters California on New Year’s Eve",
+   "thumb": "https://i.ytimg.com/vi/A08CrCvWNrg/hqdefault.jpg",
+   "channel": "CNN",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "4s-ixbLHkow",
+   "title": "Russian Gas Ban Could Worsen Italy’s Energy Crisis",
+   "thumb": "https://i.ytimg.com/vi/4s-ixbLHkow/hqdefault.jpg",
+   "channel": "Al Jazeera",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "R0h2vV-H6Xc",
+   "title": "Gender apartheid in Afghanistan: A new crime against humanity? | DW News",
+   "thumb": "https://i.ytimg.com/vi/R0h2vV-H6Xc/hqdefault.jpg",
+   "channel": "DW News",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "sZHhZtsnobQ",
+   "title": "JUST IN: Trump raises tariffs on Canadian cars",
+   "thumb": "https://i.ytimg.com/vi/sZHhZtsnobQ/hqdefault.jpg",
+   "channel": "Fox News",
+   "lean": 2,
+   "label": "Right"
+  },
   {
    "videoId": "uRUw5AQBB2s",
    "title": "'We've not seen evidence that justifies the military action in Cuba' says U.K. Treasury chief",
@@ -261,6 +339,14 @@
    "channel": "AP",
    "lean": 0,
    "label": "Center"
+  },
+  {
+   "videoId": "QD76jlgGMSA",
+   "title": "Why is it so hard to amend the U.S. Constitution?",
+   "thumb": "https://i.ytimg.com/vi/QD76jlgGMSA/hqdefault.jpg",
+   "channel": "PBS NewsHour",
+   "lean": -1,
+   "label": "Lean Left"
   },
   {
    "videoId": "mov5dAB3Cbg",
@@ -309,78 +395,6 @@
    "channel": "AP",
    "lean": 0,
    "label": "Center"
-  },
-  {
-   "videoId": "ZeYhXL3HbtQ",
-   "title": "One Million People Pack Times Square to Ring in 2027. What You Need to Know - January 1",
-   "thumb": "https://i.ytimg.com/vi/ZeYhXL3HbtQ/hqdefault.jpg",
-   "channel": "ABC News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "Dw4gpBorcTo",
-   "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village. #BBCNews",
-   "thumb": "https://i.ytimg.com/vi/Dw4gpBorcTo/hqdefault.jpg",
-   "channel": "BBC News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "albSqeHS8dM",
-   "title": "South Africa and Nigeria usher in New Year with fireworks",
-   "thumb": "https://i.ytimg.com/vi/albSqeHS8dM/hqdefault.jpg",
-   "channel": "Reuters",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "aWD0kWQOwUQ",
-   "title": "North Korea marks 2027 with fireworks and Kim's speech",
-   "thumb": "https://i.ytimg.com/vi/aWD0kWQOwUQ/hqdefault.jpg",
-   "channel": "Reuters",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "rO5fsSEpfpI",
-   "title": "DSA wants America to follow CUBA’S PATH, experts warn",
-   "thumb": "https://i.ytimg.com/vi/rO5fsSEpfpI/hqdefault.jpg",
-   "channel": "Fox News",
-   "lean": 2,
-   "label": "Right"
-  },
-  {
-   "videoId": "HvFEsfS2veo",
-   "title": "Trump signs bill banning Chinese autos from US for at least 15 years",
-   "thumb": "https://i.ytimg.com/vi/HvFEsfS2veo/hqdefault.jpg",
-   "channel": "AP",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "SC2cVMaUsdg",
-   "title": "Russians share their hopes and fears for 2027 | BBC News",
-   "thumb": "https://i.ytimg.com/vi/SC2cVMaUsdg/hqdefault.jpg",
-   "channel": "BBC News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "1a00O_EN4YQ",
-   "title": "Teenager describes escaping deadly nightclub blaze on New Year's 2026",
-   "thumb": "https://i.ytimg.com/vi/1a00O_EN4YQ/hqdefault.jpg",
-   "channel": "Sky News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "RBGVy7F2AhA",
-   "title": "LIVE: Pope Leo leads Mass on World Day of Peace",
-   "thumb": "https://i.ytimg.com/vi/RBGVy7F2AhA/hqdefault.jpg",
-   "channel": "Reuters",
-   "lean": 0,
-   "label": "Center"
   }
  ],
  "stories": [
@@ -396,14 +410,21 @@
     2
    ],
    "span": 4,
-   "n_sources": 16,
+   "n_sources": 18,
    "balance": {
     "l": 7,
-    "c": 4,
+    "c": 6,
     "r": 5
    },
    "blindspot": null,
    "sources": [
+    {
+     "name": "Slate",
+     "lean": -2,
+     "label": "Left",
+     "title": "This Year, I’m Not Sticking to My Resolutions. I’m Doing Something Far More Delicious Instead.",
+     "url": "https://slate.com/life/2027/01/new-years-resolutions-ideas-2027-cooking-food.html?via=rss"
+    },
     {
      "name": "Slate",
      "lean": -2,
@@ -417,13 +438,6 @@
      "label": "Lean Left",
      "title": "The year ahead: What the world can expect in 2027",
      "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027"
-    },
-    {
-     "name": "NPR",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "2026 was the year that AI became impossible to ignore",
-     "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai"
     },
     {
      "name": "NBC News",
@@ -538,6 +552,20 @@
      "url": "https://time.com/article/2026/12/30/2026-news-moments-defining/"
     },
     {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "In pictures: World rings in new year with spectacular celebrations",
+     "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "Why your New Year’s resolutions won’t stick, and how to fix them",
+     "url": "https://thehill.com/opinion/healthcare/6296165-accuracy-beats-moral-failure/"
+    },
+    {
      "name": "The Hill",
      "lean": 0,
      "label": "Center",
@@ -580,6 +608,34 @@
      "url": "https://www.csmonitor.com/World/2026/1228/south-korea-gambia-russia-britain?icid=rss"
     },
     {
+     "name": "Newsweek",
+     "lean": 0,
+     "label": "Center",
+     "title": "Who Is Leading the Race for the White House as 2027 Begins? What Polls Show",
+     "url": "https://www.newsweek.com/who-is-leading-the-race-for-the-white-house-as-2027-begins-what-polls-show-12908491"
+    },
+    {
+     "name": "Newsweek",
+     "lean": 0,
+     "label": "Center",
+     "title": "Supreme Court AR-15 Case and 5 Major Decisions to Watch in 2027",
+     "url": "https://www.newsweek.com/supreme-court-ar15-case-major-decisions-watch-2027-12888825"
+    },
+    {
+     "name": "Newsweek",
+     "lean": 0,
+     "label": "Center",
+     "title": "Trump 2.0: How Stephen Miller and Mike Waltz Will Reshape the White House",
+     "url": "https://www.newsweek.com/trump-2-0-how-stephen-miller-and-mike-waltz-will-reshape-the-white-house-12872412"
+    },
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "11 best new shows to stream on Netflix: January 2027’s top upcoming series to watch",
+     "url": "https://decider.com/2027/01/01/11-best-new-shows-to-stream-on-netflix-january-2027/"
+    },
+    {
      "name": "New York Post",
      "lean": 1,
      "label": "Lean Right",
@@ -594,11 +650,11 @@
      "url": "https://nypost.com/2027/01/01/sports/mets-new-years-resolutions-that-could-make-2027-more-fun-than-2026/"
     },
     {
-     "name": "New York Post",
+     "name": "Washington Examiner",
      "lean": 1,
      "label": "Lean Right",
-     "title": "Happy New Year! See the wildest, brightest ways the world welcomed 2027",
-     "url": "https://nypost.com/2027/01/01/photos/happy-new-year-see-the-wildest-brightest-ways-the-world-welcomed-2027-2/"
+     "title": "Seven major cases the Supreme Court will hear in 2027",
+     "url": "https://www.washingtonexaminer.com/news/supreme-court/4833193/seven-major-cases-supreme-court-2027/"
     },
     {
      "name": "Washington Examiner",
@@ -608,6 +664,13 @@
      "url": "https://www.washingtonexaminer.com/news/campaigns/congressional/4831816/2027-elections-to-watch/"
     },
     {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "White House readies for war in space",
+     "url": "https://www.washingtontimes.com/news/2026/dec/31/white-house-readies-war-space/"
+    },
+    {
      "name": "Fox News",
      "lean": 2,
      "label": "Right",
@@ -615,25 +678,11 @@
      "url": "https://www.foxnews.com/politics/firebrands-newcomers-dark-horses-political-rising-stars-both-parties-watch-heading-2027"
     },
     {
-     "name": "Fox News",
-     "lean": 2,
-     "label": "Right",
-     "title": "New Year’s twice: 37 flights cross the clock from 2027 back to 2026",
-     "url": "https://www.foxnews.com/world/new-years-twice-37-flights-cross-clock-2027-2026"
-    },
-    {
      "name": "The Federalist",
      "lean": 2,
      "label": "Right",
      "title": "The Federalist Staff’s 2026 Winners And Losers Of The Year",
      "url": "https://thefederalist.com/2026/12/30/the-federalist-staffs-2026-winners-and-losers-of-the-year/?utm_source=rss&utm_medium=rss&utm_campaign=the-federalist-staffs-2026-winners-and-losers-of-the-year"
-    },
-    {
-     "name": "Newsmax",
-     "lean": 2,
-     "label": "Right",
-     "title": "World Welcomes 2027 With Fireworks, Tight Security",
-     "url": "https://www.newsmax.com/newsfront/new-years-eve-fireworks-australia/2026/12/31/id/1281307"
     }
    ],
    "factchecks": [
@@ -641,6 +690,11 @@
      "org": "Snopes",
      "title": "5 stories about New Year's celebrations from our archives",
      "link": "https://www.snopes.com/collections/new-years-rumors/"
+    },
+    {
+     "org": "FactCheck.org",
+     "title": "Did Trump Need Congressional Authorization for Military Strike on Cuba?",
+     "link": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/"
     },
     {
      "org": "FactCheck.org",
@@ -658,20 +712,20 @@
      "label": "Lean Left"
     },
     {
-     "videoId": "CwNl5wu32fs",
-     "title": "Happy New Year! Watch London's fireworks live as UK welcomes 2027. #BBCNews",
-     "thumb": "https://i.ytimg.com/vi/CwNl5wu32fs/hqdefault.jpg",
-     "channel": "BBC News",
-     "lean": 0,
-     "label": "Center"
+     "videoId": "K4XbspuYsQA",
+     "title": "New Year’s 2027 celebrations from around the world",
+     "thumb": "https://i.ytimg.com/vi/K4XbspuYsQA/hqdefault.jpg",
+     "channel": "NBC News",
+     "lean": -1,
+     "label": "Lean Left"
     },
     {
-     "videoId": "HUmDuVtWdKo",
-     "title": "WATCH: London, Paris and Rome ring in the 2027 New Year with fireworks",
-     "thumb": "https://i.ytimg.com/vi/HUmDuVtWdKo/hqdefault.jpg",
-     "channel": "AP",
-     "lean": 0,
-     "label": "Center"
+     "videoId": "rUknNKg8M5M",
+     "title": "News of the day & New Year's Eve around the world 2027",
+     "thumb": "https://i.ytimg.com/vi/rUknNKg8M5M/hqdefault.jpg",
+     "channel": "ABC News",
+     "lean": -1,
+     "label": "Lean Left"
     }
    ]
   },
@@ -687,11 +741,11 @@
     2
    ],
    "span": 4,
-   "n_sources": 14,
+   "n_sources": 17,
    "balance": {
-    "l": 7,
+    "l": 9,
     "c": 3,
-    "r": 4
+    "r": 5
    },
    "blindspot": null,
    "sources": [
@@ -743,6 +797,27 @@
      "label": "Lean Left",
      "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
      "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump"
+    },
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
+     "url": "https://www.nbcnews.com/news/us-news/iran-cuba-trump-expanded-us-military-interventions-2026-rcna617035"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
+     "url": "https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Cuba releases opposition activist detained after U.S. strike, placing him under house arrest",
+     "url": "https://www.pbs.org/newshour/world/cuba-releases-opposition-activist-detained-after-u-s-strike-placing-him-under-house-arrest"
     },
     {
      "name": "Politico",
@@ -808,18 +883,18 @@
      "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss"
     },
     {
-     "name": "Al Jazeera",
-     "lean": 0,
-     "label": "Center",
-     "title": "From Havana: Cuba on edge amid fears of another US attack",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss"
-    },
-    {
-     "name": "Washington Examiner",
+     "name": "National Review",
      "lean": 1,
      "label": "Lean Right",
-     "title": "Trump hands GOP fresh headaches as Democrats seize Congress",
-     "url": "https://www.washingtonexaminer.com/news/senate/4849108/trump-hands-gop-fresh-headaches-democrats-seize-congress/"
+     "title": "How Trump’s Interventions Are Worse Than Iraq",
+     "url": "https://www.nationalreview.com/article/how-trump-s-interventions-are-worse-than-iraq"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Trump administration probes supporters of Cuban government, citing controversial anti-communist law",
+     "url": "https://www.washingtontimes.com/news/2026/dec/31/trump-administration-probes-supporters-cuban-government-citing/"
     },
     {
      "name": "Fox News",
@@ -834,13 +909,6 @@
      "label": "Right",
      "title": "One Cuban General Controls A Multibillion-Dollar Cash Machine That Bankrolls The Communist Regime",
      "url": "https://www.dailywire.com/news/one-cuban-general-controls-a-multibillion-dollar-cash-machine-that-bankrolls-the-communist-regime"
-    },
-    {
-     "name": "The Daily Wire",
-     "lean": 2,
-     "label": "Right",
-     "title": "What Is The Communist Control Act, And Could Trump Use It Against The DSA?",
-     "url": "https://www.dailywire.com/news/what-is-the-communist-control-act-and-could-trump-use-it-against-the-dsa"
     },
     {
      "name": "Daily Caller",
@@ -867,16 +935,7 @@
      "link": "https://www.snopes.com/fact-check/trump-cuba-free-hotel/"
     }
    ],
-   "videos": [
-    {
-     "videoId": "NLfXRm2ivAo",
-     "title": "From Havana: Cuba on edge amid fears of another US attack | #AJ shorts",
-     "thumb": "https://i.ytimg.com/vi/NLfXRm2ivAo/hqdefault.jpg",
-     "channel": "Al Jazeera",
-     "lean": 0,
-     "label": "Center"
-    }
-   ]
+   "videos": []
   },
   {
    "title": "Hero of 2026: East Potomac Park’s Guerrilla Golfers",
@@ -958,8 +1017,8 @@
    "videos": []
   },
   {
-   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-   "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade ",
+   "title": "Russia, Ukraine Accuse Each Other of Thousands of New Year Truce Violations",
+   "summary": "Ukraine and Russia accused each other on Friday of violating a New Year's truce thousands of times with drone attacks ‌and shelling, though there were no reports of major airstrikes. Both ​said they were strictly observing the two-day ceasefire...",
    "category": "World",
    "leans": [
     -1,
@@ -967,9 +1026,81 @@
     2
    ],
    "span": 3,
-   "n_sources": 7,
+   "n_sources": 5,
    "balance": {
-    "l": 3,
+    "l": 2,
+    "c": 2,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Ukraine accuses Russia of killing 6 people during New Year truce",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
+     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners"
+    },
+    {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "lean": 0,
+     "label": "Center",
+     "title": "Ukraine reports six civilians killed during new year truce with Russia",
+     "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss"
+    },
+    {
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "Russia, Ukraine Accuse Each Other of Thousands of New Year Truce Violations",
+     "url": "https://www.newsmax.com/newsfront/russia-ukraine-war/2027/01/01/id/1281329"
+    }
+   ],
+   "factchecks": [
+    {
+     "org": "Full Fact",
+     "title": "No, Bill Gates hasn’t warned people to enjoy their last Christmas in a now-deleted blog post",
+     "link": "https://fullfact.org/culture-and-society/bill-gates-hasnt-warned-enjoy-your-last-christmas/"
+    }
+   ],
+   "videos": [
+    {
+     "videoId": "4F45kq9tTqI",
+     "title": "Russia strikes Ukraine after prisoner swap despite 2-day ceasefire",
+     "thumb": "https://i.ytimg.com/vi/4F45kq9tTqI/hqdefault.jpg",
+     "channel": "CBS News",
+     "lean": -1,
+     "label": "Lean Left"
+    }
+   ]
+  },
+  {
+   "title": "Trump says 'nothing imminent' planned for Iran, but they're 'misbehaving'",
+   "summary": "President Trump said Thursday night there was “nothing imminent” planned for renewed military strikes against Iran but warned the country was \"misbehaving.\" “They’re misbehaving. They’re really misbehaving. Nothing imminent, but Iran is misbehaving,” Trump told NewsNation's Hanna",
+   "category": "World",
+   "leans": [
+    -1,
+    0,
+    2
+   ],
+   "span": 3,
+   "n_sources": 5,
+   "balance": {
+    "l": 1,
     "c": 3,
     "r": 1
    },
@@ -979,72 +1110,9 @@
      "name": "NPR",
      "lean": -1,
      "label": "Lean Left",
-     "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
-     "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
+     "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+     "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027"
     },
-    {
-     "name": "The Guardian",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-     "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
-    },
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
-     "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
-    },
-    {
-     "name": "BBC News",
-     "lean": 0,
-     "label": "Center",
-     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "CNBC",
-     "lean": 0,
-     "label": "Center",
-     "title": "Trump hikes Canada auto tariffs to 35%",
-     "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
-    },
-    {
-     "name": "Newsweek",
-     "lean": 0,
-     "label": "Center",
-     "title": "Doug Ford Calls for 35% Tariffs on US Cars to 'Fight Back' Against Trump",
-     "url": "https://www.newsweek.com/doug-ford-35-tariffs-us-cars-fight-back-trump-12908326"
-    },
-    {
-     "name": "Newsmax",
-     "lean": 2,
-     "label": "Right",
-     "title": "Trump Raises Tariffs on Canadian Autos to 35%",
-     "url": "https://www.newsmax.com/newsfront/donald-trump-canada-tariffs/2026/12/31/id/1281306"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Trump says 'nothing imminent' planned for Iran, but they're 'misbehaving'",
-   "summary": "President Trump said Thursday night there was “nothing imminent” planned for renewed military strikes against Iran but warned the country was \"misbehaving.\" “They’re misbehaving. They’re really misbehaving. Nothing imminent, but Iran is misbehaving,” Trump told NewsNation's Hanna",
-   "category": "World",
-   "leans": [
-    0,
-    2
-   ],
-   "span": 2,
-   "n_sources": 4,
-   "balance": {
-    "l": 0,
-    "c": 3,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
     {
      "name": "BBC News",
      "lean": 0,
@@ -1086,85 +1154,95 @@
      "label": "Right",
      "title": "Trump: Iran 'Misbehaving,' No Imminent Strikes",
      "url": "https://www.newsmax.com/newsfront/donald-trump-iran-strikes/2026/12/31/id/1281319"
-    },
-    {
-     "name": "Newsmax",
-     "lean": 2,
-     "label": "Right",
-     "title": "Republicans Warn Trump Against Renewed Iran Strikes",
-     "url": "https://www.newsmax.com/newsfront/iran-republicans-peter-king/2026/12/31/id/1281310"
     }
    ],
    "factchecks": [],
-   "videos": [
-    {
-     "videoId": "_l6EpcMthNI",
-     "title": "Iran 'ready' to confront US as Trump reportedly mulls new strikes | DW News",
-     "thumb": "https://i.ytimg.com/vi/_l6EpcMthNI/hqdefault.jpg",
-     "channel": "DW News",
-     "lean": 0,
-     "label": "Center"
-    },
-    {
-     "videoId": "6IdDT8ojm50",
-     "title": "Trump PRESSED on possibility of renewed Iran strikes",
-     "thumb": "https://i.ytimg.com/vi/6IdDT8ojm50/hqdefault.jpg",
-     "channel": "Fox News",
-     "lean": 2,
-     "label": "Right"
-    }
-   ]
+   "videos": []
   },
   {
-   "title": "Russia, Ukraine Accuse Each Other of Thousands of New Year Truce Violations",
-   "summary": "Ukraine and Russia accused each other on Friday of violating a New Year's truce thousands of times with drone attacks ‌and shelling, though there were no reports of major airstrikes. Both ​said they were strictly observing the two-day ceasefire...",
+   "title": "Pope Warns Against 'Worship of Power' in New Year Homily",
+   "summary": "Pope Leo warned against the \"worship of power\" in ‌his New Year's Day address on Friday, saying that neither the pursuit of dominance nor technological progress could satisfy humanity's longing for peace and freedom.",
    "category": "World",
    "leans": [
+    -1,
     0,
     2
    ],
-   "span": 2,
-   "n_sources": 3,
+   "span": 3,
+   "n_sources": 4,
    "balance": {
-    "l": 0,
-    "c": 2,
+    "l": 2,
+    "c": 1,
     "r": 1
    },
    "blindspot": null,
    "sources": [
     {
-     "name": "BBC News",
-     "lean": 0,
-     "label": "Center",
-     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+     "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message"
     },
     {
-     "name": "Al Jazeera",
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Pope in New Year's message urges peace for world dominated by 'worship of power'",
+     "url": "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418"
+    },
+    {
+     "name": "Newsweek",
      "lean": 0,
      "label": "Center",
-     "title": "Ukraine reports six civilians killed during new year truce with Russia",
-     "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss"
+     "title": "Pope Leo Issues Warning About Power in New Year Message",
+     "url": "https://www.newsweek.com/pope-leo-warning-power-new-year-message-12908413"
     },
     {
      "name": "Newsmax",
      "lean": 2,
      "label": "Right",
-     "title": "Russia, Ukraine Accuse Each Other of Thousands of New Year Truce Violations",
-     "url": "https://www.newsmax.com/newsfront/russia-ukraine-war/2027/01/01/id/1281329"
+     "title": "Pope Warns Against 'Worship of Power' in New Year Homily",
+     "url": "https://www.newsmax.com/newsfront/pope-leo-vatican-new-years-day/2027/01/01/id/1281332"
     }
    ],
    "factchecks": [],
-   "videos": [
+   "videos": []
+  },
+  {
+   "title": "Islam’s God Would Never Come To Humans Like Jesus Did At Christmas",
+   "summary": "The modern impulse to equalize Christianity and Islam is fanciful. It isn’t sweet generosity, but hallucinating evasion.",
+   "category": "General",
+   "leans": [
+    -1,
+    2
+   ],
+   "span": 3,
+   "n_sources": 2,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
     {
-     "videoId": "4F45kq9tTqI",
-     "title": "Russia strikes Ukraine after prisoner swap despite 2-day ceasefire",
-     "thumb": "https://i.ytimg.com/vi/4F45kq9tTqI/hqdefault.jpg",
-     "channel": "CBS News",
+     "name": "The Atlantic",
      "lean": -1,
-     "label": "Lean Left"
+     "label": "Lean Left",
+     "title": "Exclusive! Like You’ve Never Seen Before!",
+     "url": "https://www.theatlantic.com/politics/2027/01/tmz-dc-washington-pop-politics/689939/?utm_source=feed"
+    },
+    {
+     "name": "The Federalist",
+     "lean": 2,
+     "label": "Right",
+     "title": "Islam’s God Would Never Come To Humans Like Jesus Did At Christmas",
+     "url": "https://thefederalist.com/2026/12/25/islams-god-would-never-come-to-humans-like-jesus-did-at-christmas/?utm_source=rss&utm_medium=rss&utm_campaign=islams-god-would-never-come-to-humans-like-jesus-did-at-christmas"
     }
-   ]
+   ],
+   "factchecks": [],
+   "videos": []
   },
   {
    "title": "Taiwan Is Not China",
@@ -1204,6 +1282,111 @@
      "label": "Right",
      "title": "Xi renews Taiwan reunification push as questions mount over Washington’s resolve to confront China",
      "url": "https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+   "summary": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president.",
+   "category": "Politics",
+   "leans": [
+    -1,
+    1
+   ],
+   "span": 2,
+   "n_sources": 2,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "California high court rejects Gov. Newsom's request to commute hundreds of death row sentences",
+     "url": "https://www.washingtontimes.com/news/2026/dec/31/california-high-court-rejects-gov-newsoms-request-commute-hundreds/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Trump in New Year’s Eve message: 'We are just getting started'",
+   "summary": "President Trump late Thursday ushered in 2027 with a video shared on social media pledging to the country that his administration's work was \"just getting started\" as he enters the latter half of his second term. \"As we enter [the] New Year, we are ready to build on the incredibl",
+   "category": "Politics",
+   "leans": [
+    0,
+    2
+   ],
+   "span": 2,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 1,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "Trump in New Year’s Eve message: 'We are just getting started'",
+     "url": "https://thehill.com/homenews/administration/6311426-donald-trump-new-years-eve-message/"
+    },
+    {
+     "name": "The Daily Wire",
+     "lean": 2,
+     "label": "Right",
+     "title": "98-Year-Old Just Put Men Half His Age To Shame",
+     "url": "https://www.dailywire.com/news/98-year-old-just-put-men-half-his-age-to-shame"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "New York's AI Safety Law Takes Effect",
+   "summary": "Frontier artificial intelligence developers operating in New York are now required to report ‌critical safety incidents to a state agency within 72 hours and to publish transparency reports when they release new or substantially different models...",
+   "category": "Tech",
+   "leans": [
+    0,
+    2
+   ],
+   "span": 2,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 1,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CNBC",
+     "lean": 0,
+     "label": "Center",
+     "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+     "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+    },
+    {
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "New York's AI Safety Law Takes Effect",
+     "url": "https://www.newsmax.com/newsfront/artificial-intelligence-new-york-kathy-hochul/2027/01/01/id/1281330"
     }
    ],
    "factchecks": [],
@@ -1289,18 +1472,18 @@
    ]
   },
   {
-   "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
-   "summary": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
-   "category": "Tech",
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade ",
+   "category": "World",
    "leans": [
     -1,
     0
    ],
    "span": 1,
-   "n_sources": 3,
+   "n_sources": 4,
    "balance": {
     "l": 2,
-    "c": 1,
+    "c": 2,
     "r": 0
    },
    "blindspot": null,
@@ -1309,66 +1492,47 @@
      "name": "NPR",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
-     "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message"
+     "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
     },
     {
-     "name": "ABC News",
+     "name": "The Guardian",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Pope in New Year's message urges peace for world dominated by 'worship of power'",
-     "url": "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418"
+     "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+     "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
     },
     {
-     "name": "Newsweek",
+     "name": "BBC News",
      "lean": 0,
      "label": "Center",
-     "title": "Pope Leo Issues Warning About Power in New Year Message",
-     "url": "https://www.newsweek.com/pope-leo-warning-power-new-year-message-12908413"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "How to live a more analog life in 2027",
-   "summary": "Late December is generally overwhelming. “What a year!” someone will say to you, drink in hand, at the company holiday party. When you look at your phone, your feeds are littered with superlative-filled headlines on retrospectives and roundups. “That happened this year?” you find",
-   "category": "General",
-   "leans": [
-    -2,
-    -1
-   ],
-   "span": 1,
-   "n_sources": 2,
-   "balance": {
-    "l": 2,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": "right",
-   "sources": [
-    {
-     "name": "Vox",
-     "lean": -2,
-     "label": "Left",
-     "title": "How to live a more analog life in 2027",
-     "url": "https://www.vox.com/advice/515464/screen-time-digital-detox-tips"
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Breaking down the new laws in 2027 that will impact daily life",
-     "url": "https://www.cbsnews.com/video/breaking-down-new-2027-laws-that-will-impact-daily-life/"
+     "name": "CNBC",
+     "lean": 0,
+     "label": "Center",
+     "title": "Trump hikes Canada auto tariffs to 35%",
+     "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
     }
    ],
    "factchecks": [],
-   "videos": []
+   "videos": [
+    {
+     "videoId": "sZHhZtsnobQ",
+     "title": "JUST IN: Trump raises tariffs on Canadian cars",
+     "thumb": "https://i.ytimg.com/vi/sZHhZtsnobQ/hqdefault.jpg",
+     "channel": "Fox News",
+     "lean": 2,
+     "label": "Right"
+    }
+   ]
   },
   {
-   "title": "Mamdani's First Year: What He Promised vs. What He Delivered",
-   "summary": "A look at what Mayor Zohran Mamdani promised New Yorkers, what he delivered in his first year and what remains unfinished.",
-   "category": "General",
+   "title": "Don’t Lift the Social Security Tax Cap",
+   "summary": "Elizabeth Warren’s massive tax increase would be economically destructive while obliterating the original bargain of Social Security.",
+   "category": "World",
    "leans": [
     0,
     1
@@ -1386,126 +1550,50 @@
      "name": "Newsweek",
      "lean": 0,
      "label": "Center",
-     "title": "Mamdani's First Year: What He Promised vs. What He Delivered",
-     "url": "https://www.newsweek.com/mamdanis-first-year-what-he-promised-vs-what-he-delivered-12872598"
+     "title": "Social Security Payroll Changes in 2027: What Taxpayers Need to Know",
+     "url": "https://www.newsweek.com/social-security-benefits-payroll-change-tax-wages-2027-12891638"
     },
     {
-     "name": "New York Post",
+     "name": "National Review",
      "lean": 1,
      "label": "Lean Right",
-     "title": "‘TikTok Mayor’ Mamdani pushed out 200 social media videos in first year in office",
-     "url": "https://nypost.com/2027/01/01/us-news/mamdani-pushed-out-200-social-media-videos-in-first-year-as-nyc-mayor/"
+     "title": "Don’t Lift the Social Security Tax Cap",
+     "url": "https://www.nationalreview.com/article/don-t-lift-the-social-security-tax-cap"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "California high court rejects governor's request to commute hundreds of death row sentences",
-   "summary": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president.",
-   "category": "Politics",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 2,
-   "balance": {
-    "l": 2,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": "right",
-   "sources": [
-    {
-     "name": "NPR",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "California high court rejects governor's request to commute hundreds of death row sentences",
-     "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences"
-    },
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "California high court rejects Newsom's request on death row commutations",
-     "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Monster storm hits West Coast",
-   "summary": "A deluge of pounding rain is now slamming Southern California with treacherous travel conditions and flash flood concerns across the region. NBC News’ Steve Patterson reports.",
+   "title": "Ex-FBI Agent Who Protected Whitey Bulger Dies at 86",
+   "summary": "John Connolly Jr., the former FBI agent who was convicted of tipping off James \"Whitey\" Bulger - the murderous Boston gangster who evaded authorities for nearly two decades - has died. He was 86. Connolly died of cancer Wednesday...",
    "category": "General",
    "leans": [
-    -1
+    1,
+    2
    ],
-   "span": 0,
-   "n_sources": 2,
-   "balance": {
-    "l": 2,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": "right",
-   "sources": [
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Monster storm hits West Coast",
-     "url": "https://www.nbcnews.com/nightly-news/video/monster-storm-hits-west-coast-276160069799"
-    },
-    {
-     "name": "ABC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Millions under extreme flood and mudslide threats amid West Coast storm",
-     "url": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613"
-    }
-   ],
-   "factchecks": [],
-   "videos": [
-    {
-     "videoId": "fR304aNC8XU",
-     "title": "Monster storm hits West Coast",
-     "thumb": "https://i.ytimg.com/vi/fR304aNC8XU/hqdefault.jpg",
-     "channel": "NBC News",
-     "lean": -1,
-     "label": "Lean Left"
-    }
-   ]
-  },
-  {
-   "title": "Israeli attacks in Gaza kill 15, including two children",
-   "summary": "The dead include seven members of the same family, all of whom were cousins of a Gaza-based Al Jazeera correspondent.",
-   "category": "World",
-   "leans": [
-    0
-   ],
-   "span": 0,
+   "span": 1,
    "n_sources": 2,
    "balance": {
     "l": 0,
-    "c": 2,
-    "r": 0
+    "c": 0,
+    "r": 2
    },
-   "blindspot": null,
+   "blindspot": "left",
    "sources": [
     {
-     "name": "BBC News",
-     "lean": 0,
-     "label": "Center",
-     "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "John Connolly Jr., the ex-FBI agent convicted of tipping off 'Whitey' Bulger, dies",
+     "url": "https://www.washingtontimes.com/news/2026/dec/31/ex-fbi-agent-convicted-tipping-whitey-bulger-john-connolly-jr-dies/"
     },
     {
-     "name": "Al Jazeera",
-     "lean": 0,
-     "label": "Center",
-     "title": "Israeli attacks in Gaza kill 15, including two children",
-     "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss"
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "Ex-FBI Agent Who Protected Whitey Bulger Dies at 86",
+     "url": "https://www.newsmax.com/newsfront/john-connolly-fbi-whitey-bulger/2027/01/01/id/1281334"
     }
    ],
    "factchecks": [],
@@ -1580,6 +1668,44 @@
    "videos": []
   },
   {
+   "title": "Cuban military increases Havana presence days after Trump ordered strikes",
+   "summary": "The Cuban military increased its presence in the streets of Havana Thursday, days after U.S. President Donald Trump ordered strikes on the island.",
+   "category": "Politics",
+   "leans": [
+    1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 0,
+    "c": 0,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Cuban military increases Havana presence days after Trump ordered strikes",
+     "url": "https://www.washingtontimes.com/news/2026/dec/31/days-trump-ordered-strikes-cuban-military-increases-havana-presence/"
+    }
+   ],
+   "factchecks": [
+    {
+     "org": "Snopes",
+     "title": "US strikes on Cuba: Our full coverage so far",
+     "link": "https://www.snopes.com/collections/us-strikes-cuba/"
+    },
+    {
+     "org": "Snopes",
+     "title": "Digging into Trump admin's ties to Cuban cobalt mining after US strikes",
+     "link": "https://www.snopes.com/news/2026/12/29/cuba-strikes-trump-cobalt/"
+    }
+   ],
+   "videos": []
+  },
+  {
    "title": "Carlson's claim Trump watches 'graphic war pornography' draws president's ire",
    "summary": "Conservative commentator Tucker Carlson’s recent claims that Defense Secretary Pete Hegseth ordered White House aide Natalie Harp to show President Trump “graphic war pornography” drew a sharp rebuke from the commander in chief Thursday. “Since February of 2025, when the US milit",
    "category": "World",
@@ -1608,6 +1734,72 @@
      "org": "Snopes",
      "title": "Digging into Trump admin's ties to Cuban cobalt mining after US strikes",
      "link": "https://www.snopes.com/news/2026/12/29/cuba-strikes-trump-cobalt/"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "title": "Trump's Bold New Year's Economic Claims: What the Data Shows",
+   "summary": "Official data support some of Trump's New Year's economic claims, but reveal a more complicated picture.",
+   "category": "Politics",
+   "leans": [
+    0
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 0,
+    "c": 1,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "Newsweek",
+     "lean": 0,
+     "label": "Center",
+     "title": "Trump's Bold New Year's Economic Claims: What the Data Shows",
+     "url": "https://www.newsweek.com/trumps-bold-new-years-economic-claims-what-the-data-shows-12908543"
+    }
+   ],
+   "factchecks": [
+    {
+     "org": "FactCheck.org",
+     "title": "Trump’s False, Unsupported Claims About  Interest Rates",
+     "link": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "title": "Christian voters told us what issues Republicans need to take seriously",
+   "summary": "Three out of 10 registered Christian voters in Ohio didn’t show up for this year’s midterm elections. Center for Christian Virtue sought to identify the main priorities and concerns of those who did. Our post-election poll, conducted in collaboration with J.L. Partners, reveals s",
+   "category": "Politics",
+   "leans": [
+    1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 0,
+    "c": 0,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "Washington Examiner",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Christian voters told us what issues Republicans need to take seriously",
+     "url": "https://www.washingtonexaminer.com/op-eds/4848311/ohio-christian-voters-gop-2028/"
+    }
+   ],
+   "factchecks": [
+    {
+     "org": "FactCheck.org",
+     "title": "Did Trump Need Congressional Authorization for Military Strike on Cuba?",
+     "link": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/"
     }
    ],
    "videos": []
@@ -1937,6 +2129,87 @@
    "videos": []
   },
   {
+   "title": "Gucci owner threw out 157,000 luxury items in 2025. Here's why.",
+   "summary": "The company behind Gucci, Balenciaga and other high-end brands dumped millions of dollars' worth of products last year. Here's why.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Gucci owner threw out 157,000 luxury items in 2025. Here's why.",
+     "url": "https://www.cbsnews.com/news/gucci-owner-kering-discarded-157000-luxury-items/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Iran denies sending weapons to Cuba: \"Absolutely a lie\"",
+   "summary": "The White House also released a statement claiming Cuba had become a base for \"foreign adversaries.\"",
+   "category": "World",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Iran denies sending weapons to Cuba: \"Absolutely a lie\"",
+     "url": "https://www.cbsnews.com/news/iran-denies-sending-weapons-cuba/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "\"Cyber winter\" is here, experts warn, as AI attacks surge worldwide",
+   "summary": "Cybersecurity experts say AI has \"democratized\" hacking by driving down the cost and expertise required to carry out attacks. We're already paying the price.",
+   "category": "World",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "\"Cyber winter\" is here, experts warn, as AI attacks surge worldwide",
+     "url": "https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
    "title": "Journalist shot dead while eating outside his home with family",
    "summary": "Joel Vega, a 37-year-old lawyer by training, died in a hospital after being attacked at his residence, police said.",
    "category": "Health",
@@ -2081,9 +2354,9 @@
    ]
   },
   {
-   "title": "Postponed Rose Parade will take place Saturday, officials say",
-   "summary": "\"On Saturday, January 2nd at 8 a.m., we will welcome the world to Pasadena and welcome Pasadena to the world,\" Terry Madigan, Tournament of Roses President, said.",
-   "category": "General",
+   "title": "Millions under extreme flood and mudslide threats amid West Coast storm",
+   "summary": "Days of rain across southern California have left the ground saturated.",
+   "category": "Economy",
    "leans": [
     -1
    ],
@@ -2097,11 +2370,11 @@
    "blindspot": null,
    "sources": [
     {
-     "name": "CBS News",
+     "name": "ABC News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Postponed Rose Parade will take place Saturday, officials say",
-     "url": "https://www.cbsnews.com/news/postponed-rose-parade-saturday-jan-2-tournament-of-roses/"
+     "title": "Millions under extreme flood and mudslide threats amid West Coast storm",
+     "url": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613"
     }
    ],
    "factchecks": [],
@@ -2288,8 +2561,8 @@
    ]
   },
   {
-   "title": "The nation’s cartoonists on the week in politics",
-   "summary": "Every week political cartoonists throughout the country and across the political spectrum apply their ink-stained skills to capture the foibles, memes, hypocrisies and other head-slapping events in the world of politics. The fruits of these labors are hundreds of cartoons that en",
+   "title": "Macron says 'history will judge' his 10 years as president in last New Year's Eve address",
+   "summary": "French President Emmanuel Macron said on Thursday that \"history will judge\" his 10 years in office and that it was \"the greatest honor\" of his life to serve France as he delivered his last New Year's Eve address to the nation as president.",
    "category": "General",
    "leans": [
     -1
@@ -2304,200 +2577,11 @@
    "blindspot": null,
    "sources": [
     {
-     "name": "Politico",
+     "name": "PBS NewsHour",
      "lean": -1,
      "label": "Lean Left",
-     "title": "The nation’s cartoonists on the week in politics",
-     "url": "https://www.politico.com/gallery/2027/01/01/the-nations-cartoonists-on-the-week-in-politics-01231920"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
-   "summary": "New POLITICO Poll results reveal a challenge for Democratic presidential candidates seeking to stand out in a crowded primary without alienating large swaths of the primary electorate.",
-   "category": "Politics",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Politico",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
-     "url": "https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Ro Khanna and Andy Beshear plan to announce presidential runs in January",
-   "summary": "The moves would be the first serious steps in a potentially crowded 2028 Democratic primary.",
-   "category": "Politics",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Politico",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Ro Khanna and Andy Beshear plan to announce presidential runs in January",
-     "url": "https://www.politico.com/news/2026/12/30/ro-khanna-andy-beshear-2028-january-launch-01231234"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "‘A very large wager’: Rubio places a political bet on Cuba",
-   "summary": "His allies say it will strengthen his standing should he run for president in 2028. But the fallout Rubio will have to navigate has already started to take focus.",
-   "category": "Economy",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Politico",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "‘A very large wager’: Rubio places a political bet on Cuba",
-     "url": "https://www.politico.com/news/2026/12/28/rubio-cuba-strikes-2028-presidential-race-01228963"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Meet the 2028 holiday power brokers",
-   "summary": "Meet the 2028 holiday power brokers lead image",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Politico",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Meet the 2028 holiday power brokers",
-     "url": "https://www.politico.com/video/2026/12/28/meet-the-2028-holiday-power-brokers-2262222"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Forget the donor calls. The big 2028 conversations are happening at home.",
-   "summary": "The holidays mark a key window for these family members to make their closing arguments.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Politico",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Forget the donor calls. The big 2028 conversations are happening at home.",
-     "url": "https://www.politico.com/news/2026/12/25/holiday-power-players-2028-presidential-race-01221079"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Poll: Americans are all over the place on who should run in 2028",
-   "summary": "JD Vance and Kamala Harris top their fields, a new POLITICO Poll shows. But splits emerge based on whether voters prioritize winning — or an ideological purity test.",
-   "category": "Politics",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Politico",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Poll: Americans are all over the place on who should run in 2028",
-     "url": "https://www.politico.com/news/2026/12/24/poll-voter-splits-2028-electability-ideology-01227066"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "‘Lawfare’ is coming",
-   "summary": "‘Lawfare’ is coming lead image",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "Politico",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "‘Lawfare’ is coming",
-     "url": "https://www.politico.com/video/2026/12/23/lawfare-is-coming-2261005"
+     "title": "Macron says 'history will judge' his 10 years as president in last New Year's Eve address",
+     "url": "https://www.pbs.org/newshour/world/macron-says-history-will-judge-his-10-years-as-president-in-last-new-years-eve-address"
     }
    ],
    "factchecks": [],
@@ -2506,116 +2590,39 @@
  ],
  "blindspots": [
   {
-   "title": "How to live a more analog life in 2027",
-   "summary": "Late December is generally overwhelming. “What a year!” someone will say to you, drink in hand, at the company holiday party. When you look at your phone, your feeds are littered with superlative-filled headlines on retrospectives and roundups. “That happened this year?” you find",
+   "title": "Ex-FBI Agent Who Protected Whitey Bulger Dies at 86",
+   "summary": "John Connolly Jr., the former FBI agent who was convicted of tipping off James \"Whitey\" Bulger - the murderous Boston gangster who evaded authorities for nearly two decades - has died. He was 86. Connolly died of cancer Wednesday...",
    "category": "General",
    "leans": [
-    -2,
-    -1
+    1,
+    2
    ],
    "span": 1,
    "n_sources": 2,
    "balance": {
-    "l": 2,
+    "l": 0,
     "c": 0,
-    "r": 0
+    "r": 2
    },
-   "blindspot": "right",
+   "blindspot": "left",
    "sources": [
     {
-     "name": "Vox",
-     "lean": -2,
-     "label": "Left",
-     "title": "How to live a more analog life in 2027",
-     "url": "https://www.vox.com/advice/515464/screen-time-digital-detox-tips"
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "John Connolly Jr., the ex-FBI agent convicted of tipping off 'Whitey' Bulger, dies",
+     "url": "https://www.washingtontimes.com/news/2026/dec/31/ex-fbi-agent-convicted-tipping-whitey-bulger-john-connolly-jr-dies/"
     },
     {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Breaking down the new laws in 2027 that will impact daily life",
-     "url": "https://www.cbsnews.com/video/breaking-down-new-2027-laws-that-will-impact-daily-life/"
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "Ex-FBI Agent Who Protected Whitey Bulger Dies at 86",
+     "url": "https://www.newsmax.com/newsfront/john-connolly-fbi-whitey-bulger/2027/01/01/id/1281334"
     }
    ],
    "factchecks": [],
    "videos": []
-  },
-  {
-   "title": "California high court rejects governor's request to commute hundreds of death row sentences",
-   "summary": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president.",
-   "category": "Politics",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 2,
-   "balance": {
-    "l": 2,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": "right",
-   "sources": [
-    {
-     "name": "NPR",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "California high court rejects governor's request to commute hundreds of death row sentences",
-     "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences"
-    },
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "California high court rejects Newsom's request on death row commutations",
-     "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Monster storm hits West Coast",
-   "summary": "A deluge of pounding rain is now slamming Southern California with treacherous travel conditions and flash flood concerns across the region. NBC News’ Steve Patterson reports.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 2,
-   "balance": {
-    "l": 2,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": "right",
-   "sources": [
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Monster storm hits West Coast",
-     "url": "https://www.nbcnews.com/nightly-news/video/monster-storm-hits-west-coast-276160069799"
-    },
-    {
-     "name": "ABC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Millions under extreme flood and mudslide threats amid West Coast storm",
-     "url": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613"
-    }
-   ],
-   "factchecks": [],
-   "videos": [
-    {
-     "videoId": "fR304aNC8XU",
-     "title": "Monster storm hits West Coast",
-     "thumb": "https://i.ytimg.com/vi/fR304aNC8XU/hqdefault.jpg",
-     "channel": "NBC News",
-     "lean": -1,
-     "label": "Lean Left"
-    }
-   ]
   },
   {
    "title": "Best Of 2026: Nextdoor Kicked Me Off Its Platform For Telling People About A Murder",
