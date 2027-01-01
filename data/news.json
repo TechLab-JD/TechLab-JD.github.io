@@ -1,7 +1,14 @@
 {
- "generated": "2027-01-01T16:05:20Z",
- "generated_human": "Jan 01, 2027 · 16:05 UTC",
+ "generated": "2027-01-01T17:00:37Z",
+ "generated_human": "Jan 01, 2027 · 17:00 UTC",
  "sources": [
+  {
+   "name": "NPR",
+   "lean": -1,
+   "label": "Lean Left",
+   "fact": "High",
+   "count": 10
+  },
   {
    "name": "The Guardian",
    "lean": -1,
@@ -115,10 +122,24 @@
    "count": 12
   },
   {
+   "name": "The Christian Science Monitor",
+   "lean": 0,
+   "label": "Center",
+   "fact": "High",
+   "count": 10
+  },
+  {
    "name": "Newsweek",
    "lean": 0,
    "label": "Center",
    "fact": "Mixed",
+   "count": 12
+  },
+  {
+   "name": "Reason",
+   "lean": 1,
+   "label": "Lean Right",
+   "fact": "Mostly",
    "count": 12
   },
   {
@@ -143,7 +164,28 @@
    "count": 12
   },
   {
+   "name": "Washington Times",
+   "lean": 1,
+   "label": "Lean Right",
+   "fact": "Mostly",
+   "count": 12
+  },
+  {
    "name": "Fox News",
+   "lean": 2,
+   "label": "Right",
+   "fact": "Mixed",
+   "count": 12
+  },
+  {
+   "name": "The Daily Wire",
+   "lean": 2,
+   "label": "Right",
+   "fact": "Mixed",
+   "count": 12
+  },
+  {
+   "name": "The Federalist",
    "lean": 2,
    "label": "Right",
    "fact": "Mixed",
@@ -164,32 +206,36 @@
    "count": 12
   }
  ],
- "n_articles": 268,
+ "n_articles": 337,
  "n_videos": 140,
  "trending": [
   {
    "term": "trump",
-   "n": 22
+   "n": 26
   },
   {
    "term": "cuba",
-   "n": 21
-  },
-  {
-   "term": "2027",
-   "n": 12
+   "n": 23
   },
   {
    "term": "2026",
-   "n": 11
+   "n": 17
+  },
+  {
+   "term": "2027",
+   "n": 15
   },
   {
    "term": "china",
-   "n": 11
+   "n": 13
   },
   {
    "term": "strikes",
-   "n": 10
+   "n": 11
+  },
+  {
+   "term": "california",
+   "n": 9
   },
   {
    "term": "russia",
@@ -200,44 +246,144 @@
    "n": 7
   },
   {
-   "term": "take",
-   "n": 6
-  },
-  {
-   "term": "message",
-   "n": 5
-  },
-  {
-   "term": "raises",
-   "n": 5
-  },
-  {
-   "term": "tariffs",
-   "n": 5
-  },
-  {
-   "term": "auto",
-   "n": 5
-  },
-  {
-   "term": "americans",
-   "n": 5
+   "term": "world",
+   "n": 7
   },
   {
    "term": "house",
-   "n": 5
+   "n": 7
   },
   {
-   "term": "california",
-   "n": 5
+   "term": "people",
+   "n": 7
+  },
+  {
+   "term": "pope",
+   "n": 6
+  },
+  {
+   "term": "power",
+   "n": 6
+  },
+  {
+   "term": "tariffs",
+   "n": 6
+  },
+  {
+   "term": "raises",
+   "n": 6
   }
  ],
  "videos": [
+  {
+   "videoId": "lMXThnFHZCw",
+   "title": "Tips for nursing a New Year's hangover, setting healthy goals for 2027",
+   "thumb": "https://i.ytimg.com/vi/lMXThnFHZCw/hqdefault.jpg",
+   "channel": "ABC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "zUIwFHoFd3M",
+   "title": "LIVE: New Year’s Day 2027 parade in London",
+   "thumb": "https://i.ytimg.com/vi/zUIwFHoFd3M/hqdefault.jpg",
+   "channel": "AP",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "ZOD8_py_jIk",
+   "title": "2 teens arrested after Dallas officer 'ambushed'",
+   "thumb": "https://i.ytimg.com/vi/ZOD8_py_jIk/hqdefault.jpg",
+   "channel": "ABC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "NfsfSwG8H9I",
+   "title": "New Year's Eve ball drop in Times Square and the day's top news",
+   "thumb": "https://i.ytimg.com/vi/NfsfSwG8H9I/hqdefault.jpg",
+   "channel": "CBS News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "kkmOMu4EJG4",
+   "title": "These are five things you can do to save money on your bills",
+   "thumb": "https://i.ytimg.com/vi/kkmOMu4EJG4/hqdefault.jpg",
+   "channel": "Sky News",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "_08AzxNj9us",
+   "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him. #GTA6 #BoobieIke #BBCNews",
+   "thumb": "https://i.ytimg.com/vi/_08AzxNj9us/hqdefault.jpg",
+   "channel": "BBC News",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "pLWoeHD_4eo",
+   "title": "Chinese astronauts ring in 2027 from orbit | AJ #shorts",
+   "thumb": "https://i.ytimg.com/vi/pLWoeHD_4eo/hqdefault.jpg",
+   "channel": "Al Jazeera",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "yOfauxZ1K5A",
+   "title": "Zelenskyy details a possible military equipment deal with the US in New Year's address",
+   "thumb": "https://i.ytimg.com/vi/yOfauxZ1K5A/hqdefault.jpg",
+   "channel": "AP",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "svdJ2mc33JM",
+   "title": "Body camera footage released in case of allegedly ambushed Texas police officer",
+   "thumb": "https://i.ytimg.com/vi/svdJ2mc33JM/hqdefault.jpg",
+   "channel": "ABC News",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "lu30M-RG148",
+   "title": "Trump: No ‘imminent’ plans to strike Iran, but ‘they’re misbehaving’",
+   "thumb": "https://i.ytimg.com/vi/lu30M-RG148/hqdefault.jpg",
+   "channel": "CNN",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "RwP8V94hl1w",
+   "title": "Israeli strikes across Gaza kill at least 16 Palestinians and injure several others",
+   "thumb": "https://i.ytimg.com/vi/RwP8V94hl1w/hqdefault.jpg",
+   "channel": "Al Jazeera",
+   "lean": 0,
+   "label": "Center"
+  },
+  {
+   "videoId": "tlVHB1LPRxQ",
+   "title": "Israeli strikes kill at least 15 Palestinians in Gaza, rescuers say | BBC News",
+   "thumb": "https://i.ytimg.com/vi/tlVHB1LPRxQ/hqdefault.jpg",
+   "channel": "BBC News",
+   "lean": 0,
+   "label": "Center"
+  },
   {
    "videoId": "K4udL4_5xIo",
    "title": "80-year-old rescued from floodwaters in California",
    "thumb": "https://i.ytimg.com/vi/K4udL4_5xIo/hqdefault.jpg",
    "channel": "CNN",
+   "lean": -1,
+   "label": "Lean Left"
+  },
+  {
+   "videoId": "S5Awx4Ads9E",
+   "title": "Good Morning America: News to start your day | January 1",
+   "thumb": "https://i.ytimg.com/vi/S5Awx4Ads9E/hqdefault.jpg",
+   "channel": "ABC News",
    "lean": -1,
    "label": "Lean Left"
   },
@@ -256,110 +402,6 @@
    "channel": "Al Jazeera",
    "lean": 0,
    "label": "Center"
-  },
-  {
-   "videoId": "Csf_xOmMFjE",
-   "title": "Newsom’s death row plan BLOCKED by CA Supreme Court",
-   "thumb": "https://i.ytimg.com/vi/Csf_xOmMFjE/hqdefault.jpg",
-   "channel": "Fox News",
-   "lean": 2,
-   "label": "Right"
-  },
-  {
-   "videoId": "UNon02NFSDU",
-   "title": "North Koreans welcome the new year in Pyongyang",
-   "thumb": "https://i.ytimg.com/vi/UNon02NFSDU/hqdefault.jpg",
-   "channel": "AP",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "w4l9UzpOxMo",
-   "title": "UK zero-hours contract reforms aim to give workers greater financial security",
-   "thumb": "https://i.ytimg.com/vi/w4l9UzpOxMo/hqdefault.jpg",
-   "channel": "Al Jazeera",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "JESeBmTINdg",
-   "title": "The world in 2027: Wars, elections, and shifting global power | DW News",
-   "thumb": "https://i.ytimg.com/vi/JESeBmTINdg/hqdefault.jpg",
-   "channel": "DW News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "Z9U5mmGiROk",
-   "title": "Iran 'ready for war' as President Trump considers potential new strikes",
-   "thumb": "https://i.ytimg.com/vi/Z9U5mmGiROk/hqdefault.jpg",
-   "channel": "ABC News",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "vLU5PwUtfE0",
-   "title": "Torrential rains cause flooding in California",
-   "thumb": "https://i.ytimg.com/vi/vLU5PwUtfE0/hqdefault.jpg",
-   "channel": "PBS NewsHour",
-   "lean": -1,
-   "label": "Lean Left"
-  },
-  {
-   "videoId": "VG0fPhZuO0w",
-   "title": "Canada tariffs, British tobacco ban and AI hacks  | Reuters World News",
-   "thumb": "https://i.ytimg.com/vi/VG0fPhZuO0w/hqdefault.jpg",
-   "channel": "Reuters",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "aX6MCcu-WoE",
-   "title": "Storm Eric brings snow and strong wind warnings to parts of UK | BBC News",
-   "thumb": "https://i.ytimg.com/vi/aX6MCcu-WoE/hqdefault.jpg",
-   "channel": "BBC News",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "yCcH450aN8s",
-   "title": "Looming famine in South Sudan: UN warns of potential famine in the coming months",
-   "thumb": "https://i.ytimg.com/vi/yCcH450aN8s/hqdefault.jpg",
-   "channel": "Al Jazeera",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "eVYHVgqdLag",
-   "title": "LIVE: London hosts New Year’s Day parade",
-   "thumb": "https://i.ytimg.com/vi/eVYHVgqdLag/hqdefault.jpg",
-   "channel": "Reuters",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "9iN9-nj79hY",
-   "title": "DHS touts ‘historic’ 2026 crackdown numbers",
-   "thumb": "https://i.ytimg.com/vi/9iN9-nj79hY/hqdefault.jpg",
-   "channel": "Fox News",
-   "lean": 2,
-   "label": "Right"
-  },
-  {
-   "videoId": "WWKKVbAfqEE",
-   "title": "Taiwan’s Lai urges stronger defenses and warns against force and coercion in New Year’s address",
-   "thumb": "https://i.ytimg.com/vi/WWKKVbAfqEE/hqdefault.jpg",
-   "channel": "AP",
-   "lean": 0,
-   "label": "Center"
-  },
-  {
-   "videoId": "Y6atSLRHNmE",
-   "title": "Body camera footage released in case of allegedly ambushed TX police officer",
-   "thumb": "https://i.ytimg.com/vi/Y6atSLRHNmE/hqdefault.jpg",
-   "channel": "ABC News",
-   "lean": -1,
-   "label": "Lean Left"
   }
  ],
  "stories": [
@@ -375,10 +417,10 @@
     2
    ],
    "span": 4,
-   "n_sources": 19,
+   "n_sources": 20,
    "balance": {
-    "l": 9,
-    "c": 5,
+    "l": 11,
+    "c": 4,
     "r": 5
    },
    "blindspot": null,
@@ -412,6 +454,20 @@
      "url": "https://www.motherjones.com/politics/2026/12/americans-oppose-trumps-cuba-strikes-2-to-1/"
     },
     {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+     "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027"
+    },
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Federal panel approves Trump's D.C. golf course plans and advances other pet projects",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval"
+    },
+    {
      "name": "The Guardian",
      "lean": -1,
      "label": "Lean Left",
@@ -436,8 +492,29 @@
      "name": "NBC News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
-     "url": "https://www.nbcnews.com/news/us-news/iran-cuba-trump-expanded-us-military-interventions-2026-rcna617035"
+     "title": "Trump officials say China, possibly Russia are helping Cuba with drones",
+     "url": "https://www.nbcnews.com/politics/white-house/trump-officials-say-china-possibly-russia-are-helping-cuba-drones-rcna617352"
+    },
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump-aligned panel approves his D.C. golf course renovation plan",
+     "url": "https://www.nbcnews.com/politics/trump-administration/national-capital-planning-commission-east-potomac-park-golf-course-rcna617050"
+    },
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "U.S. intel officials reveal details about Cuba drone program",
+     "url": "https://www.cbsnews.com/news/intelligence-officials-declassify-cuba-drone-program-details-congress/"
+    },
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike",
+     "url": "https://www.pbs.org/newshour/politics/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike"
     },
     {
      "name": "PBS NewsHour",
@@ -559,18 +636,11 @@
      "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
     },
     {
-     "name": "Newsweek",
-     "lean": 0,
-     "label": "Center",
-     "title": "Map Shows Cuba's Allies As Regime Braces For Further Strikes",
-     "url": "https://www.newsweek.com/map-shows-cubas-allies-as-regime-braces-for-further-strikes-12908187"
-    },
-    {
      "name": "New York Post",
      "lean": 1,
      "label": "Lean Right",
-     "title": "Cuba ramped up drone program after US captured Maduro, rely on China for parts: intel report",
-     "url": "https://nypost.com/2027/01/01/us-news/cuba-ramped-up-drone-program-after-us-captured-maduro-rely-on-china-for-parts-intel-report/"
+     "title": "Trump’s shameful attack on Cuba: Letters to the Editor — Jan. 2, 2026",
+     "url": "https://nypost.com/2027/01/01/opinion/trumps-shameful-attack-on-cuba-letters/"
     },
     {
      "name": "Washington Examiner",
@@ -580,11 +650,11 @@
      "url": "https://www.washingtonexaminer.com/news/white-house/4849611/trump-no-imminent-strikes-planned-misbehaving-iran/"
     },
     {
-     "name": "National Review",
+     "name": "Washington Times",
      "lean": 1,
      "label": "Lean Right",
-     "title": "How Trump’s Interventions Are Worse Than Iraq",
-     "url": "https://www.nationalreview.com/article/how-trump-s-interventions-are-worse-than-iraq"
+     "title": "Trump says he expects Castros to leave Cuba as Havana signals openness to 'responsible dialogue'",
+     "url": "https://www.washingtontimes.com/news/2027/jan/1/trump-says-expects-castros-leave-cuba-havana-signals-openness/"
     },
     {
      "name": "Fox News",
@@ -620,6 +690,14 @@
    ],
    "videos": [
     {
+     "videoId": "lu30M-RG148",
+     "title": "Trump: No ‘imminent’ plans to strike Iran, but ‘they’re misbehaving’",
+     "thumb": "https://i.ytimg.com/vi/lu30M-RG148/hqdefault.jpg",
+     "channel": "CNN",
+     "lean": -1,
+     "label": "Lean Left"
+    },
+    {
      "videoId": "6zmEcM13P1M",
      "title": "Raúl Castro says Cuba will 'overcome obstacles' in first comments since US strike | BBC News",
      "thumb": "https://i.ytimg.com/vi/6zmEcM13P1M/hqdefault.jpg",
@@ -628,196 +706,14 @@
      "label": "Center"
     },
     {
-     "videoId": "Z9U5mmGiROk",
-     "title": "Iran 'ready for war' as President Trump considers potential new strikes",
-     "thumb": "https://i.ytimg.com/vi/Z9U5mmGiROk/hqdefault.jpg",
-     "channel": "ABC News",
-     "lean": -1,
-     "label": "Lean Left"
-    },
-    {
-     "videoId": "TIkvvrRjcbs",
-     "title": "'REALLY MISBEHAVING': Trump leaves door OPEN for Iran strikes",
-     "thumb": "https://i.ytimg.com/vi/TIkvvrRjcbs/hqdefault.jpg",
-     "channel": "Fox News",
-     "lean": 2,
-     "label": "Right"
-    }
-   ]
-  },
-  {
-   "title": "London offers ‘message of togetherness’ as world welcomes in new year",
-   "summary": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor, Sadiq Khan, in an ap",
-   "category": "World",
-   "leans": [
-    -1,
-    0,
-    2
-   ],
-   "span": 3,
-   "n_sources": 5,
-   "balance": {
-    "l": 3,
-    "c": 1,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "London offers ‘message of togetherness’ as world welcomes in new year",
-     "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks"
-    },
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Pope in New Year's message condemns recent slaughter of Christians",
-     "url": "https://www.cbsnews.com/news/pope-new-years-message-condemns-slaughter-christians/"
-    },
-    {
-     "name": "ABC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Pope in New Year's message urges peace for world dominated by 'worship of power'",
-     "url": "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418"
-    },
-    {
-     "name": "Al Jazeera",
-     "lean": 0,
-     "label": "Center",
-     "title": "Pope Leo warns against ‘worship of power’ in New Year address",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss"
-    },
-    {
-     "name": "Newsmax",
-     "lean": 2,
-     "label": "Right",
-     "title": "Pope Warns Against 'Worship of Power' in New Year Homily",
-     "url": "https://www.newsmax.com/newsfront/pope-leo-vatican-new-years-day/2027/01/01/id/1281332"
-    }
-   ],
-   "factchecks": [],
-   "videos": [
-    {
-     "videoId": "1TtFupDzN54",
-     "title": "Pope Leo warns against ‘worship of power’ in New Year address | AJ #shorts",
-     "thumb": "https://i.ytimg.com/vi/1TtFupDzN54/hqdefault.jpg",
-     "channel": "Al Jazeera",
-     "lean": 0,
-     "label": "Center"
-    },
-    {
-     "videoId": "WWKKVbAfqEE",
-     "title": "Taiwan’s Lai urges stronger defenses and warns against force and coercion in New Year’s address",
-     "thumb": "https://i.ytimg.com/vi/WWKKVbAfqEE/hqdefault.jpg",
-     "channel": "AP",
-     "lean": 0,
-     "label": "Center"
-    }
-   ]
-  },
-  {
-   "title": "Russia, Ukraine Accuse Each Other of Thousands of New Year Truce Violations",
-   "summary": "Ukraine and Russia accused each other on Friday of violating a New Year's truce thousands of times with drone attacks ‌and shelling, though there were no reports of major airstrikes. Both ​said they were strictly observing the two-day ceasefire...",
-   "category": "World",
-   "leans": [
-    -1,
-    0,
-    2
-   ],
-   "span": 3,
-   "n_sources": 4,
-   "balance": {
-    "l": 2,
-    "c": 1,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Ukraine accuses Russia of killing 6 people during New Year truce",
-     "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/"
-    },
-    {
-     "name": "PBS NewsHour",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
-     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners"
-    },
-    {
-     "name": "BBC News",
-     "lean": 0,
-     "label": "Center",
-     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Newsmax",
-     "lean": 2,
-     "label": "Right",
-     "title": "Russia, Ukraine Accuse Each Other of Thousands of New Year Truce Violations",
-     "url": "https://www.newsmax.com/newsfront/russia-ukraine-war/2027/01/01/id/1281329"
-    }
-   ],
-   "factchecks": [
-    {
-     "org": "Full Fact",
-     "title": "No, Bill Gates hasn’t warned people to enjoy their last Christmas in a now-deleted blog post",
-     "link": "https://fullfact.org/culture-and-society/bill-gates-hasnt-warned-enjoy-your-last-christmas/"
-    }
-   ],
-   "videos": [
-    {
-     "videoId": "4F45kq9tTqI",
-     "title": "Russia strikes Ukraine after prisoner swap despite 2-day ceasefire",
-     "thumb": "https://i.ytimg.com/vi/4F45kq9tTqI/hqdefault.jpg",
+     "videoId": "pIt1sBJV8eo",
+     "title": "CIA assessment casts doubt on Trump's \"direct threat\" claim about Cuban drones, officials say",
+     "thumb": "https://i.ytimg.com/vi/pIt1sBJV8eo/hqdefault.jpg",
      "channel": "CBS News",
      "lean": -1,
      "label": "Lean Left"
     }
    ]
-  },
-  {
-   "title": "Planning Panel Approves Trump's DC Golf Course Plan",
-   "summary": "The National Capital Planning Commission on Thursday approved plans backed by President Donald Trump to redevelop the golf courses at a historic public park into a championship-level golf course, despite substantial public opposition expressed during the meeting.The 7-4...",
-   "category": "Politics",
-   "leans": [
-    -1,
-    2
-   ],
-   "span": 3,
-   "n_sources": 2,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 1
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Trump-aligned panel approves his D.C. golf course renovation plan",
-     "url": "https://www.nbcnews.com/politics/trump-administration/national-capital-planning-commission-east-potomac-park-golf-course-rcna617050"
-    },
-    {
-     "name": "Newsmax",
-     "lean": 2,
-     "label": "Right",
-     "title": "Planning Panel Approves Trump's DC Golf Course Plan",
-     "url": "https://www.newsmax.com/newsfront/trump-golf-washington/2027/01/01/id/1281328"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
   },
   {
    "title": "A Look Back at the News Stories That Defined 2026",
@@ -826,14 +722,16 @@
    "leans": [
     -2,
     -1,
-    0
+    0,
+    1,
+    2
    ],
-   "span": 2,
-   "n_sources": 7,
+   "span": 4,
+   "n_sources": 10,
    "balance": {
     "l": 6,
-    "c": 1,
-    "r": 0
+    "c": 2,
+    "r": 2
    },
    "blindspot": null,
    "sources": [
@@ -857,6 +755,13 @@
      "label": "Lean Left",
      "title": "Alysa Liu, the Knicks and a fight at the White House headline 2026’s defining sports moments",
      "url": "https://www.nbcnews.com/sports/olympics/alysa-liu-new-york-knicks-ufc-olympics-sports-2026-rcna615263"
+    },
+    {
+     "name": "NBC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "What the world watched, celebrated and mourned in 2026",
+     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/year-in-culture-2026-top-moments-rcna611380"
     },
     {
      "name": "NBC News",
@@ -906,6 +811,34 @@
      "label": "Center",
      "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
      "url": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html"
+    },
+    {
+     "name": "The Christian Science Monitor",
+     "lean": 0,
+     "label": "Center",
+     "title": "In 2026, covering the forces driving world news",
+     "url": "https://www.csmonitor.com/World/2026/1228/international-news-coverage-2026-reporters?icid=rss"
+    },
+    {
+     "name": "The Christian Science Monitor",
+     "lean": 0,
+     "label": "Center",
+     "title": "Our World: The week of Dec. 28, 2026",
+     "url": "https://www.csmonitor.com/World/2026/1228/south-korea-gambia-russia-britain?icid=rss"
+    },
+    {
+     "name": "Reason",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "The 2026 Year End Report",
+     "url": "https://reason.com/volokh/2026/12/31/the-2026-year-end-report/"
+    },
+    {
+     "name": "The Federalist",
+     "lean": 2,
+     "label": "Right",
+     "title": "The Federalist Staff’s 2026 Winners And Losers Of The Year",
+     "url": "https://thefederalist.com/2026/12/30/the-federalist-staffs-2026-winners-and-losers-of-the-year/?utm_source=rss&utm_medium=rss&utm_campaign=the-federalist-staffs-2026-winners-and-losers-of-the-year"
     }
    ],
    "factchecks": [],
@@ -917,16 +850,397 @@
      "channel": "CBS News",
      "lean": -1,
      "label": "Lean Left"
-    },
-    {
-     "videoId": "rUknNKg8M5M",
-     "title": "News of the day & New Year's Eve around the world 2027",
-     "thumb": "https://i.ytimg.com/vi/rUknNKg8M5M/hqdefault.jpg",
-     "channel": "ABC News",
-     "lean": -1,
-     "label": "Lean Left"
     }
    ]
+  },
+  {
+   "title": "London offers ‘message of togetherness’ as world welcomes in new year",
+   "summary": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor, Sadiq Khan, in an ap",
+   "category": "World",
+   "leans": [
+    -1,
+    1,
+    2
+   ],
+   "span": 3,
+   "n_sources": 7,
+   "balance": {
+    "l": 4,
+    "c": 0,
+    "r": 3
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+     "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message"
+    },
+    {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "London offers ‘message of togetherness’ as world welcomes in new year",
+     "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks"
+    },
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Pope in New Year's message condemns recent slaughter of Christians",
+     "url": "https://www.cbsnews.com/news/pope-new-years-message-condemns-slaughter-christians/"
+    },
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Pope in New Year's message urges peace for world dominated by 'worship of power'",
+     "url": "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Pope in New Year's message urges peace and salvation for world dominated by 'worship of power'",
+     "url": "https://www.washingtontimes.com/news/2027/jan/1/pope-leos-new-years-message-urges-peace-world-dominated-worship-power/"
+    },
+    {
+     "name": "Fox News",
+     "lean": 2,
+     "label": "Right",
+     "title": "Pope Leo expresses 'deep sorrow' at kidnapping, slaughter of Christians in Mozambique",
+     "url": "https://www.foxnews.com/world/pope-leo-expresses-deep-sorrow-kidnapping-slaughter-christians-mozambique"
+    },
+    {
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "Pope Leo Urges Mozambique to Protect Christians After Deadly Attacks",
+     "url": "https://www.newsmax.com/newsfront/pope-leo-mozambique-christians/2027/01/01/id/1281343"
+    },
+    {
+     "name": "Newsmax",
+     "lean": 2,
+     "label": "Right",
+     "title": "Pope Warns Against 'Worship of Power' in New Year Homily",
+     "url": "https://www.newsmax.com/newsfront/pope-leo-vatican-new-years-day/2027/01/01/id/1281332"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Predictions for 2027: AI, presidential race, Trump and Iran",
+   "summary": "In a special New Year's Day edition of “Whole Hog Politics,” The Hill’s senior vice president of editorial content, Bill Sammon, and political editor, Chris Stirewalt, share their predictions for 2027 — including on potential disruptions from artificial intelligence, a government",
+   "category": "World",
+   "leans": [
+    -1,
+    0,
+    2
+   ],
+   "span": 3,
+   "n_sources": 5,
+   "balance": {
+    "l": 3,
+    "c": 1,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "WATCH:  Astrology predictions: What does 2027 have in store for you?",
+     "url": "https://abcnews.com/video/139286161/"
+    },
+    {
+     "name": "The Atlantic",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Eight Big Predictions for Tech in 2027",
+     "url": "https://www.theatlantic.com/podcasts/2027/01/galaxy-brain-eight-big-predictions-tech-2027/689898/?utm_source=feed"
+    },
+    {
+     "name": "Time",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Five Predictions for a Pivotal Year in AI",
+     "url": "https://time.com/article/2026/12/30/ai-predictions-2027/"
+    },
+    {
+     "name": "The Hill",
+     "lean": 0,
+     "label": "Center",
+     "title": "Predictions for 2027: AI, presidential race, Trump and Iran",
+     "url": "https://thehill.com/newsletters/whole-hog-politics/whole-hog-politics-live-briefing/6296416-2027-predictions-ai-trump-iran-2028-presidential-election-discussion/"
+    },
+    {
+     "name": "Fox News",
+     "lean": 2,
+     "label": "Right",
+     "title": "Five bold predictions for 2027, from Bill Belichick coaching the Cowboys to an alien betting scandal",
+     "url": "https://www.foxnews.com/outkick-sports/five-bold-predictions-2027-bill-belichick-coaching-cowboys-alien-betting-scandal"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Top 5 Capitol Hill immigration blowups of 2026: From Republican infighting to sanctuary city clashes",
+   "summary": "Markwayne Mullin and Rand Paul clashed at his DHS confirmation hearing, as Paul questioned the Oklahoma senator's fitness to lead over 250,000 employees.",
+   "category": "World",
+   "leans": [
+    -1,
+    2
+   ],
+   "span": 3,
+   "n_sources": 2,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Atlantic",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "The ‘TMZ Question’ Is Taking Over Capitol Hill",
+     "url": "https://www.theatlantic.com/politics/2027/01/tmz-dc-washington-pop-politics/689939/?utm_source=feed"
+    },
+    {
+     "name": "Fox News",
+     "lean": 2,
+     "label": "Right",
+     "title": "Top 5 Capitol Hill immigration blowups of 2026: From Republican infighting to sanctuary city clashes",
+     "url": "https://www.foxnews.com/politics/top-5-capitol-hill-immigration-blowups-2026-republican-infighting-sanctuary-city-clashes"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade ",
+   "category": "World",
+   "leans": [
+    -1,
+    0,
+    1
+   ],
+   "span": 2,
+   "n_sources": 6,
+   "balance": {
+    "l": 2,
+    "c": 3,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+     "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+    },
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+     "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
+    },
+    {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "CNBC",
+     "lean": 0,
+     "label": "Center",
+     "title": "Trump hikes Canada auto tariffs to 35%",
+     "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "lean": 0,
+     "label": "Center",
+     "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+     "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss"
+    },
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Trump raises tariffs on Canadian cars to 35% — one day after signing ban on vehicles from China",
+     "url": "https://nypost.com/2027/01/01/business/trump-raises-tariffs-on-canadian-cars-to-35-one-day-after-signing-ban-on-vehicles-from-china/"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "sZHhZtsnobQ",
+     "title": "JUST IN: Trump raises tariffs on Canadian cars",
+     "thumb": "https://i.ytimg.com/vi/sZHhZtsnobQ/hqdefault.jpg",
+     "channel": "Fox News",
+     "lean": 2,
+     "label": "Right"
+    }
+   ]
+  },
+  {
+   "title": "A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 14",
+   "summary": "Israeli strikes killed more than a dozen people across Gaza on Friday, including seven members of the same family, health officials said. It was a stark beginning to the new year for Palestinians in the enclave and one of the deadliest days since Israel's new government was sworn",
+   "category": "World",
+   "leans": [
+    -1,
+    0,
+    1
+   ],
+   "span": 2,
+   "n_sources": 4,
+   "balance": {
+    "l": 1,
+    "c": 1,
+    "r": 2
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 14",
+     "url": "https://www.pbs.org/newshour/world/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14"
+    },
+    {
+     "name": "BBC News",
+     "lean": 0,
+     "label": "Center",
+     "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Israeli strikes kill 18 in Gaza — highest daily death toll under PM Eisenkot",
+     "url": "https://nypost.com/2027/01/01/world-news/israeli-strikes-kill-18-in-gaza-highest-daily-death-toll-under-pm-eisenkot/"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 14",
+     "url": "https://www.washingtontimes.com/news/2027/jan/1/israeli-strikes-kill-least-14-marking-stark-beginning-palestinians/"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "tlVHB1LPRxQ",
+     "title": "Israeli strikes kill at least 15 Palestinians in Gaza, rescuers say | BBC News",
+     "thumb": "https://i.ytimg.com/vi/tlVHB1LPRxQ/hqdefault.jpg",
+     "channel": "BBC News",
+     "lean": 0,
+     "label": "Center"
+    },
+    {
+     "videoId": "RwP8V94hl1w",
+     "title": "Israeli strikes across Gaza kill at least 16 Palestinians and injure several others",
+     "thumb": "https://i.ytimg.com/vi/RwP8V94hl1w/hqdefault.jpg",
+     "channel": "Al Jazeera",
+     "lean": 0,
+     "label": "Center"
+    }
+   ]
+  },
+  {
+   "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+   "summary": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president.",
+   "category": "Politics",
+   "leans": [
+    -1,
+    1
+   ],
+   "span": 2,
+   "n_sources": 2,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences"
+    },
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Gavin Newsom torches California Supreme Court chief justice after death row reprieve bid goes down in flames",
+     "url": "https://nypost.com/2027/01/01/us-news/gavin-newsom-responds-to-california-supreme-court-rejecting-death-row-move/"
+    }
+   ],
+   "factchecks": [],
+   "videos": [
+    {
+     "videoId": "Csf_xOmMFjE",
+     "title": "Newsom’s death row plan BLOCKED by CA Supreme Court",
+     "thumb": "https://i.ytimg.com/vi/Csf_xOmMFjE/hqdefault.jpg",
+     "channel": "Fox News",
+     "lean": 2,
+     "label": "Right"
+    }
+   ]
+  },
+  {
+   "title": "Is Virginia Required to Participate in Federal School-Choice Tax Credit Program?",
+   "summary": "Allowing Virginia families to obtain tax credits for education may be the right thing to do, but Virginia is not required to do it.",
+   "category": "Economy",
+   "leans": [
+    -1,
+    1
+   ],
+   "span": 2,
+   "n_sources": 2,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "ABC News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Millions of kids in these states won't receive Trump's school choice tax credit",
+     "url": "https://abcnews.com/Politics/millions-kids-left-trumps-school-choice-tax-credit/story?id=139269979"
+    },
+    {
+     "name": "Reason",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Is Virginia Required to Participate in Federal School-Choice Tax Credit Program?",
+     "url": "https://reason.com/volokh/2026/12/31/is-virginia-required-to-participate-in-federal-school-choice-tax-credit-program/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
   },
   {
    "title": "New York's AI Safety Law Takes Effect",
@@ -1043,87 +1357,29 @@
    ]
   },
   {
-   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-   "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade ",
-   "category": "World",
-   "leans": [
-    -1,
-    0
-   ],
-   "span": 1,
-   "n_sources": 5,
-   "balance": {
-    "l": 2,
-    "c": 3,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-     "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
-    },
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
-     "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
-    },
-    {
-     "name": "BBC News",
-     "lean": 0,
-     "label": "Center",
-     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "CNBC",
-     "lean": 0,
-     "label": "Center",
-     "title": "Trump hikes Canada auto tariffs to 35%",
-     "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "lean": 0,
-     "label": "Center",
-     "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
-     "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss"
-    }
-   ],
-   "factchecks": [],
-   "videos": [
-    {
-     "videoId": "sZHhZtsnobQ",
-     "title": "JUST IN: Trump raises tariffs on Canadian cars",
-     "thumb": "https://i.ytimg.com/vi/sZHhZtsnobQ/hqdefault.jpg",
-     "channel": "Fox News",
-     "lean": 2,
-     "label": "Right"
-    }
-   ]
-  },
-  {
-   "title": "WATCH:  NYPD's heightened plans to keep New Year's celebrations safe",
-   "summary": "Barricades are up and street closures are in place in Times Square and around New York City as police and officials prepare to keep celebrations safe for New Year's.",
+   "title": "The year ahead: What the world can expect in 2027",
+   "summary": "2026 began with a U.S. military operation in Venezuela. It closed with another one in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
    "category": "General",
    "leans": [
     -1,
     0
    ],
    "span": 1,
-   "n_sources": 4,
+   "n_sources": 6,
    "balance": {
-    "l": 3,
-    "c": 1,
+    "l": 4,
+    "c": 2,
     "r": 0
    },
    "blindspot": null,
    "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "The year ahead: What the world can expect in 2027",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027"
+    },
     {
      "name": "NBC News",
      "lean": -1,
@@ -1151,6 +1407,13 @@
      "label": "Center",
      "title": "In pictures: World rings in new year with spectacular celebrations",
      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "CNBC",
+     "lean": 0,
+     "label": "Center",
+     "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+     "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html"
     }
    ],
    "factchecks": [],
@@ -1172,19 +1435,19 @@
      "label": "Center"
     },
     {
-     "videoId": "rUknNKg8M5M",
-     "title": "News of the day & New Year's Eve around the world 2027",
-     "thumb": "https://i.ytimg.com/vi/rUknNKg8M5M/hqdefault.jpg",
-     "channel": "ABC News",
+     "videoId": "3SFnNL6SR-A",
+     "title": "Watch as the world rings in 2027",
+     "thumb": "https://i.ytimg.com/vi/3SFnNL6SR-A/hqdefault.jpg",
+     "channel": "CNN",
      "lean": -1,
      "label": "Lean Left"
     }
    ]
   },
   {
-   "title": "Predictions for 2027: AI, presidential race, Trump and Iran",
-   "summary": "In a special New Year's Day edition of “Whole Hog Politics,” The Hill’s senior vice president of editorial content, Bill Sammon, and political editor, Chris Stirewalt, share their predictions for 2027 — including potential disruptions from artificial intelligence, a government sh",
-   "category": "World",
+   "title": "Multiple people killed and injured by gunfire during New Year's celebrations",
+   "summary": "New Year's gunfire led to deaths and injuries across the nation early Friday, as multiple people, including an 8-year-old child in Texas and a woman in Nashville, were struck in random incidents or during gatherings to ring in 2027.",
+   "category": "General",
    "leans": [
     -1,
     0
@@ -1199,36 +1462,45 @@
    "blindspot": null,
    "sources": [
     {
-     "name": "ABC News",
+     "name": "CBS News",
      "lean": -1,
      "label": "Lean Left",
-     "title": "WATCH:  Astrology predictions: What does 2027 have in store for you?",
-     "url": "https://abcnews.com/video/139286161/"
+     "title": "Ukraine accuses Russia of killing 6 people during New Year truce",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/"
     },
     {
-     "name": "The Atlantic",
+     "name": "PBS NewsHour",
      "lean": -1,
      "label": "Lean Left",
-     "title": "Eight Big Predictions for Tech in 2027",
-     "url": "https://www.theatlantic.com/podcasts/2027/01/galaxy-brain-eight-big-predictions-tech-2027/689898/?utm_source=feed"
+     "title": "Multiple people killed and injured by gunfire during New Year's celebrations",
+     "url": "https://www.pbs.org/newshour/nation/multiple-people-killed-and-injured-by-gunfire-during-new-years-celebrations"
     },
     {
-     "name": "The Hill",
-     "lean": 0,
-     "label": "Center",
-     "title": "Predictions for 2027: AI, presidential race, Trump and Iran",
-     "url": "https://thehill.com/newsletters/whole-hog-politics/whole-hog-politics-live-briefing/6296416-2027-predictions-ai-trump-iran-2028-presidential-election-discussion/"
+     "name": "PBS NewsHour",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
+     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners"
     },
     {
-     "name": "The Hill",
+     "name": "BBC News",
      "lean": 0,
      "label": "Center",
-     "title": "5 predictions for politics in 2027",
-     "url": "https://thehill.com/newsletters/whole-hog-politics/6310831-trump-democratic-congress-2027/"
+     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
     }
    ],
    "factchecks": [],
-   "videos": []
+   "videos": [
+    {
+     "videoId": "4F45kq9tTqI",
+     "title": "Russia strikes Ukraine after prisoner swap despite 2-day ceasefire",
+     "thumb": "https://i.ytimg.com/vi/4F45kq9tTqI/hqdefault.jpg",
+     "channel": "CBS News",
+     "lean": -1,
+     "label": "Lean Left"
+    }
+   ]
   },
   {
    "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
@@ -1266,48 +1538,39 @@
    "videos": []
   },
   {
-   "title": "A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 14",
-   "summary": "Israeli strikes killed more than a dozen people across Gaza on Friday, including seven members of the same family, health officials said",
-   "category": "World",
+   "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
+   "summary": "Families, friends, strangers and authorities on Friday marked the somber anniversary of a deadly nightclub inferno that broke out as young revelers rang in 2026 in a Swiss Alpine resort.",
+   "category": "General",
    "leans": [
-    -1,
-    0
+    0,
+    1
    ],
    "span": 1,
    "n_sources": 2,
    "balance": {
-    "l": 1,
+    "l": 0,
     "c": 1,
-    "r": 0
+    "r": 1
    },
    "blindspot": null,
    "sources": [
     {
-     "name": "PBS NewsHour",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 14",
-     "url": "https://www.pbs.org/newshour/world/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14"
-    },
-    {
      "name": "BBC News",
      "lean": 0,
      "label": "Center",
-     "title": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
-     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+     "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+     "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Washington Times",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
+     "url": "https://www.washingtontimes.com/news/2027/jan/1/switzerland-mourners-gather-alpine-ski-resort-mark-anniversary/"
     }
    ],
    "factchecks": [],
-   "videos": [
-    {
-     "videoId": "2I_XwiQQ1FY",
-     "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say. #Gaza #Israel #BBCNews",
-     "thumb": "https://i.ytimg.com/vi/2I_XwiQQ1FY/hqdefault.jpg",
-     "channel": "BBC News",
-     "lean": 0,
-     "label": "Center"
-    }
-   ]
+   "videos": []
   },
   {
    "title": "Taiwan Is Not China",
@@ -1345,8 +1608,43 @@
    "videos": []
   },
   {
-   "title": "Louie Pérez, co-founder of Los Lobos and ‘La Bamba’ hitmaker, dead at 73, band announces",
-   "summary": "Louis Perez, the co-founder of the Los Lobos band and \"La Bamba\" hitmaker has died at the age of 73, the band announced Friday. \"It is with heavy hearts that we share the news that our beloved brother Louie Pérez transitioned this afternoon,\" a message on the band's website read.",
+   "title": "LA Tornado Watch: Grim El Niño Warning as Storms, Floods Batter California",
+   "summary": "Rare tornado warnings hit Los Angeles as El Niño storms bring severe flooding, power outages and further risks.",
+   "category": "World",
+   "leans": [
+    0,
+    1
+   ],
+   "span": 1,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 1,
+    "r": 1
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "Newsweek",
+     "lean": 0,
+     "label": "Center",
+     "title": "LA Tornado Watch: Grim El Niño Warning as Storms, Floods Batter California",
+     "url": "https://www.newsweek.com/la-tornado-watch-el-nino-california-storms-flooding-power-outages-12909500"
+    },
+    {
+     "name": "New York Post",
+     "lean": 1,
+     "label": "Lean Right",
+     "title": "Rare tornado watch issued for LA as region is pounded by severe thunderstorms, flash floods",
+     "url": "https://nypost.com/2027/01/01/us-news/rare-tornado-watch-issued-for-parts-of-southern-california/"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Rose Bowl field looks like an ocean as biblical rains hit Pasadena before College Football Playoff game",
+   "summary": "The Rose Bowl sits under water in Pasadena as biblical rains hammer Southern California, with a rare NOAA flash flood threat and a tornado watch in play.",
    "category": "General",
    "leans": [
     1,
@@ -1365,51 +1663,52 @@
      "name": "New York Post",
      "lean": 1,
      "label": "Lean Right",
-     "title": "‘La Bamba’ singer Louie Pérez dead at 73: ‘His spirit will live on forever’",
-     "url": "https://pagesix.com/2027/01/01/entertainment/la-bamba-singer-louie-perez-dead-at-73/"
+     "title": "Where to watch today’s college football playoff games: schedule, channels, times, streaming info",
+     "url": "https://decider.com/2027/01/01/college-football-playoff-games-today-channel-where-watch-notre-dame-texas-football/"
     },
     {
      "name": "Fox News",
      "lean": 2,
      "label": "Right",
-     "title": "Louie Pérez, co-founder of Los Lobos and ‘La Bamba’ hitmaker, dead at 73, band announces",
-     "url": "https://www.foxnews.com/entertainment/louie-perez-co-founder-los-lobos-la-bamba-hitmaker-dead-73-band-announces"
+     "title": "Rose Bowl field looks like an ocean as biblical rains hit Pasadena before College Football Playoff game",
+     "url": "https://www.foxnews.com/outkick-sports/rose-bowl-field-looks-like-ocean-biblical-rains-hit-pasadena-college-football-playoff-game"
     }
    ],
    "factchecks": [],
    "videos": []
   },
   {
-   "title": "Trump's Bold Economic Claims in New Year Message: What the Data Shows",
-   "summary": "Official data support some of Trump's New Year's economic claims, but reveal a more complicated picture.",
-   "category": "Politics",
+   "title": "Best Of 2026: Nextdoor Kicked Me Off Its Platform For Telling People About A Murder",
+   "summary": "Where I live, tucked in the Virginia woods in D.C.’s outer suburbs, a body being found stabbed to death and doused in gasoline is virtually unprecedented. The murder was unsolved, and the killer could be lurking in any of our backyards. I don’t typically go on Nextdoor, the hyper",
+   "category": "General",
    "leans": [
-    0
+    2
    ],
    "span": 0,
-   "n_sources": 1,
+   "n_sources": 2,
    "balance": {
     "l": 0,
-    "c": 1,
-    "r": 0
+    "c": 0,
+    "r": 2
    },
-   "blindspot": null,
+   "blindspot": "left",
    "sources": [
     {
-     "name": "Newsweek",
-     "lean": 0,
-     "label": "Center",
-     "title": "Trump's Bold Economic Claims in New Year Message: What the Data Shows",
-     "url": "https://www.newsweek.com/trumps-bold-new-years-economic-claims-what-the-data-shows-12908543"
-    }
-   ],
-   "factchecks": [
+     "name": "The Daily Wire",
+     "lean": 2,
+     "label": "Right",
+     "title": "Best Of 2026: Nextdoor Kicked Me Off Its Platform For Telling People About A Murder",
+     "url": "https://www.dailywire.com/news/best-of-2026-nextdoor-kicked-me-off-its-platform-for-telling-people-about-a-murder"
+    },
     {
-     "org": "FactCheck.org",
-     "title": "Trump’s False, Unsupported Claims About  Interest Rates",
-     "link": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/"
+     "name": "The Federalist",
+     "lean": 2,
+     "label": "Right",
+     "title": "Here Are The Top 10 Most Insufferable People Of 2026",
+     "url": "https://thefederalist.com/2026/12/29/here-are-the-top-10-most-insufferable-people-of-2026/?utm_source=rss&utm_medium=rss&utm_campaign=here-are-the-top-10-most-insufferable-people-of-2026"
     }
    ],
+   "factchecks": [],
    "videos": []
   },
   {
@@ -1443,6 +1742,141 @@
      "link": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/"
     }
    ],
+   "videos": []
+  },
+  {
+   "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+   "summary": "A year ago, the Kennedy Center was still hosting some performances. As the year closes out, the main building sits dark with no renovation date on the horizon.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+   "summary": "The National Capital Planning Commission advanced Trump's construction agenda, despite hours of public pushback, just days before Democrats gain seats on the panel and a majority in Congress.",
+   "category": "Politics",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "New year, new chapter",
+   "summary": "On this New Year's Day, StoryCorps presents two stories about beginnings.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "New year, new chapter",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Morning news brief",
+   "summary": "Trump is weighing new attacks on Iran, Taiwan pushes back against Trump's remarks suggesting the island as a part of China, Federal planning commission votes to approve several of Trump's DC projects.",
+   "category": "World",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Morning news brief",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
+   "summary": "The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. construction projects.",
+   "category": "Politics",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects"
+    }
+   ],
+   "factchecks": [],
    "videos": []
   },
   {
@@ -1662,33 +2096,6 @@
    "videos": []
   },
   {
-   "title": "What the world watched, celebrated and mourned in 2026",
-   "summary": "Bad Bunny made history (twice), America fell in love with hockey (and fictional hockey romances) and Taylor Swift pulled off the wedding of the year without the public ever getting a glimpse of her dress.",
-   "category": "Economy",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "NBC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "What the world watched, celebrated and mourned in 2026",
-     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/year-in-culture-2026-top-moments-rcna611380"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "The year in Trump’s immigration crackdown: Record arrests, fatal shootings",
    "summary": "From Operation Metro Surge in Minnesota to record-high arrests, the administration amped up on its pledge to arrest and detain immigrants, though actual deportations dipped.",
    "category": "World",
@@ -1764,6 +2171,33 @@
      "label": "Lean Left",
      "title": "Health Trends to Take Into 2027 (and Which to Leave Behind)",
      "url": "https://www.today.com/video/health-trends-to-take-into-2027-and-which-to-leave-behind-275363397822"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
+   "summary": "Winter storms have battered India's Himalayan Jammu and Kashmir region for a week, unleashing deadly avalanches.",
+   "category": "General",
+   "leans": [
+    -1
+   ],
+   "span": 0,
+   "n_sources": 1,
+   "balance": {
+    "l": 1,
+    "c": 0,
+    "r": 0
+   },
+   "blindspot": null,
+   "sources": [
+    {
+     "name": "CBS News",
+     "lean": -1,
+     "label": "Lean Left",
+     "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
+     "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
     }
    ],
    "factchecks": [],
@@ -1959,69 +2393,6 @@
    "videos": []
   },
   {
-   "title": "Journalist shot dead while eating outside his home with family",
-   "summary": "Joel Vega, a 37-year-old lawyer by training, died in a hospital after being attacked at his residence, police said.",
-   "category": "Health",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Journalist shot dead while eating outside his home with family",
-     "url": "https://www.cbsnews.com/news/journalist-killed-outside-home-with-family-honduras/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Notable works that entered the public domain in 2027",
-   "summary": "A new batch of creative works entered the U.S. public domain on Jan. 1, 2027. Errol Barnett explains the history of the public domain and breaks down some of the most notable pieces of art, music and literature now freely available for the public to remix and use.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "CBS News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Notable works that entered the public domain in 2027",
-     "url": "https://www.cbsnews.com/video/notable-works-enter-public-domain-2027/"
-    }
-   ],
-   "factchecks": [],
-   "videos": [
-    {
-     "videoId": "oRdbwt9S7gY",
-     "title": "Notable works that entered the public domain in 2027",
-     "thumb": "https://i.ytimg.com/vi/oRdbwt9S7gY/hqdefault.jpg",
-     "channel": "CBS News",
-     "lean": -1,
-     "label": "Lean Left"
-    }
-   ]
-  },
-  {
    "title": "Severe thunderstorm warnings issued for parts of Southern California",
    "summary": "Severe thunderstorm warnings have been issued for millions in southern California as a major storm hits the West Coast, bringing heavy rain and strong winds.",
    "category": "World",
@@ -2076,33 +2447,6 @@
    "videos": []
   },
   {
-   "title": "Millions of kids in these states won't receive Trump's school choice tax credit",
-   "summary": "Several have concerns about the plan siphoning money from public education.",
-   "category": "Politics",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "ABC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Millions of kids in these states won't receive Trump's school choice tax credit",
-     "url": "https://abcnews.com/Politics/millions-kids-left-trumps-school-choice-tax-credit/story?id=139269979"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
    "title": "WATCH:  New York rings in the New Year with ball drop and fireworks",
    "summary": "Crowds gathered in New York City's Times Square to celebrate the New Year with a ball drop and fireworks.",
    "category": "Economy",
@@ -2128,14 +2472,6 @@
    ],
    "factchecks": [],
    "videos": [
-    {
-     "videoId": "MAtpNOOzoMI",
-     "title": "New York City rings in the new year with fireworks and ball drop",
-     "thumb": "https://i.ytimg.com/vi/MAtpNOOzoMI/hqdefault.jpg",
-     "channel": "ABC News",
-     "lean": -1,
-     "label": "Lean Left"
-    },
     {
      "videoId": "qk5yFF1Ozb0",
      "title": "WATCH: Las Vegas rings in the 2026 New Year with fireworks",
@@ -2199,174 +2535,12 @@
    ],
    "factchecks": [],
    "videos": []
-  },
-  {
-   "title": "WATCH:  How to build healthy habits in 2027",
-   "summary": "Author and clinical neuroscientist Dr. Caroline Leaf shares tips on how to get motivated to build a healthier you in the new year.",
-   "category": "Health",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "ABC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "WATCH:  How to build healthy habits in 2027",
-     "url": "https://abcnews.com/video/139284294/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "WATCH:  A closer look at the ball set to drop at midnight in Times Square",
-   "summary": "ABC News' Sophie Flay shares a closer look at the constellation ball made up of more that 5,000 Waterford crystals.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "ABC News",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "WATCH:  A closer look at the ball set to drop at midnight in Times Square",
-     "url": "https://abcnews.com/video/139280385/"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
-   "summary": "President Donald Trump raised tariffs on cars imported from Canada on Thursday, in the latest round of a trade war the White House has launched against a close neighbor and one of the United States' largest export markets.",
-   "category": "World",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "PBS NewsHour",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
-     "url": "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Macron says 'history will judge' his 10 years as president in last New Year's Eve address",
-   "summary": "French President Emmanuel Macron said on Thursday that \"history will judge\" his 10 years in office and that it was \"the greatest honor\" of his life to serve France as he delivered his last New Year's Eve address to the nation as president.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "PBS NewsHour",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Macron says 'history will judge' his 10 years as president in last New Year's Eve address",
-     "url": "https://www.pbs.org/newshour/world/macron-says-history-will-judge-his-10-years-as-president-in-last-new-years-eve-address"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Exercising to your own playlist is sound advice, research shows. Here's what works best",
-   "summary": "Weight rooms echo with piped-in rock 'n' roll and aerobics classes throb with picked-by-the-instructor club music, but research points to extra psychological and physiological effects when the person exercising sets their own playlist.",
-   "category": "General",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "PBS NewsHour",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Exercising to your own playlist is sound advice, research shows. Here's what works best",
-     "url": "https://www.pbs.org/newshour/health/exercising-to-your-own-playlist-is-sound-advice-research-shows-heres-what-works-best"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
-  },
-  {
-   "title": "Xi calls on more people in Taiwan to join 'reunification' cause in New Year message",
-   "summary": "Chinese President Xi Jinping did not elaborate on a timeline or his plans for Taiwan, a self-ruled island Beijing claims as its own.",
-   "category": "Economy",
-   "leans": [
-    -1
-   ],
-   "span": 0,
-   "n_sources": 1,
-   "balance": {
-    "l": 1,
-    "c": 0,
-    "r": 0
-   },
-   "blindspot": null,
-   "sources": [
-    {
-     "name": "PBS NewsHour",
-     "lean": -1,
-     "label": "Lean Left",
-     "title": "Xi calls on more people in Taiwan to join 'reunification' cause in New Year message",
-     "url": "https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message"
-    }
-   ],
-   "factchecks": [],
-   "videos": []
   }
  ],
  "blindspots": [
   {
-   "title": "Louie Pérez, co-founder of Los Lobos and ‘La Bamba’ hitmaker, dead at 73, band announces",
-   "summary": "Louis Perez, the co-founder of the Los Lobos band and \"La Bamba\" hitmaker has died at the age of 73, the band announced Friday. \"It is with heavy hearts that we share the news that our beloved brother Louie Pérez transitioned this afternoon,\" a message on the band's website read.",
+   "title": "Rose Bowl field looks like an ocean as biblical rains hit Pasadena before College Football Playoff game",
+   "summary": "The Rose Bowl sits under water in Pasadena as biblical rains hammer Southern California, with a rare NOAA flash flood threat and a tornado watch in play.",
    "category": "General",
    "leans": [
     1,
@@ -2385,15 +2559,49 @@
      "name": "New York Post",
      "lean": 1,
      "label": "Lean Right",
-     "title": "‘La Bamba’ singer Louie Pérez dead at 73: ‘His spirit will live on forever’",
-     "url": "https://pagesix.com/2027/01/01/entertainment/la-bamba-singer-louie-perez-dead-at-73/"
+     "title": "Where to watch today’s college football playoff games: schedule, channels, times, streaming info",
+     "url": "https://decider.com/2027/01/01/college-football-playoff-games-today-channel-where-watch-notre-dame-texas-football/"
     },
     {
      "name": "Fox News",
      "lean": 2,
      "label": "Right",
-     "title": "Louie Pérez, co-founder of Los Lobos and ‘La Bamba’ hitmaker, dead at 73, band announces",
-     "url": "https://www.foxnews.com/entertainment/louie-perez-co-founder-los-lobos-la-bamba-hitmaker-dead-73-band-announces"
+     "title": "Rose Bowl field looks like an ocean as biblical rains hit Pasadena before College Football Playoff game",
+     "url": "https://www.foxnews.com/outkick-sports/rose-bowl-field-looks-like-ocean-biblical-rains-hit-pasadena-college-football-playoff-game"
+    }
+   ],
+   "factchecks": [],
+   "videos": []
+  },
+  {
+   "title": "Best Of 2026: Nextdoor Kicked Me Off Its Platform For Telling People About A Murder",
+   "summary": "Where I live, tucked in the Virginia woods in D.C.’s outer suburbs, a body being found stabbed to death and doused in gasoline is virtually unprecedented. The murder was unsolved, and the killer could be lurking in any of our backyards. I don’t typically go on Nextdoor, the hyper",
+   "category": "General",
+   "leans": [
+    2
+   ],
+   "span": 0,
+   "n_sources": 2,
+   "balance": {
+    "l": 0,
+    "c": 0,
+    "r": 2
+   },
+   "blindspot": "left",
+   "sources": [
+    {
+     "name": "The Daily Wire",
+     "lean": 2,
+     "label": "Right",
+     "title": "Best Of 2026: Nextdoor Kicked Me Off Its Platform For Telling People About A Murder",
+     "url": "https://www.dailywire.com/news/best-of-2026-nextdoor-kicked-me-off-its-platform-for-telling-people-about-a-murder"
+    },
+    {
+     "name": "The Federalist",
+     "lean": 2,
+     "label": "Right",
+     "title": "Here Are The Top 10 Most Insufferable People Of 2026",
+     "url": "https://thefederalist.com/2026/12/29/here-are-the-top-10-most-insufferable-people-of-2026/?utm_source=rss&utm_medium=rss&utm_campaign=here-are-the-top-10-most-insufferable-people-of-2026"
     }
    ],
    "factchecks": [],
